@@ -43,62 +43,110 @@
   "img": "mead",
   "alt": "Two satellite pictures of a lake. In the right picture, from 2022, the lake is much smaller.",
   "cap": "Lake Mead from space, 2000 and 2022. It holds Colorado River water.",
-  "note": "The council wants to see a dry place up close. Please visit one and tell me about its water!"
+  "note": "The council wants to see where the Southwest's water goes. Please build a model and tell me about it!"
  },
  "opti": {
-  "brief": "Curators, the council asked which region needs fresh water most. Visit an old fort in the dry Southwest, then record a short video.",
+  "brief": "Curators, the Southwest is the driest region. Build a model that shows where its water goes, then record a short video.",
   "collections": "No headset today? Come to the collections room. Play the game, then tell me what you found."
  },
  "voice": {
-  "brief": "Curators, the council asked which region needs fresh water most. Visit an old fort in the dry Southwest, then record a short video.",
-  "step1": "Before your headset, read about the place. Then press Practice and say your two sentences before the timer ends.",
+  "brief": "Curators, the Southwest is the driest region. Build a model that shows where its water goes, then record a short video.",
+  "step1": "Before your headset, look at the models and their gray search words. Then practice your two sentences.",
   "step2": "Open the On-Demand app. Click Explore. Type the map word, click the map, then click Begin Solo.",
-  "step3": "Move with the thumbstick. Walk around the fort. Look at the ground and the sky for clues that this place is dry.",
+  "step3": "Put the tub in the middle for the lake, with the wheel and barrel. Then add the corn and houses around it.",
   "step4": "Open Library, then Camera. Click Record video and say your two sentences. Click again to stop. Then send it on the Canvas tab.",
   "step5": "Press the Meta button and click Quit. Then open the Canvas assignment and check that your video is there.",
-  "extra": "Have more time? Show the dry ground while you talk about water.",
+  "extra": "Have more time? Put the houses close together, like a growing desert city.",
   "collections": "No headset today? Come to the collections room. Play the game, then tell me what you found."
  },
  "vr": {
-  "h3": "Scout the Alamo",
-  "look": "The <b>Southwest</b> is the driest region. The <b>Alamo</b> is an old fort in San Antonio, Texas, in the Southwest. <b>Fresh water</b> is water people can drink.",
-  "groups": [],
+  "h3": "Build the Southwest Water Model",
+  "look": "The Southwest is the driest region. Its cities and farms share a few big rivers. Your build shows where the water goes.",
+  "groups": [
+   {
+    "title": "The water (3 pieces)",
+    "models": [
+     {
+      "name": "Metal Water Tub",
+      "word": "Tub",
+      "icon": "💧",
+      "alt": "Metal Water Tub",
+      "why": "A lake that stores river water, like Lake Mead"
+     },
+     {
+      "name": "Water Wheel",
+      "word": "Water Wheel",
+      "icon": "⚙️",
+      "alt": "Water Wheel",
+      "why": "Canals carry river water to farms: irrigation"
+     },
+     {
+      "name": "Water Barrel",
+      "word": "Water Barrel",
+      "icon": "🛢️",
+      "alt": "Water Barrel",
+      "why": "Water pumped from under the ground"
+     }
+    ]
+   },
+   {
+    "title": "Who needs it (5 pieces)",
+    "models": [
+     {
+      "name": "Corn Stage 4",
+      "word": "Corn",
+      "icon": "🌽",
+      "alt": "Corn Stage 4",
+      "why": "Desert farms that need irrigation",
+      "count": 2
+     },
+     {
+      "name": "Modern House",
+      "word": "Modern",
+      "icon": "🏠",
+      "alt": "Modern House",
+      "why": "Desert cities like Phoenix keep growing",
+      "count": 3
+     }
+    ]
+   }
+  ],
   "steps": [
    {
     "where": "🖥️ Before your headset",
     "title": "Get ready",
     "clip": "step1",
-    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab too.</p>"
+    "html": "@PLACE@<p>These are the models you will use. In VR, type the <b>gray word</b> in the <b>Models</b> search box to find each one.</p>@MODELS@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice them before the timer ends.</p>@TIMER@"
    },
    {
+    "where": "🥽 In VR",
     "title": "Go in",
     "clip": "step2",
-    "where": "🥽 In VR",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Alamo</b> in <b>Filter environments</b>. Click <b>The Alamo Fortress</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Alamo</b> in <b>Filter environments</b>. Click <b>The Alamo Fortress</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Scout the fort",
+    "title": "Build the water model",
     "clip": "step3",
-    "html": "<p>Move with the <b>thumbstick</b>. Walk around the fort. Look at the ground and the sky for clues that this place is dry.</p>"
+    "html": "<p>Find an open spot in the fort. Put the <b>tub</b> in the middle for the lake. Put the <b>water wheel</b> and the <b>barrel</b> next to it.</p><p>Around them, put the <b>corn</b> for farms and the <b>houses</b> for growing cities.</p>"
    },
    {
     "title": "Record your video and send it",
     "clip": "step4",
-    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Move the tablet until the fort fits.</p><p>Click <b>Record video</b>. Say your 2 sentences. Click it again to stop.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 Want to fix it? Record a new video and send it again.</div>"
+    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your build in the tablet.</p><p>Click <b>Record video</b> and say your 2 sentences. Click it again to stop.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, then <b>Use this file</b> and <b>Submit to Canvas</b>.</p><div class=\"vr-how\">🔁 Want to fix it? Record a new video and send it again.</div>"
    },
    {
     "where": "✅ After",
     "title": "Check and leave",
     "clip": "step5",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment. Not there? Open <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
    "after": 3,
    "clip": "extra",
-   "html": "Point the camera down at the dry ground for a moment while you talk about water."
+   "html": "Put the houses close together, like a growing desert city."
   },
-  "full": "One video, 30 seconds or less, that shows the fort while you say both sentences.",
+  "full": "One video of 30 seconds or less. It shows the water and who needs it (8 models).",
   "place": [
    {
     "img": "alamo",
@@ -108,8 +156,8 @@
    }
   ],
   "say": [
-   "This old fort is in the Southwest, and I see ___.",
-   "The Southwest needs fresh water because ___."
+   "In my model, the water goes to ___.",
+   "The Southwest needs fresh water most because ___."
   ],
   "seconds": 30
  },
@@ -154,7 +202,7 @@
    "cards": [
     {
      "name": "The Great Lakes",
-     "what": "Five huge lakes with about one fifth of the fresh water on top of the Earth.",
+     "what": "Five huge lakes full of fresh water.",
      "img": "rocks",
      "alt": "Cliffs beside clear blue lake water",
      "icon": "💧",
@@ -163,7 +211,7 @@
     },
     {
      "name": "The Grand Canyon",
-     "what": "Dry land carved by the Colorado River. Very little rain falls here.",
+     "what": "Dry land carved by a river. Little rain falls here.",
      "img": "canyon",
      "alt": "A huge dry canyon",
      "icon": "🏜️",
@@ -172,7 +220,7 @@
     },
     {
      "name": "The Everglades",
-     "what": "A wide, wet grassland in Florida. Water moves slowly across it.",
+     "what": "A wide, wet grassland in Florida.",
      "img": "glades",
      "alt": "Tall wet grass with water",
      "icon": "🌾",
@@ -181,7 +229,7 @@
     },
     {
      "name": "Niagara Falls",
-     "what": "A giant waterfall between two of the Great Lakes, in New York.",
+     "what": "A giant waterfall in New York.",
      "img": "falls",
      "alt": "A big waterfall",
      "icon": "🌊",
@@ -189,35 +237,23 @@
      "ok": "Yes! Niagara Falls is in New York, in the Northeast. It has many rivers and lakes."
     },
     {
-     "name": "Mount Rainier",
-     "what": "A snowy mountain in Washington, where many days bring gentle rain.",
-     "img": "rainier",
-     "alt": "A snowy mountain by a lake",
-     "icon": "🌧️",
+     "name": "California's Central Valley",
+     "icon": "🌾",
+     "what": "Farms that need water from melting snow.",
      "region": "w",
-     "ok": "Yes! Mount Rainier is in Washington, in the West."
-    },
-    {
-     "name": "Acoma Pueblo",
-     "what": "Adobe homes on dry land in New Mexico, under a deep blue sky.",
-     "img": "acoma",
-     "alt": "Adobe homes on sandy ground",
-     "icon": "☀️",
-     "region": "sw",
-     "ok": "Yes! Acoma Pueblo is in New Mexico, in the dry Southwest."
+     "ok": "Yes! California is in the West. Its farms need snowmelt."
     }
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
-     "lead": "Which region needs fresh water most?",
-     "starter": "The region that needs fresh water most is ..."
+     "lead": "Where would you send extra fresh water first?",
+     "starter": "I would send it to ... because ..."
     },
     {
-     "lead": "What is your evidence?",
-     "starter": "My evidence is ..."
+     "lead": "What could a desert city do to save water?",
+     "starter": "A desert city could save water by ..."
     }
    ],
    "chips": [
@@ -230,6 +266,66 @@
     "evidence"
    ]
   },
-  "full": "All six cards are on the map, and your 2 sentences have 20 words or more."
- }
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w23a",
+    "q": "What are the Southwest's two main water sources?",
+    "choices": [
+     "The Colorado River and the Rio Grande",
+     "The Mississippi River and the Great Lakes",
+     "The Hudson River and the Delaware River",
+     "The Atlantic Ocean and the Gulf"
+    ],
+    "key": "The Colorado River and the Rio Grande",
+    "hint": "Both rivers run through the dry Southwest, and both are under stress.",
+    "ok": "Yes! The Colorado River and the Rio Grande.",
+    "sum": "The Colorado River and the Rio Grande are the main water sources of the Southwest.",
+    "src": "The Colorado River and the Rio Grande are the main water sources"
+   },
+   {
+    "id": "w23b",
+    "q": "What is irrigation?",
+    "choices": [
+     "Bringing river water to farms in canals",
+     "Pumping salt water into lakes",
+     "Waiting for rain to fall on crops",
+     "Building houses close to rivers"
+    ],
+    "key": "Bringing river water to farms in canals",
+    "hint": "Native peoples of the Southwest built long canals to their desert farms.",
+    "ok": "Yes! Canals bring water to the crops.",
+    "sum": "Irrigation means bringing river water to farms in canals.",
+    "src": "Watering crops this way is called irrigation."
+   },
+   {
+    "id": "w23c",
+    "q": "Why is fresh water \"in between\" corn and coal?",
+    "choices": [
+     "Rain and snow refill it, but only so fast.",
+     "It never runs out.",
+     "It took millions of years to form.",
+     "Farmers can plant more of it each year."
+    ],
+    "key": "Rain and snow refill it, but only so fast.",
+    "hint": "Corn comes back next year. Coal never comes back. Water is in between.",
+    "ok": "Yes! Rain and snow refill it every year, but only so fast.",
+    "sum": "Fresh water comes back with rain and snow, but only so fast.",
+    "src": "rain and snow refill it every year, but only so fast"
+   }
+  ],
+  "notes": {
+   "lead": "Which card shows the most water? Which shows the least?",
+   "starter": "The most water is ..."
+  },
+  "evidence": {
+   "lead": "Prove which region needs fresh water most. Use a fact from the lesson.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "Is water more like corn or more like coal? Why?",
+   "starter": "I think water is more like ... because ..."
+  }
+ },
+ "kit": 2
 }

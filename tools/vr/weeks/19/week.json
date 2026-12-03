@@ -19,7 +19,7 @@
  "badge": {
   "emoji": "🎀",
   "name": "Harbor Light Ribbon",
-  "line": "Only VR curators earn this one. You scouted a lighthouse and told why the Northeast coast needs it."
+  "line": "Only VR curators earn this one. You built a harbor and told why the Northeast grew by the sea."
  },
  "stamp": "Collections Day · Museum stamp",
  "hook": {
@@ -43,62 +43,118 @@
   "img": "now",
   "alt": "The Statue of Liberty on a small island with tall city buildings across the water",
   "cap": "New York Harbor today. Northeast cities grew up by harbors.",
-  "note": "Our Northeast alcove needs a lighthouse. Please visit one at night and tell me about it!"
+  "note": "Our Northeast alcove needs a harbor. Please build one by the lighthouse and tell me about it!"
  },
  "opti": {
-  "brief": "Curators, the Northeast has a rocky coast and busy harbors. Visit a lighthouse at night, then record a short video for me.",
+  "brief": "Curators, the Northeast grew up around its harbors. Build a harbor in VR, then record a short video for me.",
   "collections": "No headset today? Come to the collections room. Play the game, then tell me what you found."
  },
  "voice": {
-  "brief": "Curators, the Northeast has a rocky coast and busy harbors. Visit a lighthouse at night, then record a short video for me.",
-  "step1": "Before your headset, read about the place. Then press Practice and say your two sentences before the timer ends.",
+  "brief": "Curators, the Northeast grew up around its harbors. Build a harbor in VR, then record a short video for me.",
+  "step1": "Before your headset, look at the models and their gray search words. Then practice your two sentences.",
   "step2": "Open the On-Demand app. Click Explore. Type the map word, click the map, then click Begin Solo.",
-  "step3": "Move with the thumbstick. Look up at the light, then out at the water. Stand where you can see both.",
+  "step3": "Find a spot near the water. Put the boat, lobsters, net and crate on the water side, and the apples and lumber on land.",
   "step4": "Open Library, then Camera. Click Record video and say your two sentences. Click again to stop. Then send it on the Canvas tab.",
   "step5": "Press the Meta button and click Quit. Then open the Canvas assignment and check that your video is there.",
-  "extra": "Have more time? Start your video on the water, then turn slowly up to the light.",
+  "extra": "Have more time? Put the crate next to the boat, ready to sail away for trade.",
   "collections": "No headset today? Come to the collections room. Play the game, then tell me what you found."
  },
  "vr": {
-  "h3": "Scout the Lighthouse",
-  "look": "A <b>lighthouse</b> is a tall tower with a bright light. A <b>harbor</b> is deep, calm water where ships stop safely. The Northeast coast on the Atlantic is rocky.",
-  "groups": [],
+  "h3": "Build the Northeast Harbor",
+  "look": "A <b>harbor</b> is deep, calm water where ships stop safely. The Northeast’s big cities grew near harbors. Your build shows what the ocean and the land give the Northeast.",
+  "groups": [
+   {
+    "title": "Water side (5 pieces)",
+    "models": [
+     {
+      "name": "Olympic Sailboat",
+      "word": "Sailboat",
+      "icon": "⛵",
+      "alt": "Olympic Sailboat",
+      "why": "A fishing boat coming home to the harbor"
+     },
+     {
+      "name": "Lobster",
+      "word": "Lobster",
+      "icon": "🦞",
+      "alt": "Lobster",
+      "why": "Lobster caught off the coast of Maine",
+      "count": 2
+     },
+     {
+      "name": "Fishing Net",
+      "word": "Net",
+      "icon": "🎣",
+      "alt": "Fishing Net",
+      "why": "Fishing towns along the rocky coast"
+     },
+     {
+      "name": "Crate",
+      "word": "Crate",
+      "icon": "📦",
+      "alt": "Crate",
+      "why": "Goods loaded at the port for trade"
+     }
+    ]
+   },
+   {
+    "title": "Land side (4 pieces)",
+    "models": [
+     {
+      "name": "Apple 1",
+      "word": "Apple",
+      "icon": "🍎",
+      "alt": "Apple 1",
+      "why": "Apple orchards",
+      "count": 2
+     },
+     {
+      "name": "Lumber 1",
+      "word": "Lumber",
+      "icon": "🪵",
+      "alt": "Lumber 1",
+      "why": "Thick forests: ships carried lumber away",
+      "count": 2
+     }
+    ]
+   }
+  ],
   "steps": [
    {
     "where": "🖥️ Before your headset",
     "title": "Get ready",
     "clip": "step1",
-    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab too.</p>"
+    "html": "@PLACE@<p>These are the models you will use. In VR, type the <b>gray word</b> in the <b>Models</b> search box to find each one.</p>@MODELS@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice them before the timer ends.</p>@TIMER@"
    },
    {
+    "where": "🥽 In VR",
     "title": "Go in",
     "clip": "step2",
-    "where": "🥽 In VR",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Lighthouse</b> in <b>Filter environments</b>. Click <b>Lighthouse (Night)</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Lighthouse</b> in <b>Filter environments</b>. Click <b>Lighthouse (Night)</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Scout the lighthouse",
+    "title": "Build the harbor",
     "clip": "step3",
-    "html": "<p>Move with the <b>thumbstick</b>. Look up at the light. Look out at the water. Find one spot where you can see the lighthouse and the sea.</p>"
+    "html": "<p>Find a spot near the water. On the water side, put the <b>sailboat</b>, the <b>lobsters</b>, the <b>net</b> and the <b>crate</b>.</p><p>On the land side, put the <b>apples</b> and the <b>lumber</b>.</p>"
    },
    {
     "title": "Record your video and send it",
     "clip": "step4",
-    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Move the tablet until the lighthouse fits.</p><p>Click <b>Record video</b>. Say your 2 sentences. Click it again to stop.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 Want to fix it? Record a new video and send it again.</div>"
+    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your build in the tablet.</p><p>Click <b>Record video</b> and say your 2 sentences. Click it again to stop.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, then <b>Use this file</b> and <b>Submit to Canvas</b>.</p><div class=\"vr-how\">🔁 Want to fix it? Record a new video and send it again.</div>"
    },
    {
     "where": "✅ After",
     "title": "Check and leave",
     "clip": "step5",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment. Not there? Open <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
    "after": 3,
    "clip": "extra",
-   "html": "Point the camera at the water first, then slowly up to the light, so Opti sees what the ships see."
+   "html": "Put the crate next to the boat, ready to sail away for trade."
   },
-  "full": "One video, 30 seconds or less, that shows the lighthouse while you say both sentences.",
+  "full": "One video of 30 seconds or less. It shows both sides of your harbor (9 models).",
   "place": [
    {
     "img": "then",
@@ -108,15 +164,15 @@
    }
   ],
   "say": [
-   "This is a lighthouse, and I see ___.",
-   "The Northeast needs lighthouses because ___."
+   "In my harbor, the ocean gives the Northeast ___.",
+   "The Northeast’s cities grew near harbors because ___."
   ],
   "seconds": 30
  },
  "studio": {
   "kicker": "Collections Day · no headset",
   "title": "Land or Water?",
-  "look": "Six museum cards. Each one shows a Northeast resource. A <b>resource</b> is something from nature that people use. Two boxes wait below: one for the land, one for the water.",
+  "look": "Six cards show what the Northeast gives people. Three boxes show where each one comes from.",
   "do": "Tap a card in the tray. Then tap the box it goes in. You can also drag the card.",
   "game": {
    "type": "sort",
@@ -127,67 +183,71 @@
    "labels": {
     "step": "Tap a card, then tap its box."
    },
-   "miss": "Not that box. Does this come from the land or from the water?",
-   "done": "The tray is empty! The Northeast uses its land and its ocean.",
+   "miss": "Not that box. Does this come from the ocean, the land, or deep underground?",
+   "done": "The tray is empty! The Northeast uses its ocean, its land and what lies under it.",
    "bins": [
+    {
+     "key": "ocean",
+     "name": "From the ocean",
+     "icon": "🌊"
+    },
     {
      "key": "land",
      "name": "From the land",
      "icon": "🌲"
     },
     {
-     "key": "water",
-     "name": "From the water",
-     "icon": "🌊"
+     "key": "under",
+     "name": "From deep underground",
+     "icon": "⛏️"
     }
    ],
    "cards": [
     {
      "name": "Lobster",
-     "what": "Caught off the coast of Maine",
      "icon": "🦞",
-     "bin": "water",
+     "what": "Caught in traps off the coast of Maine",
+     "bin": "ocean",
      "ok": "Yes! Lobster comes from the ocean off Maine."
     },
     {
-     "name": "Maple syrup",
-     "what": "Made from maple tree sap in spring",
-     "icon": "🍁",
+     "name": "Apples",
+     "icon": "🍎",
+     "what": "Picked in orchards in the fall",
      "bin": "land",
-     "ok": "Yes! Maple syrup comes from trees on the land."
+     "ok": "Yes! Apples grow in orchards."
     },
     {
      "name": "Coal",
-     "what": "Dug out of the ground in Pennsylvania",
      "icon": "⛏️",
-     "bin": "land",
-     "ok": "Yes! Coal is dug from the land. It powered factories and trains."
+     "what": "Burned to power factories, trains and homes",
+     "bin": "under",
+     "ok": "Yes! Coal is dug out of the ground in Pennsylvania."
     },
     {
      "name": "Fish",
-     "what": "Brought in by fishing boats",
      "icon": "🐟",
-     "bin": "water",
-     "ok": "Yes! Fishing villages grew up along the Northeast coast."
+     "what": "Brought in by boats from small fishing towns",
+     "bin": "ocean",
+     "ok": "Yes! Fishing villages grew along the rocky coast."
     },
     {
-     "name": "Apples",
-     "what": "Grown in orchards",
-     "icon": "🍎",
+     "name": "Maple syrup",
+     "icon": "🍁",
+     "what": "A sweet food made in the forests of Vermont",
      "bin": "land",
-     "ok": "Yes! Apples grow in orchards on the land."
+     "ok": "Yes! Maple syrup comes from maple trees."
     },
     {
-     "name": "A safe harbor",
-     "what": "Deep, calm water for ships",
-     "icon": "⚓",
-     "bin": "water",
-     "ok": "Yes! Harbors made the Northeast a place for trade."
+     "name": "Lumber",
+     "icon": "🪵",
+     "what": "Cut from thick woods and sent away on ships",
+     "bin": "land",
+     "ok": "Yes! Ships carried Northeast lumber far away."
     }
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
      "lead": "What does the land give?",
@@ -199,16 +259,77 @@
     }
    ],
    "chips": [
+    "harbor",
+    "ocean",
     "lobster",
     "fish",
-    "maple syrup",
-    "coal",
     "apples",
-    "harbors",
-    "trade",
-    "Atlantic Ocean"
+    "maple syrup",
+    "lumber",
+    "coal",
+    "trade"
    ]
   },
-  "full": "All six cards are in a box, and your 2 sentences have 20 words or more."
- }
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w19a",
+    "q": "Why did big Northeast cities like Boston grow where they are?",
+    "choices": [
+     "They grew near harbors, where trade and shipping were easy.",
+     "They grew near gold mines in the mountains.",
+     "They grew in the desert, where the land was flat.",
+     "They grew where it never snows."
+    ],
+    "key": "They grew near harbors, where trade and shipping were easy.",
+    "hint": "Think about the harbor. What do ships need?",
+    "ok": "Yes! Trade and shipping were easy near harbors.",
+    "sum": "Northeast cities grew near harbors because trade and shipping were easy.",
+    "src": "They grew up near harbors because trade and shipping were easy."
+   },
+   {
+    "id": "w19b",
+    "q": "What is a harbor?",
+    "choices": [
+     "Deep, calm water where ships can stop safely",
+     "A tall tower with a bright light",
+     "A river that flows south to the Gulf",
+     "A wide, flat grassland"
+    ],
+    "key": "Deep, calm water where ships can stop safely",
+    "hint": "A lighthouse helps ships find it. Ships stop there.",
+    "ok": "Yes! Ships stop safely in a harbor.",
+    "sum": "A harbor is deep, calm water where ships can stop safely.",
+    "src": "Harbors (deep, calm water where ships can stop safely)"
+   },
+   {
+    "id": "w19c",
+    "q": "What happens in the Northeast in the fall?",
+    "choices": [
+     "The leaves turn red, orange, and gold.",
+     "Maple sap starts to run.",
+     "It is hot and dry like a desert.",
+     "Snow stays on the ground all year."
+    ],
+    "key": "The leaves turn red, orange, and gold.",
+    "hint": "Spring is maple sap time. Think about the trees in fall.",
+    "ok": "Yes! Fall leaves turn red, orange and gold.",
+    "sum": "In fall, Northeast leaves turn red, orange and gold.",
+    "src": "In fall, the leaves turn red, orange, and gold."
+   }
+  ],
+  "notes": {
+   "lead": "Which card was hardest to sort? Why?",
+   "starter": "The hardest card was ..."
+  },
+  "evidence": {
+   "lead": "Why did Northeast cities grow by the water? Use a fact from the lesson.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "Would you rather work on the water or on the land in the Northeast? Why?",
+   "starter": "I would rather work ... because ..."
+  }
+ },
+ "kit": 2
 }

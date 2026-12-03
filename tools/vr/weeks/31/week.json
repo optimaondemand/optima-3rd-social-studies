@@ -19,7 +19,7 @@
  "badge": {
   "emoji": "🎀",
   "name": "Liberty Ribbon",
-  "line": "Only VR curators earn this one. You scouted a ship of newcomers and told what Lady Liberty stands for."
+  "line": "Only VR curators earn this one. You built four pillars and told what the Statue of Liberty stands for."
  },
  "stamp": "Collections Day · Museum stamp",
  "hook": {
@@ -43,62 +43,117 @@
   "img": "harbor",
   "alt": "An old photo of tall city buildings seen from the water",
   "cap": "New York City from the harbor, about 1912. Many newcomers saw this view from a ship.",
-  "note": "Long ago, millions of newcomers arrived by ship. Please visit one and tell me what they saw!"
+  "note": "Long ago, newcomers arrived by ship. Please build four pillars of our country's story on the deck!"
  },
  "opti": {
-  "brief": "Curators, long ago millions of newcomers came to America by steamship. Visit one at dusk, then record a short video for me.",
+  "brief": "Curators, symbols, people, documents and events tell our country's story. Build four pillars on the ship, then record a short video.",
   "collections": "No headset today? Come to the collections room. Play the game, then tell me what you found."
  },
  "voice": {
-  "brief": "Curators, long ago millions of newcomers came to America by steamship. Visit one at dusk, then record a short video for me.",
-  "step1": "Before your headset, read about the place. Then press Practice and say your two sentences before the timer ends.",
+  "brief": "Curators, symbols, people, documents and events tell our country's story. Build four pillars on the ship, then record a short video.",
+  "step1": "Before your headset, look at the models and their gray search words. Then practice your two sentences.",
   "step2": "Open the On-Demand app. Click Explore. Type the map word, click the map, then click Begin Solo.",
-  "step3": "Move with the thumbstick. Walk along the deck. Look at where people would stand and wait, and look out at the water.",
+  "step3": "Make four pillars on the deck: symbols, individuals, documents and events. Put each pillar's models together, with space between.",
   "step4": "Open Library, then Camera. Click Record video and say your two sentences. Click again to stop. Then send it on the Canvas tab.",
   "step5": "Press the Meta button and click Quit. Then open the Canvas assignment and check that your video is there.",
-  "extra": "Have more time? Look out over the rail, like a newcomer watching for land.",
+  "extra": "Have more time? Put the Statue of Liberty at the rail, facing the water, like the newcomers saw it.",
   "collections": "No headset today? Come to the collections room. Play the game, then tell me what you found."
  },
  "vr": {
-  "h3": "Scout the Steamship",
-  "look": "A <b>newcomer</b> comes to live in a new country. Long ago, many came by <b>steamship</b> past the <b>Statue of Liberty</b>, a <b>symbol</b> of welcome.",
-  "groups": [],
+  "h3": "Build the Four Pillars",
+  "look": "A curator shows a country with four kinds of evidence: <b>symbols</b>, <b>individuals</b>, <b>documents</b> and <b>events</b>. Your build makes one pillar for each kind.",
+  "groups": [
+   {
+    "title": "Four pillars (7 pieces)",
+    "models": [
+     {
+      "name": "Optima Domi Statue of Liberty",
+      "word": "Liberty",
+      "icon": "🗽",
+      "alt": "Optima Domi Statue of Liberty",
+      "why": "Symbol: freedom and welcome"
+     },
+     {
+      "name": "Eagle (Optima Domi)",
+      "word": "Eagle",
+      "icon": "🦅",
+      "alt": "Eagle (Optima Domi)",
+      "why": "Symbol: strength and freedom"
+     },
+     {
+      "name": "Map Piece - Washington Monument",
+      "word": "Washington",
+      "icon": "🗼",
+      "alt": "Map Piece - Washington Monument",
+      "why": "Individual: George Washington, the first President"
+     },
+     {
+      "name": "Map Piece - Lincoln Memorial",
+      "word": "Lincoln",
+      "icon": "🏛️",
+      "alt": "Map Piece - Lincoln Memorial",
+      "why": "Individual: Abraham Lincoln"
+     },
+     {
+      "name": "Quill Brown",
+      "word": "Quill",
+      "icon": "🪶",
+      "alt": "Quill Brown",
+      "why": "Document: written with a pen like this"
+     },
+     {
+      "name": "Black Ink Well",
+      "word": "Ink Well",
+      "icon": "🖋️",
+      "alt": "Black Ink Well",
+      "why": "Document: the ink for the words"
+     },
+     {
+      "name": "Handheld Microphone",
+      "word": "Microphone",
+      "icon": "🎤",
+      "alt": "Handheld Microphone",
+      "why": "Event: speeches at the March on Washington"
+     }
+    ]
+   }
+  ],
   "steps": [
    {
     "where": "🖥️ Before your headset",
     "title": "Get ready",
     "clip": "step1",
-    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab too.</p>"
+    "html": "@PLACE@<p>These are the models you will use. In VR, type the <b>gray word</b> in the <b>Models</b> search box to find each one.</p>@MODELS@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice them before the timer ends.</p>@TIMER@"
    },
    {
+    "where": "🥽 In VR",
     "title": "Go in",
     "clip": "step2",
-    "where": "🥽 In VR",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Steam</b> in <b>Filter environments</b>. Click <b>Immigrant Steam Ship (Dusk)</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Steam</b> in <b>Filter environments</b>. Click <b>Immigrant Steam Ship (Dusk)</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Scout the ship",
+    "title": "Build the four pillars",
     "clip": "step3",
-    "html": "<p>Move with the <b>thumbstick</b>. Walk along the deck. Look at where people would stand, sleep and wait. Look out at the water.</p>"
+    "html": "<p>Walk along the deck. Make four pillars in a row, with space between them.</p><p>Symbols: the <b>statue</b> and the <b>eagle</b>. Individuals: the <b>Washington Monument</b> and the <b>Lincoln Memorial</b>.</p><p>Documents: the <b>quill</b> and the <b>ink well</b>. Events: the <b>microphone</b>.</p>"
    },
    {
     "title": "Record your video and send it",
     "clip": "step4",
-    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Move the tablet until the deck fits.</p><p>Click <b>Record video</b>. Say your 2 sentences. Click it again to stop.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 Want to fix it? Record a new video and send it again.</div>"
+    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your build in the tablet.</p><p>Click <b>Record video</b> and say your 2 sentences. Click it again to stop.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, then <b>Use this file</b> and <b>Submit to Canvas</b>.</p><div class=\"vr-how\">🔁 Want to fix it? Record a new video and send it again.</div>"
    },
    {
     "where": "✅ After",
     "title": "Check and leave",
     "clip": "step5",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment. Not there? Open <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
    "after": 3,
    "clip": "extra",
-   "html": "Look out over the rail while you record, like a newcomer watching for the new country."
+   "html": "Put the Statue of Liberty at the rail, facing the water, like the newcomers saw it."
   },
-  "full": "One video, 30 seconds or less, that shows the ship while you say both sentences.",
+  "full": "One video of 30 seconds or less. It shows all 4 pillars (7 models).",
   "place": [
    {
     "img": "liberty",
@@ -108,7 +163,7 @@
    }
   ],
   "say": [
-   "This is a ship that carried newcomers, and I see ___.",
+   "My four pillars show a symbol, a person, a document and ___.",
    "The Statue of Liberty stands for ___."
   ],
   "seconds": 30
@@ -189,7 +244,6 @@
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
      "lead": "Pick one symbol. What does it stand for?",
@@ -211,7 +265,67 @@
     "E Pluribus Unum"
    ]
   },
-  "full": "All four pictures are named, and your 2 sentences have 20 words or more."
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w31a",
+    "q": "Who wrote the Declaration of Independence?",
+    "choices": [
+     "Thomas Jefferson",
+     "George Washington",
+     "Abraham Lincoln",
+     "Rosa Parks"
+    ],
+    "key": "Thomas Jefferson",
+    "hint": "Washington was the first President. Lincoln led during the Civil War.",
+    "ok": "Yes! Thomas Jefferson wrote it.",
+    "sum": "Thomas Jefferson wrote the Declaration of Independence.",
+    "src": "who wrote the Declaration of Independence"
+   },
+   {
+    "id": "w31b",
+    "q": "What did Abraham Lincoln do?",
+    "choices": [
+     "He led the country through the Civil War.",
+     "He wrote the Declaration of Independence.",
+     "He was the first President.",
+     "He designed the Statue of Liberty."
+    ],
+    "key": "He led the country through the Civil War.",
+    "hint": "Jefferson wrote the Declaration. Washington was the first President.",
+    "ok": "Yes! Lincoln led the country through the Civil War.",
+    "sum": "Abraham Lincoln led the country through the Civil War.",
+    "src": "Abraham Lincoln , who led the country through the"
+   },
+   {
+    "id": "w31c",
+    "q": "What does the bald eagle stand for?",
+    "choices": [
+     "Strength and freedom",
+     "Welcome to newcomers",
+     "The 50 states",
+     "Out of many, one"
+    ],
+    "key": "Strength and freedom",
+    "hint": "The Statue of Liberty stands for welcome. The eagle is different.",
+    "ok": "Yes! The bald eagle stands for strength and freedom.",
+    "sum": "The bald eagle stands for strength and freedom.",
+    "src": "The bald eagle stands for strength and freedom."
+   }
+  ],
+  "notes": {
+   "lead": "Which picture did you name fastest? Why?",
+   "starter": "I named ... fastest because ..."
+  },
+  "evidence": {
+   "lead": "Why does a curator need all four kinds of evidence? Use the lesson.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "What symbol would you pick to show who you are?",
+   "starter": "I would pick ... because ..."
+  }
  },
- "audioPending": "Q4: brief, step3 and extra are scripted, not recorded (Bethany 19 Nov 2026). Shared clips reused."
+ "audioPending": "Q4: brief, step3 and extra are scripted, not recorded (Bethany 19 Nov 2026). Shared clips reused.",
+ "kit": 2
 }

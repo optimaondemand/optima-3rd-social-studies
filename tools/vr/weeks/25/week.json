@@ -19,7 +19,7 @@
  "badge": {
   "emoji": "🎀",
   "name": "Trusty Coin Ribbon",
-  "line": "Only VR curators earn this one. You visited a bank and told why people trust money."
+  "line": "Only VR curators earn this one. You tested money and told why people trust it."
  },
  "stamp": "Collections Day · Museum stamp",
  "hook": {
@@ -43,62 +43,123 @@
   "img": "shops",
   "alt": "Two old black and white photos: people buying apples on a main street, and a shoemaker in his shop",
   "cap": "Buyers and sellers in 1938 and 1939.",
-  "note": "Our money case needs a bank diorama. Please visit a bank and tell me about money!"
+  "note": "Our money case needs a test table. Please build one in the bank and tell me what passes!"
  },
  "opti": {
-  "brief": "Curators, money only works when people trust it. Visit a bank in VR, then record a short video about money.",
+  "brief": "Curators, good money passes four tests. Build a money test table in VR, then record a short video for me.",
   "collections": "No headset today? Come to the collections room. Play the game, then tell me what you found."
  },
  "voice": {
-  "brief": "Curators, money only works when people trust it. Visit a bank in VR, then record a short video about money.",
-  "step1": "Before your headset, read about the place. Then press Practice and say your two sentences before the timer ends.",
+  "brief": "Curators, good money passes four tests. Build a money test table in VR, then record a short video for me.",
+  "step1": "Before your headset, look at the models and their gray search words. Then practice your two sentences.",
   "step2": "Open the On-Demand app. Click Explore. Type the map word, click the map, then click Begin Solo.",
-  "step3": "Move with the thumbstick. Walk through the bank. Look for places that keep money safe.",
+  "step3": "Put two tables side by side. Coins and dollar bills go on the pass table. The shell, snowball and granite go on the fail table.",
   "step4": "Open Library, then Camera. Click Record video and say your two sentences. Click again to stop. Then send it on the Canvas tab.",
   "step5": "Press the Meta button and click Quit. Then open the Canvas assignment and check that your video is there.",
-  "extra": "Have more time? Slowly show the room, so I can see how the bank keeps money safe.",
+  "extra": "Have more time? Put the granite next to a coin, so I see which one is easier to carry.",
   "collections": "No headset today? Come to the collections room. Play the game, then tell me what you found."
  },
  "vr": {
-  "h3": "Scout the Bank",
-  "look": "A <b>bank</b> is a place that keeps people's money safe. <b>Money</b> is something everyone agrees to take when they buy and sell. Good money lasts, is easy to carry, is easy to count and is trusted.",
-  "groups": [],
+  "h3": "Build the Money Test Table",
+  "look": "Good money lasts, is easy to carry, is easy to count, and is trusted. Your build sorts things that pass the tests from things that fail.",
+  "groups": [
+   {
+    "title": "Passes all four tests (5 pieces)",
+    "models": [
+     {
+      "name": "Gold Coin",
+      "word": "Gold Coin",
+      "icon": "🪙",
+      "alt": "Gold Coin",
+      "why": "Gold coins passed all four tests",
+      "count": 3
+     },
+     {
+      "name": "One Dollar Bill (Optima Domi)",
+      "word": "One Dollar",
+      "icon": "💵",
+      "alt": "One Dollar Bill (Optima Domi)",
+      "why": "Paper bills are light and trusted",
+      "count": 2
+     }
+    ]
+   },
+   {
+    "title": "Fails a test (3 pieces)",
+    "models": [
+     {
+      "name": "Conch Shell (Optima Domi)",
+      "word": "Conch",
+      "icon": "🐚",
+      "alt": "Conch Shell (Optima Domi)",
+      "why": "Shells: a big buy needs a heavy bag"
+     },
+     {
+      "name": "Snowball",
+      "word": "Snowball",
+      "icon": "❄️",
+      "alt": "Snowball",
+      "why": "Like salt, it melts when it gets wet"
+     },
+     {
+      "name": "Rectangular Granite Block",
+      "word": "Granite",
+      "icon": "🪨",
+      "alt": "Rectangular Granite Block",
+      "why": "Too heavy to carry to the market"
+     }
+    ]
+   },
+   {
+    "title": "The tables (2 pieces)",
+    "models": [
+     {
+      "name": "Williamsburg - Wooden Table",
+      "word": "Wooden Table",
+      "icon": "🪵",
+      "alt": "Williamsburg - Wooden Table",
+      "why": "One table for pass, one table for fail",
+      "count": 2
+     }
+    ]
+   }
+  ],
   "steps": [
    {
     "where": "🖥️ Before your headset",
     "title": "Get ready",
     "clip": "step1",
-    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab too.</p>"
+    "html": "@PLACE@<p>These are the models you will use. In VR, type the <b>gray word</b> in the <b>Models</b> search box to find each one.</p>@MODELS@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice them before the timer ends.</p>@TIMER@"
    },
    {
+    "where": "🥽 In VR",
     "title": "Go in",
     "clip": "step2",
-    "where": "🥽 In VR",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Bank</b> in <b>Filter environments</b>. Click <b>National Bank</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Bank</b> in <b>Filter environments</b>. Click <b>National Bank</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Scout the bank",
+    "title": "Build the test table",
     "clip": "step3",
-    "html": "<p>Move with the <b>thumbstick</b>. Walk through the bank. Look at the counters, the doors and the walls. Look for places that keep money safe.</p>"
+    "html": "<p>Put the <b>2 tables</b> side by side. One table is for money that passes. The other is for things that fail.</p><p>Put the <b>coins</b> and <b>dollar bills</b> on the pass table. Put the <b>shell</b>, the <b>snowball</b> and the <b>granite</b> on the fail table.</p>"
    },
    {
     "title": "Record your video and send it",
     "clip": "step4",
-    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Move the tablet until the bank fits.</p><p>Click <b>Record video</b>. Say your 2 sentences. Click it again to stop.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 Want to fix it? Record a new video and send it again.</div>"
+    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your build in the tablet.</p><p>Click <b>Record video</b> and say your 2 sentences. Click it again to stop.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, then <b>Use this file</b> and <b>Submit to Canvas</b>.</p><div class=\"vr-how\">🔁 Want to fix it? Record a new video and send it again.</div>"
    },
    {
     "where": "✅ After",
     "title": "Check and leave",
     "clip": "step5",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment. Not there? Open <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
    "after": 3,
    "clip": "extra",
-   "html": "Slowly show the room while you record, so Opti sees how the bank keeps money safe."
+   "html": "Put the granite next to a coin, so Opti sees which one is easier to carry."
   },
-  "full": "One video, 30 seconds or less, that shows the bank while you say both sentences.",
+  "full": "One video of 30 seconds or less. It shows both tables (10 models).",
   "place": [
    {
     "img": "money",
@@ -108,15 +169,15 @@
    }
   ],
   "say": [
-   "This is a bank, and I see ___.",
-   "People trust money because ___."
+   "On my pass table, I put ___.",
+   "The things on my fail table are not good money because ___."
   ],
   "seconds": 30
  },
  "studio": {
   "kicker": "Collections Day · no headset",
   "title": "The Money Test",
-  "look": "Good money passes four tests: it <b>lasts</b>, it is <b>easy to carry</b>, it is <b>easy to count</b>, and it is <b>trusted</b> (everyone agrees it is worth something). Four objects are waiting to be tested.",
+  "look": "Good money passes four tests. It lasts, and it is easy to carry. It is easy to count, and it is trusted.",
   "do": "Read about the object. Tap every test it passes. Then press <b>Check</b>.",
   "game": {
    "type": "checks",
@@ -155,75 +216,49 @@
    "things": [
     {
      "name": "A silver dollar",
-     "what": "A coin made of silver in 1795.",
      "icon": "🪙",
+     "what": "A coin made of silver in 1795.",
      "pass": [
       "lasts",
       "carry",
       "count",
       "trust"
      ],
-     "ok": "It passed all four tests! Silver coins lasted hundreds of years.",
-     "why": {
-      "lasts": "Does silver fall apart? It lasts a long time.",
-      "carry": "A coin fits in your pocket.",
-      "count": "You can count coins one by one.",
-      "trust": "People trusted silver coins."
-     }
+     "ok": "It passed all four tests! Silver coins lasted hundreds of years."
     },
     {
      "name": "Money cowrie shells",
-     "what": "Small shells used as money in parts of Africa and Asia. You need a heavy bag of them to buy something big.",
      "icon": "🐚",
+     "what": "Small shells used as money in parts of Africa and Asia.",
      "pass": [
       "lasts",
       "count"
      ],
-     "ok": "Right! Shells last and are easy to count, but a big buy needs a heavy bag, and not everyone trusted them.",
-     "why": {
-      "lasts": "Shells last a long time.",
-      "carry": "Read again: a big buy needs a heavy bag of shells.",
-      "count": "You can count shells one by one.",
-      "trust": "Read again: shells were not trusted everywhere."
-     }
+     "ok": "Right! Shells last and are easy to count. A big buy needs a heavy bag, and not everyone trusted them."
     },
     {
-     "name": "A rock from the yard",
-     "what": "A small rock. Anyone can pick one up for free.",
-     "icon": "🪨",
+     "name": "A block of salt",
+     "icon": "🧂",
+     "what": "Used as money in Ethiopia long ago. It melts when it gets wet, and the blocks are heavy.",
      "pass": [
-      "lasts",
-      "carry",
-      "count"
+      "trust"
      ],
-     "ok": "Right! A rock lasts and is easy to carry and count, but no one agrees it is worth something.",
-     "why": {
-      "lasts": "Does a rock fall apart? It lasts.",
-      "carry": "A small rock fits in your pocket.",
-      "count": "You can count rocks.",
-      "trust": "Would a store take a rock anyone can pick up? Not trusted."
-     }
+     "ok": "Right! People trusted salt long ago, but it melts and it is heavy to carry."
     },
     {
-     "name": "An ice cube",
-     "what": "A cube of frozen water.",
-     "icon": "🧊",
+     "name": "A paper bill",
+     "icon": "💵",
+     "what": "A U.S. $5 bill from 1861. Paper can tear and wear out.",
      "pass": [
       "carry",
-      "count"
+      "count",
+      "trust"
      ],
-     "ok": "Right! You can carry and count ice cubes, but they melt, and no one agrees they are worth something.",
-     "why": {
-      "lasts": "What happens to ice on a warm day? It melts.",
-      "carry": "An ice cube is easy to carry.",
-      "count": "You can count ice cubes.",
-      "trust": "Would a store take an ice cube? Not trusted."
-     }
+     "ok": "Right! A bill is light, easy to count and trusted. Paper only kind of lasts."
     }
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
      "lead": "What makes good money?",
@@ -244,7 +279,67 @@
     "worth something"
    ]
   },
-  "full": "All four objects are tested, and your 2 sentences have 20 words or more."
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w25a",
+    "q": "Before there was money, how did people get what they needed?",
+    "choices": [
+     "They traded goods, like fish for grain.",
+     "They used credit cards.",
+     "They printed their own paper bills.",
+     "They asked a bank for coins."
+    ],
+    "key": "They traded goods, like fish for grain.",
+    "hint": "Think about the coastal town and the valley farm.",
+    "ok": "Yes! People traded goods for goods.",
+    "sum": "Before money, people traded goods, like fish for grain.",
+    "src": "Before there were coins and bills, people traded fish for grain or eggs for cloth."
+   },
+   {
+    "id": "w25b",
+    "q": "Which money passed all four tests?",
+    "choices": [
+     "Gold and silver coins",
+     "Cowrie shells",
+     "Blocks of salt",
+     "Paper bills"
+    ],
+    "key": "Gold and silver coins",
+    "hint": "Paper only kind of lasts. Salt melts. Shells are heavy in big bags.",
+    "ok": "Yes! Gold and silver coins passed all four tests.",
+    "sum": "Gold and silver coins passed all four tests of good money.",
+    "src": "Gold and silver coins passed all four tests"
+   },
+   {
+    "id": "w25c",
+    "q": "Why were cowrie shells not perfect money?",
+    "choices": [
+     "You needed a heavy bag of them to buy something big.",
+     "They melted in the rain.",
+     "They broke apart in a few days.",
+     "Nobody could count them."
+    ],
+    "key": "You needed a heavy bag of them to buy something big.",
+    "hint": "Shells last and are easy to count. Think about a big buy.",
+    "ok": "Yes! A big buy needed a heavy bag of shells.",
+    "sum": "Cowrie shells were not perfect money because a big buy needed a heavy bag of them.",
+    "src": "But you needed a heavy bag of them to buy something big"
+   }
+  ],
+  "notes": {
+   "lead": "Which object failed the most tests? Why?",
+   "starter": "The object that failed the most tests was ..."
+  },
+  "evidence": {
+   "lead": "Why did people start using money instead of only trading? Use the lesson.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "If you could invent new money, what would it be? Would it pass all four tests?",
+   "starter": "My money would be ..."
+  }
  },
- "audioPending": "Q4: brief, step3 and extra are scripted, not recorded (Bethany 19 Nov 2026). Shared clips reused."
+ "audioPending": "Q4: brief, step3 and extra are scripted, not recorded (Bethany 19 Nov 2026). Shared clips reused.",
+ "kit": 2
 }

@@ -46,60 +46,74 @@
   "note": "Visitors arrive soon! Please build a four-part exhibit in the gallery."
  },
  "opti": {
-  "brief": "Curators, a strong exhibit has four parts: a map, a source, a community and a virtue. Build all four in the gallery, then send a photo.",
+  "brief": "Curators, a strong exhibit has four parts. Build all four in the gallery, then send me one photo.",
   "collections": "No headset today? Come to the collections room. Play the game, then tell me what you found."
  },
  "voice": {
-  "brief": "Curators, a strong exhibit has four parts: a map, a source, a community and a virtue. Build all four in the gallery, then send a photo.",
+  "brief": "Curators, a strong exhibit has four parts. Build all four in the gallery, then send me one photo.",
   "step1": "Before your headset, look at the models. Each one has a gray search word.",
   "step2": "Open the On-Demand app. Click Explore. Type the map word, click the map, then click Begin Solo.",
-  "step3": "Find an open wall. Make four spots: map, source, community, virtue. Put the right models in each spot.",
+  "step3": "Make four spots in a row: map, source, community, virtue. Put each part’s models in its spot.",
   "step4": "Open Library, then Camera. Fit your whole diorama in the tablet. Click Take photo, then send it on the Canvas tab.",
   "step5": "Press the Meta button and click Quit. Then check that your photo is in the Canvas assignment.",
   "extra": "Have more time? Make each model big enough for a visitor to see from far away.",
   "collections": "No headset today? Come to the collections room. Play the game, then tell me what you found."
  },
  "vr": {
-  "h3": "Build the Four-Part Exhibit",
-  "look": "An <b>exhibit</b> is a display that teaches visitors. A strong exhibit has four parts: a <b>map</b>, a <b>source</b> (something real from the past), a <b>community connection</b>, and a <b>virtue</b>.",
+  "h3": "Build the Final Exhibit",
+  "look": "An <b>exhibit</b> is a display that teaches visitors. A strong exhibit has four parts: a map, a source, a community connection, and a virtue.",
   "groups": [
    {
-    "title": "One model for each part",
+    "title": "Four exhibit parts (7 pieces)",
     "models": [
      {
       "name": "Relief Globe",
       "word": "Globe",
       "icon": "🌍",
-      "alt": "A globe",
-      "why": "Map: where in the world"
+      "alt": "Relief Globe",
+      "why": "Map: where the place is"
      },
      {
       "name": "Compass Rose",
       "word": "Compass",
       "icon": "🧭",
-      "alt": "A compass rose",
-      "why": "Map: which direction"
+      "alt": "Compass Rose",
+      "why": "Map: which way is north"
      },
      {
       "name": "Quill Brown",
       "word": "Quill",
       "icon": "🪶",
-      "alt": "A feather pen",
-      "why": "Source: people wrote things down long ago"
+      "alt": "Quill Brown",
+      "why": "Source: who said so"
      },
      {
       "name": "Modern House",
-      "word": "House",
+      "word": "Modern",
       "icon": "🏠",
-      "alt": "A house",
-      "why": "Community: where people live together"
+      "alt": "Modern House",
+      "why": "Community: where people live"
+     },
+     {
+      "name": "Western Town - Woman Idle",
+      "word": "Woman Idle",
+      "icon": "🧍‍♀️",
+      "alt": "Western Town - Woman Idle",
+      "why": "Community: the people who live there"
+     },
+     {
+      "name": "Western Town - Businessman Idle",
+      "word": "Businessman Idle",
+      "icon": "🧍",
+      "alt": "Western Town - Businessman Idle",
+      "why": "Community: the people who live there"
      },
      {
       "name": "Book - Courage",
       "word": "Courage",
-      "icon": "📕",
-      "alt": "A red book",
-      "why": "Virtue: courage"
+      "icon": "📗",
+      "alt": "Book - Courage",
+      "why": "Virtue: what we can learn"
      }
     ]
    }
@@ -112,15 +126,15 @@
     "html": "<p>These are the models you will use. In VR, type the <b>gray word</b> in the <b>Models</b> search box to find each one.</p>@MODELS@<p>In VR, this page is on the <b>Canvas</b> tab too.</p>"
    },
    {
+    "where": "🥽 In VR",
     "title": "Go in",
     "clip": "step2",
-    "where": "🥽 In VR",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Gallery</b> in <b>Filter environments</b>. Click <b>Optima Gallery</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Gallery</b> in <b>Filter environments</b>. Click <b>Optima Gallery</b>, then <b>Begin Solo</b>.</p>"
    },
    {
     "title": "Build the exhibit",
     "clip": "step3",
-    "html": "<p>Find an open wall or corner in the gallery. Make 4 spots in a row: <b>map</b>, <b>source</b>, <b>community</b>, <b>virtue</b>.</p><p>Put the <b>globe</b> and <b>compass rose</b> in the map spot, the <b>quill</b> in the source spot, the <b>house</b> in the community spot, and the <b>Courage</b> book in the virtue spot.</p>"
+    "html": "<p>Find an open wall or corner in the gallery. Make 4 spots in a row: map, source, community, virtue.</p><p>Put the <b>globe</b> and <b>compass rose</b> in the map spot, and the <b>quill</b> in the source spot.</p><p>Put the <b>house</b> and the <b>2 people</b> in the community spot. Put the <b>Courage book</b> in the virtue spot.</p>"
    },
    {
     "title": "Take your photo and send it",
@@ -131,7 +145,7 @@
     "where": "✅ After",
     "title": "Check and leave",
     "clip": "step5",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment. Not there? Open <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
@@ -139,7 +153,7 @@
    "clip": "extra",
    "html": "Make every model big enough for a visitor to see from far away."
   },
-  "full": "One photo that shows all four parts of your exhibit."
+  "full": "One photo: 4 spots in a row with all 7 models."
  },
  "studio": {
   "kicker": "Collections Day · no headset",
@@ -159,46 +173,56 @@
    "done": "Your panel is complete! A map, a source, a community and a virtue, all easy for a visitor to read.",
    "parts": [
     {
-     "name": "Map",
-     "icon": "🗺️",
-     "q": "Which map label helps a visitor most?",
+     "name": "Title",
+     "icon": "🏷️",
+     "q": "Which title tells a visitor what the exhibit is about?",
      "choices": [
       {
-       "text": "Florida is in the Southeast region, on a peninsula between the Gulf and the Atlantic.",
+       "text": "My Exhibit",
+       "good": false,
+       "why": "Every exhibit belongs to someone. What is this one about?"
+      },
+      {
+       "text": "Florida: How Trade Feeds Our Community",
        "good": true,
-       "why": "Yes! It names the region and the place clearly."
+       "why": "Yes! It names the place and the big idea."
       },
       {
-       "text": "Florida is the best state in the world.",
+       "text": "Look Over Here!",
        "good": false,
-       "why": "That is an opinion, not a map fact."
+       "why": "That gets attention, but it does not say what the exhibit is about."
       },
       {
-       "text": "Florida is somewhere.",
+       "text": "Stuff I Learned This Year",
        "good": false,
-       "why": "Too vague. Where is it?"
+       "why": "A visitor still does not know the topic."
       }
      ]
     },
     {
      "name": "Source",
      "icon": "📜",
-     "q": "Which source label tells the truth?",
+     "q": "Which source label tells the visitor who said so?",
      "choices": [
       {
-       "text": "A real photo I made up the date for.",
+       "text": "An old paper.",
        "good": false,
-       "why": "Honesty: never make up a date."
+       "why": "Which paper? Who made it, and when?"
+      },
+      {
+       "text": "A picture I drew of the Constitution.",
+       "good": false,
+       "why": "Your drawing is not from 1787. A source should be real."
       },
       {
        "text": "Page 1 of the U.S. Constitution, 1787, National Archives.",
        "good": true,
-       "why": "Yes! It says what it is, when, and where it comes from."
+       "why": "Yes! It says what it is, when it is from, and where it is kept."
       },
       {
-       "text": "An old paper.",
+       "text": "A source about something important.",
        "good": false,
-       "why": "Too vague. What is it, and when?"
+       "why": "A visitor still does not know what the source is."
       }
      ]
     },
@@ -208,19 +232,24 @@
      "q": "Which line connects the exhibit to a real community?",
      "choices": [
       {
-       "text": "Communities are things.",
+       "text": "Communities are important.",
        "good": false,
-       "why": "That does not tell a visitor anything."
+       "why": "True, but which community? What do people do there?"
       },
       {
-       "text": "Nobody helps anybody.",
+       "text": "People live in places.",
        "good": false,
-       "why": "That is not true, and not kind."
+       "why": "Which place? Name a real community."
       },
       {
-       "text": "In my town, people trade at the market and vote at the library.",
+       "text": "My exhibit is about a community.",
+       "good": false,
+       "why": "Tell the visitor which one, and what people do there."
+      },
+      {
+       "text": "In my town, people vote at the library and shop at the market.",
        "good": true,
-       "why": "Yes! It shows real people doing real things."
+       "why": "Yes! A real town and real things people do."
       }
      ]
     },
@@ -232,24 +261,28 @@
       {
        "text": "Courage: Frederick Douglass spoke for freedom, even when it was dangerous.",
        "good": true,
-       "why": "Yes! It names a virtue and shows a real person living it."
-      },
-      {
-       "text": "Virtues are good.",
-       "good": false,
-       "why": "Which virtue? Show it in action."
+       "why": "Yes! A real person showing courage."
       },
       {
        "text": "Courage means never being scared.",
        "good": false,
-       "why": "Courage means doing right even when you are scared."
+       "why": "Brave people can feel scared. Courage is acting anyway."
+      },
+      {
+       "text": "Virtues are good.",
+       "good": false,
+       "why": "Which virtue? Who showed it?"
+      },
+      {
+       "text": "Courage is my favorite word.",
+       "good": false,
+       "why": "Show the virtue in action, with a real person or place."
       }
      ]
     }
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
      "lead": "Which part of your exhibit is strongest?",
@@ -271,7 +304,67 @@
     "honesty"
    ]
   },
-  "full": "All four frames are filled, and your 2 sentences have 20 words or more."
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w32a",
+    "q": "Which part of an exhibit answers \"Who said so?\"",
+    "choices": [
+     "The source",
+     "The map",
+     "The virtue",
+     "The community connection"
+    ],
+    "key": "The source",
+    "hint": "Real curators back things up with a photo, chart, quote or document.",
+    "ok": "Yes! The source shows who said so.",
+    "sum": "The source part of an exhibit shows the visitor who said so.",
+    "src": "This shows the visitor who said so"
+   },
+   {
+    "id": "w32b",
+    "q": "What should map evidence show a visitor?",
+    "choices": [
+     "Where the place is",
+     "Which virtue the people show",
+     "Who wrote the source",
+     "How the curator feels"
+    ],
+    "key": "Where the place is",
+    "hint": "Maps answer the question Where?",
+    "ok": "Yes! Map evidence shows where.",
+    "sum": "Map evidence shows the visitor where the place is.",
+    "src": "This shows the visitor where"
+   },
+   {
+    "id": "w32c",
+    "q": "Why do exhibit labels need to be short and clear?",
+    "choices": [
+     "A visitor only has a few seconds at each exhibit.",
+     "Long labels cost more money.",
+     "Visitors do not like museums.",
+     "Short labels use bigger words."
+    ],
+    "key": "A visitor only has a few seconds at each exhibit.",
+    "hint": "Think about a visitor walking through a busy museum.",
+    "ok": "Yes! Visitors only have a few seconds.",
+    "sum": "Labels must be short and clear because a visitor only has a few seconds at each exhibit.",
+    "src": "A visitor only has a few seconds at each exhibit."
+   }
+  ],
+  "notes": {
+   "lead": "Which weak label was hardest to spot?",
+   "starter": "The hardest weak label was ..."
+  },
+  "evidence": {
+   "lead": "What makes a label strong? Use the lesson.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "What would you put in your own exhibit about your town?",
+   "starter": "My exhibit would show ... because ..."
+  }
  },
- "audioPending": "Q4: brief, step3 and extra are scripted, not recorded (Bethany 19 Nov 2026). Shared clips reused."
+ "audioPending": "Q4: brief, step3 and extra are scripted, not recorded (Bethany 19 Nov 2026). Shared clips reused.",
+ "kit": 2
 }

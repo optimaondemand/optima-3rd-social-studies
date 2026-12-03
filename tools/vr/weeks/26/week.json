@@ -43,64 +43,72 @@
   "img": "boat",
   "alt": "An old black and white photo of workers loading bunches of bananas onto a ship at a dock",
   "cap": "Workers load bananas onto a steamship bound for Boston, Port Antonio, Jamaica, before 1921.",
-  "note": "Our trade routes map needs a cargo ship. Please load one with goods from many regions!"
+  "note": "Our trade routes map needs a ship. Please load one with goods from three regions!"
  },
  "opti": {
-  "brief": "Curators, each region has its own resources. Load a steamship with goods from four regions, then send me one photo.",
+  "brief": "Curators, goods travel from places with plenty to places that need them. Load a trade route ship, then send me one photo.",
   "collections": "No headset today? Come to the collections room. Play the game, then tell me what you found."
  },
  "voice": {
-  "brief": "Curators, each region has its own resources. Load a steamship with goods from four regions, then send me one photo.",
+  "brief": "Curators, goods travel from places with plenty to places that need them. Load a trade route ship, then send me one photo.",
   "step1": "Before your headset, look at the models. Each one has a gray search word.",
   "step2": "Open the On-Demand app. Click Explore. Type the map word, click the map, then click Begin Solo.",
-  "step3": "Walk onto the deck. Put the crates in a row. Then put the bananas, lumber, wheat and orange on the deck.",
+  "step3": "Put the compass at the front. Then make three stops: bananas at the back, oranges in the middle, lumber near the front, with crates between.",
   "step4": "Open Library, then Camera. Fit your whole diorama in the tablet. Click Take photo, then send it on the Canvas tab.",
   "step5": "Press the Meta button and click Quit. Then check that your photo is in the Canvas assignment.",
-  "extra": "Have more time? Put the bananas at the front, like the banana ship going to Boston.",
+  "extra": "Have more time? Turn the bananas to face the front, like the old banana ship to Boston.",
   "collections": "No headset today? Come to the collections room. Play the game, then tell me what you found."
  },
  "vr": {
-  "h3": "Build the Cargo Deck",
-  "look": "<b>Cargo</b> is the goods a ship carries. Each model is a resource from a different region.",
+  "h3": "Build the Trade Route Ship",
+  "look": "A <b>trade route</b> is the path goods travel, from a place with plenty to a place in need. Your ship stops at three places. Each stop loads what that place has plenty of.",
   "groups": [
    {
-    "title": "Cargo from four regions (7 pieces)",
+    "title": "Three stops (7 pieces)",
     "models": [
      {
       "name": "Banana Bunch",
       "word": "Banana",
       "icon": "🍌",
-      "alt": "A bunch of bananas",
-      "why": "From the warm Caribbean islands"
-     },
-     {
-      "name": "Lumber 1",
-      "word": "Lumber",
-      "icon": "🪵",
-      "alt": "A stack of cut wood",
-      "why": "From Canada's big forests"
-     },
-     {
-      "name": "Wheat Stage 4",
-      "word": "Wheat",
-      "icon": "🌾",
-      "alt": "A wheat plant",
-      "why": "From the U.S. prairies"
+      "alt": "Banana Bunch",
+      "why": "Stop 1, the Caribbean: bananas grow in warm weather",
+      "count": 2
      },
      {
       "name": "Optima Domi Orange",
       "word": "Orange",
       "icon": "🍊",
-      "alt": "An orange",
-      "why": "From Florida orange groves"
+      "alt": "Optima Domi Orange",
+      "why": "Stop 2, Florida: oranges",
+      "count": 3
      },
+     {
+      "name": "Lumber 1",
+      "word": "Lumber",
+      "icon": "🪵",
+      "alt": "Lumber 1",
+      "why": "Stop 3, Canada: timber from huge forests",
+      "count": 2
+     }
+    ]
+   },
+   {
+    "title": "The ship (4 pieces)",
+    "models": [
      {
       "name": "Crate",
       "word": "Crate",
-      "count": 3,
       "icon": "📦",
-      "alt": "A wooden crate",
-      "why": "Crates hold the cargo on the trip"
+      "alt": "Crate",
+      "why": "Cargo boxes between the stops",
+      "count": 3
+     },
+     {
+      "name": "Compass Rose",
+      "word": "Compass",
+      "icon": "🧭",
+      "alt": "Compass Rose",
+      "why": "At the front, pointing north"
      }
     ]
    }
@@ -113,15 +121,15 @@
     "html": "<p>These are the models you will use. In VR, type the <b>gray word</b> in the <b>Models</b> search box to find each one.</p>@MODELS@<p>In VR, this page is on the <b>Canvas</b> tab too.</p>"
    },
    {
+    "where": "🥽 In VR",
     "title": "Go in",
     "clip": "step2",
-    "where": "🥽 In VR",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Steam</b> in <b>Filter environments</b>. Click <b>Immigrant Steam Ship (Day)</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Steam</b> in <b>Filter environments</b>. Click <b>Immigrant Steam Ship (Day)</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Load the deck",
+    "title": "Load the ship",
     "clip": "step3",
-    "html": "<p>Walk onto the deck of the ship. Put the 3 <b>crates</b> in a row.</p><p>Put one good on each part of the deck: the <b>bananas</b>, the <b>lumber</b>, the <b>wheat</b> and the <b>orange</b>.</p>"
+    "html": "<p>Walk onto the deck. Put the <b>compass</b> at the front of the ship, pointing north.</p><p>Make three stops from back to front. Put the <b>bananas</b> at the back, the <b>oranges</b> in the middle and the <b>lumber</b> near the front. Put a <b>crate</b> between the stops.</p>"
    },
    {
     "title": "Take your photo and send it",
@@ -132,15 +140,15 @@
     "where": "✅ After",
     "title": "Check and leave",
     "clip": "step5",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment. Not there? Open <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
    "after": 3,
    "clip": "extra",
-   "html": "Put the bananas closest to the front. In the old photo, the ship was taking bananas to Boston."
+   "html": "Turn the bananas to face the front. In the old photo, a ship like this carried bananas north to Boston."
   },
-  "full": "One photo that shows the crates and all 4 goods on the deck."
+  "full": "One photo: 3 stops in a row, 3 crates and the compass (11 models)."
  },
  "studio": {
   "kicker": "Collections Day · no headset",
@@ -162,24 +170,17 @@
    "places": [
     {
      "key": "can",
-     "name": "Canada: forests, too cold for oranges",
+     "name": "Canada: forests and oil",
      "icon": "🍁",
      "x": 40,
      "y": 9
     },
     {
      "key": "pra",
-     "name": "Prairie farms: wheat, few trees",
+     "name": "U.S. Prairies: wheat and corn",
      "icon": "🌾",
      "x": 30,
      "y": 30
-    },
-    {
-     "key": "bos",
-     "name": "Boston: a cold city by the Atlantic",
-     "icon": "🏙️",
-     "x": 80,
-     "y": 22
     },
     {
      "key": "fla",
@@ -190,14 +191,14 @@
     },
     {
      "key": "mex",
-     "name": "Mexico: avocados",
+     "name": "Mexico: avocados and peppers",
      "icon": "🥑",
      "x": 22,
      "y": 56
     },
     {
      "key": "car",
-     "name": "Caribbean: bananas, too warm for wheat",
+     "name": "Caribbean: bananas, sugarcane and coffee",
      "icon": "🍌",
      "x": 84,
      "y": 60
@@ -205,49 +206,48 @@
    ],
    "cargo": [
     {
-     "name": "Bananas",
-     "what": "They grow in warm weather. Send them to the cold city by the Atlantic.",
-     "icon": "🍌",
-     "from": "car",
-     "to": "bos",
-     "ok": "Yes! Bananas went by steamship from Jamaica to Boston."
-    },
-    {
      "name": "Timber (wood)",
-     "what": "Canada has huge forests. Send it to the place with few trees.",
      "icon": "🪵",
+     "what": "Wood for building. Send it south to the flat farm country.",
      "from": "can",
      "to": "pra",
-     "ok": "Yes! The prairie is a sea of grass with few trees, so farms need wood."
+     "ok": "Yes! Canadian timber goes south to the U.S. Prairies."
     },
     {
      "name": "Oranges",
-     "what": "Florida grows them. Send them to the place too cold for orange trees.",
      "icon": "🍊",
+     "what": "They need warm weather to grow. Send them to the cold country in the north.",
      "from": "fla",
      "to": "can",
-     "ok": "Yes! Oranges ship to stores far from any orange tree."
+     "ok": "Yes! Florida oranges travel north to Canada."
     },
     {
      "name": "Wheat",
-     "what": "The prairies grow plenty. Send it to the islands too warm for wheat.",
      "icon": "🌾",
+     "what": "Grain for bread. Send it south, across the border.",
      "from": "pra",
-     "to": "car",
-     "ok": "Yes! Wheat travels to places that cannot grow it."
+     "to": "mex",
+     "ok": "Yes! Prairie wheat goes south to Mexico."
     },
     {
      "name": "Avocados",
-     "what": "Mexico grows them. Send them to the cold city by the Atlantic.",
      "icon": "🥑",
+     "what": "They grow in warm hills. Send them north to the farm country in the middle.",
      "from": "mex",
-     "to": "bos",
-     "ok": "Yes! Avocados from Mexico travel north to cold cities."
+     "to": "pra",
+     "ok": "Yes! Mexican avocados go north to the U.S. Prairies."
+    },
+    {
+     "name": "Bananas",
+     "icon": "🍌",
+     "what": "They grow only where it is warm. Send them to the coldest country on the map.",
+     "from": "car",
+     "to": "can",
+     "ok": "Yes! Caribbean bananas travel north to Canada."
     }
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
      "lead": "Pick one route. What travels?",
@@ -269,7 +269,67 @@
     "bananas"
    ]
   },
-  "full": "All five routes are drawn, and your 2 sentences have 20 words or more."
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w26a",
+    "q": "What does Canada send south?",
+    "choices": [
+     "Timber and fuel",
+     "Bananas and coffee",
+     "Oranges",
+     "Avocados and peppers"
+    ],
+    "key": "Timber and fuel",
+    "hint": "Canada has huge forests and oil.",
+    "ok": "Yes! Canada sends timber and fuel south.",
+    "sum": "Canada sends timber and fuel south.",
+    "src": "so it sends timber and fuel south"
+   },
+   {
+    "id": "w26b",
+    "q": "Long ago, what carried goods along trade routes?",
+    "choices": [
+     "Sailing ships, steamships, and wagons",
+     "Trucks, trains, and planes",
+     "Cargo ships with computers",
+     "Cars on highways"
+    ],
+    "key": "Sailing ships, steamships, and wagons",
+    "hint": "Trucks and planes are how goods travel today. Think long ago.",
+    "ok": "Yes! Long ago, ships and wagons carried the goods.",
+    "sum": "Long ago, sailing ships, steamships and wagons carried goods on trade routes.",
+    "src": "Long ago the arrows were sailing ships, steamships, and wagons."
+   },
+   {
+    "id": "w26c",
+    "q": "Why do Caribbean islands grow bananas, sugarcane, and coffee?",
+    "choices": [
+     "They have warm weather that northern regions do not have.",
+     "They have huge forests.",
+     "They have cold, snowy winters.",
+     "They have flat prairie soil."
+    ],
+    "key": "They have warm weather that northern regions do not have.",
+    "hint": "Bananas only grow where it is warm all year.",
+    "ok": "Yes! Warm weather lets the islands grow them.",
+    "sum": "Caribbean islands grow bananas, sugarcane and coffee in warm weather the north does not have.",
+    "src": "grow bananas, sugarcane, and coffee in warm weather that no northern region has"
+   }
+  ],
+  "notes": {
+   "lead": "Which route was the longest on the map?",
+   "starter": "The longest route was ..."
+  },
+  "evidence": {
+   "lead": "Prove that one route goes from plenty to scarcity. Use the lesson.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "What food in your home might have traveled on a trade route?",
+   "starter": "The ... in my home might come from ... because ..."
+  }
  },
- "audioPending": "Q4: brief, step3 and extra are scripted, not recorded (Bethany 19 Nov 2026). Shared clips reused."
+ "audioPending": "Q4: brief, step3 and extra are scripted, not recorded (Bethany 19 Nov 2026). Shared clips reused.",
+ "kit": 2
 }

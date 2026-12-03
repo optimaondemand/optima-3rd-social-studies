@@ -19,7 +19,7 @@
  "badge": {
   "emoji": "🎀",
   "name": "Honest Scale Ribbon",
-  "line": "Only VR curators earn this one. You scouted an old market town and named what keeps a market honest."
+  "line": "Only VR curators earn this one. You built an honest stall and told what keeps a market fair."
  },
  "stamp": "Collections Day · Museum stamp",
  "hook": {
@@ -43,62 +43,118 @@
   "img": "scale",
   "alt": "An old black and white photo of a man standing next to a pile of old scales and weights",
   "cap": "A scale inspector in Seattle, 1917, with scales that weighed things the wrong way.",
-  "note": "Honesty and responsibility hold a market together. Please visit an old market town and tell me how!"
+  "note": "Honesty and responsibility hold a market together. Please build an honest stall and tell me how!"
  },
  "opti": {
-  "brief": "Curators, a market only works when people are honest and keep their promises. Visit an old town with shops, then record a short video.",
+  "brief": "Curators, honesty and responsibility hold a market together. Build an honest market stall, then record a short video for me.",
   "collections": "No headset today? Come to the collections room. Play the game, then tell me what you found."
  },
  "voice": {
-  "brief": "Curators, a market only works when people are honest and keep their promises. Visit an old town with shops, then record a short video.",
-  "step1": "Before your headset, read about the place. Then press Practice and say your two sentences before the timer ends.",
+  "brief": "Curators, honesty and responsibility hold a market together. Build an honest market stall, then record a short video for me.",
+  "step1": "Before your headset, look at the models and their gray search words. Then practice your two sentences.",
   "step2": "Open the On-Demand app. Click Explore. Type the map word, click the map, then click Begin Solo.",
-  "step3": "Move with the thumbstick. Walk down the street. Look at the shops, and think about what each one sells.",
+  "step3": "Put the table near a shop, with the scale on top. Add the flour, basket and apples. Put the coins by the scale.",
   "step4": "Open Library, then Camera. Click Record video and say your two sentences. Click again to stop. Then send it on the Canvas tab.",
   "step5": "Press the Meta button and click Quit. Then open the Canvas assignment and check that your video is there.",
-  "extra": "Have more time? Stop by one shop and tell me what it might sell.",
+  "extra": "Have more time? Put one flour sack on the scale, as if you are weighing it the right way.",
   "collections": "No headset today? Come to the collections room. Play the game, then tell me what you found."
  },
  "vr": {
-  "h3": "Scout the Market Town",
-  "look": "<b>Colonial Williamsburg</b> is an old town in Virginia with shops. <b>Honesty</b> means telling the truth. <b>Responsibility</b> means doing what you said you would do.",
-  "groups": [],
+  "h3": "Build the Honest Market Stall",
+  "look": "<b>Honesty</b> means telling the truth. <b>Responsibility</b> means doing what you said you would do. Your stall shows a seller who has both.",
+  "groups": [
+   {
+    "title": "The stall (3 pieces)",
+    "models": [
+     {
+      "name": "Williamsburg - Wooden Table",
+      "word": "Wooden Table",
+      "icon": "🪵",
+      "alt": "Williamsburg - Wooden Table",
+      "why": "The seller's stall"
+     },
+     {
+      "name": "Optima Domi Scale",
+      "word": "Scale",
+      "icon": "⚖️",
+      "alt": "Optima Domi Scale",
+      "why": "A scale that weighs the right way"
+     },
+     {
+      "name": "Basket",
+      "word": "Basket",
+      "icon": "🧺",
+      "alt": "Basket",
+      "why": "Goods for sale"
+     }
+    ]
+   },
+   {
+    "title": "Goods and money (7 pieces)",
+    "models": [
+     {
+      "name": "Flour Sack",
+      "word": "Flour",
+      "icon": "🛍️",
+      "alt": "Flour Sack",
+      "why": "Full sacks, just as promised",
+      "count": 2
+     },
+     {
+      "name": "Apple 1",
+      "word": "Apple",
+      "icon": "🍎",
+      "alt": "Apple 1",
+      "why": "Apples sold as they really are",
+      "count": 3
+     },
+     {
+      "name": "Gold Coin",
+      "word": "Gold Coin",
+      "icon": "🪙",
+      "alt": "Gold Coin",
+      "why": "Fair pay and the right change",
+      "count": 2
+     }
+    ]
+   }
+  ],
   "steps": [
    {
     "where": "🖥️ Before your headset",
     "title": "Get ready",
     "clip": "step1",
-    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab too.</p>"
+    "html": "@PLACE@<p>These are the models you will use. In VR, type the <b>gray word</b> in the <b>Models</b> search box to find each one.</p>@MODELS@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice them before the timer ends.</p>@TIMER@"
    },
    {
+    "where": "🥽 In VR",
     "title": "Go in",
     "clip": "step2",
-    "where": "🥽 In VR",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Williamsburg</b> in <b>Filter environments</b>. Click <b>Colonial Williamsburg</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Williamsburg</b> in <b>Filter environments</b>. Click <b>Colonial Williamsburg</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Scout the shops",
+    "title": "Build the stall",
     "clip": "step3",
-    "html": "<p>Move with the <b>thumbstick</b>. Walk down the street. Look at the shops and their signs. Think about what each shop sells.</p>"
+    "html": "<p>Find a spot on the street near a shop. Put the <b>table</b> down, with the <b>scale</b> on top.</p><p>Put the <b>flour sacks</b>, the <b>basket</b> and the <b>apples</b> on the table. Put the <b>coins</b> next to the scale.</p>"
    },
    {
     "title": "Record your video and send it",
     "clip": "step4",
-    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Move the tablet until the street and the shops fit.</p><p>Click <b>Record video</b>. Say your 2 sentences. Click it again to stop.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 Want to fix it? Record a new video and send it again.</div>"
+    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your build in the tablet.</p><p>Click <b>Record video</b> and say your 2 sentences. Click it again to stop.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, then <b>Use this file</b> and <b>Submit to Canvas</b>.</p><div class=\"vr-how\">🔁 Want to fix it? Record a new video and send it again.</div>"
    },
    {
     "where": "✅ After",
     "title": "Check and leave",
     "clip": "step5",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment. Not there? Open <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
    "after": 3,
    "clip": "extra",
-   "html": "Stop in front of one shop while you record, and tell Opti what it might sell."
+   "html": "Put one flour sack on the scale, as if you are weighing it the right way."
   },
-  "full": "One video, 30 seconds or less, that shows the shops while you say both sentences.",
+  "full": "One video of 30 seconds or less. It shows your stall (10 models).",
   "place": [
    {
     "img": "pier",
@@ -108,15 +164,15 @@
    }
   ],
   "say": [
-   "This is a town with shops, and I see ___.",
-   "An honest shopkeeper ___."
+   "At my honest stall, the scale ___.",
+   "A market only works when people ___."
   ],
   "seconds": 30
  },
  "studio": {
   "kicker": "Collections Day · no headset",
   "title": "Market Stories",
-  "look": "Four short stories from a market. In each one, a person has to choose what to do. The <b>trust meter</b> at the top fills up when the market stays honest.",
+  "look": "Three short stories from a market. In each one, a person has to choose.",
   "do": "Read the story. Tap what an honest, responsible person would do.",
   "game": {
    "type": "dilemma",
@@ -129,7 +185,7 @@
     "meter": "Trust in the market"
    },
    "miss": "Think again. Would that keep the buyer's trust?",
-   "done": "The trust meter is full! Honesty and responsibility hold the market together.",
+   "done": "The trust meter is full!",
    "rounds": [
     {
      "who": "Ana the fisher",
@@ -138,33 +194,37 @@
      "q": "What should Ana say?",
      "options": [
       "\"Yes, today!\" so the buyer pays more.",
-      "\"I caught them yesterday. They are still good, and the price is lower.\"",
-      "Say nothing and look away."
+      "\"I caught them yesterday. They are still good.\"",
+      "Say they are from today, but lower the price.",
+      "Say nothing and let the buyer guess."
      ],
      "right": 1,
-     "ok": "Yes! Ana told the truth about what she is selling.",
+     "ok": "Yes! Ana told the truth.",
      "miss": [
       "That is not the truth. The buyer would stop trusting Ana.",
       "",
+      "A lower price does not make a false answer honest.",
       "Hiding the truth is not honest either."
      ]
     },
     {
      "who": "Ben the baker",
      "icon": "⚖️",
-     "scene": "Ben's scale shows a little too much. Each bag of flour weighs less than it says.",
+     "scene": "Ben's scale is wrong. Each bag of flour weighs less than it says.",
      "q": "What should Ben do?",
      "options": [
       "Keep using it. No one will know.",
-      "Fix the scale so it weighs the right way.",
-      "Charge more for flour."
+      "Fix the scale so it weighs right.",
+      "Charge less, but keep the wrong scale.",
+      "Use the wrong scale only on busy days."
      ],
      "right": 1,
-     "ok": "Yes! An honest seller weighs things the right way.",
+     "ok": "Yes! Honest sellers weigh things right.",
      "miss": [
       "The buyers would be cheated, even if they never find out.",
       "",
-      "That does not fix the wrong weight."
+      "The bags still weigh less than they say.",
+      "Cheating on busy days is still cheating."
      ]
     },
     {
@@ -173,40 +233,23 @@
      "scene": "Cora promised 10 sacks of grain by Friday. A storm slowed her down.",
      "q": "What is the responsible thing to do?",
      "options": [
-      "Tell the buyer early, and bring the grain as soon as she can.",
-      "Never bring the grain.",
-      "Bring 5 sacks and say it is 10."
+      "Tell the buyer early, and bring it soon.",
+      "Bring 5 sacks and say it is 10.",
+      "Say nothing and hope the buyer forgets.",
+      "Sell the grain to someone who pays more."
      ],
      "right": 0,
-     "ok": "Yes! Cora keeps her promise, even when it gets harder.",
+     "ok": "Yes! Cora keeps her promise.",
      "miss": [
       "",
-      "Breaking a promise hurts trust.",
-      "That is not honest. The buyer counts on 10 sacks."
-     ]
-    },
-    {
-     "who": "Dev the buyer",
-     "icon": "🪙",
-     "scene": "Dev pays for apples. The seller gives back too much change by mistake.",
-     "q": "What should Dev do?",
-     "options": [
-      "Keep the extra money.",
-      "Give the extra money back to the seller.",
-      "Buy more apples with it."
-     ],
-     "right": 1,
-     "ok": "Yes! Buyers are honest too. Dev pays what he agreed to pay.",
-     "miss": [
-      "That money belongs to the seller.",
-      "",
-      "That money is not Dev's to spend."
+      "That is not honest. The buyer counts on 10 sacks.",
+      "The buyer is waiting. Telling early is the responsible thing.",
+      "Cora made a promise to this buyer."
      ]
     }
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
      "lead": "What does honesty look like in a market?",
@@ -228,7 +271,67 @@
     "buyer"
    ]
   },
-  "full": "All four stories are done, and your 2 sentences have 20 words or more."
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w27a",
+    "q": "Why did towns long ago hire inspectors?",
+    "choices": [
+     "To check that scales weighed right",
+     "To set every price",
+     "To sell goods for the town",
+     "To count the bank’s money"
+    ],
+    "key": "To check that scales weighed right",
+    "hint": "Think about Ben the baker and his scale.",
+    "ok": "Yes! Inspectors checked that scales weighed right.",
+    "sum": "Long ago, towns hired inspectors to check that scales weighed right.",
+    "src": "Long ago, towns hired inspectors to make sure sellers used scales that weighed right."
+   },
+   {
+    "id": "w27b",
+    "q": "Why did the fish-for-grain trade work?",
+    "choices": [
+     "Both sides told the truth.",
+     "The fisher gave away his fish.",
+     "The farmer paid in gold.",
+     "Neither side had a scarcity."
+    ],
+    "key": "Both sides told the truth.",
+    "hint": "Think about what each side said about its goods.",
+    "ok": "Yes! Both sides told the truth about their goods.",
+    "sum": "The trade worked because the fisher and the farmer each told the truth.",
+    "src": "The trade tables only worked because the fisher told the truth about the fish and the farmer told the truth about the grain."
+   },
+   {
+    "id": "w27c",
+    "q": "A seller cheats. What happens next?",
+    "choices": [
+     "Buyers talk and do not come back.",
+     "The seller gets rich for good.",
+     "Nobody ever finds out.",
+     "Buyers pay more next time."
+    ],
+    "key": "Buyers talk and do not come back.",
+    "hint": "Think about what buyers tell each other.",
+    "ok": "Yes! Buyers do not come back to a seller they cannot trust.",
+    "sum": "A seller who cheats loses buyers, because buyers talk to each other.",
+    "src": "But buyers talk to each other, and they do not come back to a seller they can"
+   }
+  ],
+  "notes": {
+   "lead": "Which story was hardest to decide? Why?",
+   "starter": "The hardest story was ..."
+  },
+  "evidence": {
+   "lead": "Why does honesty matter when nobody is watching? Use the lesson.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "Tell about a time you were honest, even when it was hard.",
+   "starter": "One time I was honest when ..."
+  }
  },
- "audioPending": "Q4: brief, step3 and extra are scripted, not recorded (Bethany 19 Nov 2026). Shared clips reused."
+ "audioPending": "Q4: brief, step3 and extra are scripted, not recorded (Bethany 19 Nov 2026). Shared clips reused.",
+ "kit": 2
 }

@@ -69,40 +69,46 @@
      {
       "name": "Corn Stage 4",
       "word": "Corn",
-      "count": 2,
       "icon": "🌽",
-      "alt": "A tall corn plant"
+      "alt": "A tall corn plant",
+      "why": "Field corn grows in rich, dark soil",
+      "count": 2
      },
      {
       "name": "Wheat Stage 4",
       "word": "Wheat",
-      "count": 2,
       "icon": "🌾",
-      "alt": "A wheat plant"
+      "alt": "A wheat plant",
+      "why": "Wheat and other grains: the Breadbasket",
+      "count": 2
      },
      {
       "name": "OptimaED Dairy Cow",
       "word": "Cow",
       "icon": "🐄",
-      "alt": "A dairy cow"
+      "alt": "A dairy cow",
+      "why": "Wisconsin is famous for milk and cheese"
      },
      {
       "name": "OptimaEd Pig",
       "word": "Pig",
       "icon": "🐖",
-      "alt": "A pig"
+      "alt": "A pig",
+      "why": "Most field corn becomes animal feed"
      },
      {
       "name": "Plow",
       "word": "Plow",
       "icon": "🚜",
-      "alt": "An old farm plow"
+      "alt": "An old farm plow",
+      "why": "Settlers plowed the prairie"
      },
      {
       "name": "Cargo Truck",
       "word": "Cargo",
       "icon": "🚚",
-      "alt": "A cargo truck"
+      "alt": "A cargo truck",
+      "why": "Food travels to cities far away"
      }
     ]
    }
@@ -115,15 +121,15 @@
     "html": "<p>These are the models you will use. In VR, type the <b>gray word</b> in the <b>Models</b> search box to find each one.</p>@MODELS@<p>In VR, this page is on the <b>Canvas</b> tab too.</p>"
    },
    {
+    "where": "🥽 In VR",
     "title": "Go in",
     "clip": "step2",
-    "where": "🥽 In VR",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Countryside</b> in <b>Filter environments</b>. Click <b>The Countryside</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Countryside</b> in <b>Filter environments</b>. Click <b>The Countryside</b>, then <b>Begin Solo</b>.</p>"
    },
    {
     "title": "Build the farm",
     "clip": "step3",
-    "html": "<p>Find a flat spot. Put the <b>plow</b> at the edge, then rows of <b>corn</b> and <b>wheat</b>. Put the <b>cow</b> and <b>pig</b> nearby, and the <b>truck</b> at the end, ready for the city.</p>"
+    "html": "<p>Find a flat spot. Put the <b>plow</b> at the edge, then rows of <b>corn</b> and <b>wheat</b>.</p><p>Put the <b>cow</b> and <b>pig</b> nearby, and the <b>truck</b> at the end, ready for the city.</p>"
    },
    {
     "title": "Take your photo and send it",
@@ -134,7 +140,7 @@
     "where": "✅ After",
     "title": "Check and leave",
     "clip": "step5",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment. Not there? Open <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
@@ -142,7 +148,7 @@
    "clip": "extra",
    "html": "Line up the corn and wheat in straight rows, like a real Midwest field."
   },
-  "full": "One photo that shows the field, the animals and the truck."
+  "full": "One photo that shows the field, the animals and the truck (8 models)."
  },
  "studio": {
   "kicker": "Collections Day · no headset",
@@ -194,7 +200,7 @@
      "hint": "The corn is tall now. What does the farmer do?"
     },
     {
-     "name": "A truck or train carries it to a city",
+     "name": "A truck, train or ship carries it far away",
      "icon": "🚚",
      "ok": "Yes! Trucks, trains and ships carry crops.",
      "hint": "The corn is picked. How does it leave the farm?"
@@ -208,7 +214,6 @@
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
      "lead": "Why is the Midwest good for farming?",
@@ -230,6 +235,66 @@
     "city"
    ]
   },
-  "full": "All six steps are in order, and your 2 sentences have 20 words or more."
- }
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w20a",
+    "q": "How did the Midwest's rich, dark soil form?",
+    "choices": [
+     "Prairie grass grew, died, and rotted into the ground.",
+     "Rivers dropped sand from the mountains.",
+     "Volcanoes covered the land with ash.",
+     "Farmers carried it in from the coast."
+    ],
+    "key": "Prairie grass grew, died, and rotted into the ground.",
+    "hint": "Long ago, most of the Midwest was a sea of tall grass.",
+    "ok": "Yes! Prairie grass built the soil over thousands of years.",
+    "sum": "Midwest soil formed as prairie grass grew, died and rotted into the ground.",
+    "src": "as prairie grass grew, died, and rotted into the ground"
+   },
+   {
+    "id": "w20b",
+    "q": "What is most Midwest corn used for?",
+    "choices": [
+     "Animal feed, foods, and fuel",
+     "Sweet corn to eat on the cob",
+     "Building homes and barns",
+     "Making maple syrup"
+    ],
+    "key": "Animal feed, foods, and fuel",
+    "hint": "Most Midwest corn is field corn, not sweet corn.",
+    "ok": "Yes! Field corn feeds animals and makes foods and fuel.",
+    "sum": "Most Midwest corn is field corn, used for animal feed, foods and fuel.",
+    "src": "used for animal feed, foods, and fuel"
+   },
+   {
+    "id": "w20c",
+    "q": "Why are Midwest summers good for corn?",
+    "choices": [
+     "They are hot and humid.",
+     "They are cold and snowy.",
+     "They are dry like a desert.",
+     "They are cool and foggy."
+    ],
+    "key": "They are hot and humid.",
+    "hint": "Corn and soybeans like warm, wet weather.",
+    "ok": "Yes! Hot, humid summers help corn grow.",
+    "sum": "Hot, humid Midwest summers are good for growing corn.",
+    "src": "Summers are hot and humid, perfect for growing corn and soybeans."
+   }
+  ],
+  "notes": {
+   "lead": "Which step in the order game was hardest?",
+   "starter": "The hardest step was ..."
+  },
+  "evidence": {
+   "lead": "Is the Midwest only farms? Use a fact from the lesson.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "Some people call the Midwest \"flyover country.\" What would you tell them?",
+   "starter": "I would tell them ... because ..."
+  }
+ },
+ "kit": 2
 }

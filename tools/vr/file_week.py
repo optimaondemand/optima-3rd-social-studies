@@ -32,13 +32,14 @@ for c, t in W['voice'].items():
     else:
         report[c] = 'PENDING'
 for w in weeks:
-    subprocess.run(['python3', 'tools/vr/build_vr.py', '%s/%d/week.json' % (K, w), 'vr-%d.html' % w, '--repo'], check=True, stdout=subprocess.DEVNULL)
+    v2 = json.load(open('%s/%d/week.json' % (K, w), encoding='utf-8')).get('kit') == 2   # v2 weeks (18-33) use build_vr2.py; the week 17 pilot stays v1
+    subprocess.run(['python3', 'tools/vr/build_vr2.py' if v2 else 'tools/vr/build_vr.py', '%s/%d/week.json' % (K, w), 'vr-%d.html' % w, '--repo'], check=True, stdout=subprocess.DEVNULL)
 for w in weeks:
     a = 'assets/sparkle/vr-%d' % w
     os.makedirs(a + '/img', exist_ok=True); os.makedirs(a + '/audio', exist_ok=True)
     for f in glob.glob('%s/%d/img/*' % (K, w)): shutil.copy(f, a + '/img/')
     for f in glob.glob('%s/%d/audio/*.mp3' % (K, w)): shutil.copy(f, a + '/audio/')
-for f in ('vr.css', 'vr.js', 'museum-base.css'): shutil.copy('tools/vr/engine/' + f, 'assets/sparkle/vr/')
+for f in ('vr.css', 'vr.js', 'vr2.css', 'vr2.js', 'museum-base.css'): shutil.copy('tools/vr/engine/' + f, 'assets/sparkle/vr/')
 sys.path.insert(0, 'tools'); import cliplog
 raw = open('clip-log.json', encoding='utf-8').read(); old = json.loads(raw); rows = []
 inlog = {r['file'] for r in old}

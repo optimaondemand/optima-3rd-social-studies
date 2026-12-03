@@ -19,7 +19,7 @@
  "badge": {
   "emoji": "🎀",
   "name": "We the People Ribbon",
-  "line": "Only VR curators earn this one. You rebuilt the room where the Constitution was written."
+  "line": "Only VR curators earn this one. You showed how the power moves from the people to the leaders."
  },
  "stamp": "Collections Day · Museum stamp",
  "hook": {
@@ -43,63 +43,77 @@
   "img": "page1",
   "alt": "A whole page of old, cream-colored paper covered in brown handwriting, with big letters at the top",
   "cap": "Page 1 of the Constitution of the United States, 1787.",
-  "note": "In 1787, leaders wrote the Constitution in Philadelphia. Please build the table where they wrote it!"
+  "note": "In 1787, leaders wrote the Constitution in Philadelphia. Please build a model of where its power comes from!"
  },
  "opti": {
-  "brief": "Curators, in the summer of 1787, leaders wrote the Constitution in Philadelphia. Build their writing table, then send me one photo.",
+  "brief": "Curators, in our country the power comes from the people. Build a model that shows it, then send me one photo.",
   "collections": "No headset today? Come to the collections room. Play the game, then tell me what you found."
  },
  "voice": {
-  "brief": "Curators, in the summer of 1787, leaders wrote the Constitution in Philadelphia. Build their writing table, then send me one photo.",
+  "brief": "Curators, in our country the power comes from the people. Build a model that shows it, then send me one photo.",
   "step1": "Before your headset, look at the models. Each one has a gray search word.",
   "step2": "Open the On-Demand app. Click Explore. Type the map word, click the map, then click Begin Solo.",
-  "step3": "Find a table inside the hall. Put the book in the middle, the quills beside it, the clock nearby, and the monument in front.",
+  "step3": "Make a line. First the four people and the vote jar. Then the book and quill. Last, the White House for the leaders.",
   "step4": "Open Library, then Camera. Fit your whole diorama in the tablet. Click Take photo, then send it on the Canvas tab.",
   "step5": "Press the Meta button and click Quit. Then check that your photo is in the Canvas assignment.",
-  "extra": "Have more time? Put the quills on the book, as if someone is about to sign.",
+  "extra": "Have more time? Turn the White House to face the people. Leaders work for the people.",
   "collections": "No headset today? Come to the collections room. Play the game, then tell me what you found."
  },
  "vr": {
-  "h3": "Build the Writing Table",
-  "look": "A <b>constitution</b> is the written rules that set up a government. In 1787, leaders wrote the U.S. Constitution in <b>Independence Hall</b>, Philadelphia.",
+  "h3": "Build Power from the People",
+  "look": "In our country, the power comes from everyone, not from a king. Your build shows the power moving from the people to the leaders. The people vote, the Constitution sets the rules, and leaders follow them.",
   "groups": [
    {
-    "title": "The writing table",
+    "title": "The people (5 pieces)",
     "models": [
+     {
+      "name": "Western Town - Woman Idle",
+      "word": "Woman Idle",
+      "icon": "🧍‍♀️",
+      "alt": "Western Town - Woman Idle",
+      "why": "The people of the United States",
+      "count": 2
+     },
+     {
+      "name": "Western Town - Businessman Idle",
+      "word": "Businessman Idle",
+      "icon": "🧍",
+      "alt": "Western Town - Businessman Idle",
+      "why": "The people of the United States",
+      "count": 2
+     },
+     {
+      "name": "Glass Jar Tall (Optima Domi)",
+      "word": "Jar Tall",
+      "icon": "🗳️",
+      "alt": "Glass Jar Tall (Optima Domi)",
+      "why": "A ballot box: each voter gets one vote"
+     }
+    ]
+   },
+   {
+    "title": "The rules and the leaders (3 pieces)",
+    "models": [
+     {
+      "name": "Book - Community",
+      "word": "Community",
+      "icon": "📘",
+      "alt": "Book - Community",
+      "why": "The Constitution: the written rules"
+     },
      {
       "name": "Quill Brown",
       "word": "Quill",
       "icon": "🪶",
-      "alt": "A brown feather pen",
-      "why": "They wrote with feather pens"
+      "alt": "Quill Brown",
+      "why": "The pen that wrote it in 1787"
      },
      {
-      "name": "Quill White",
-      "word": "Quill",
-      "icon": "🪶",
-      "alt": "A white feather pen",
-      "why": "Many leaders signed it"
-     },
-     {
-      "name": "Book - Community",
-      "word": "Community",
-      "icon": "📗",
-      "alt": "A green book",
-      "why": "Stands for \"We the People\": everybody"
-     },
-     {
-      "name": "Analog Clock",
-      "word": "Clock",
-      "icon": "🕰️",
-      "alt": "A clock",
-      "why": "They worked all summer long"
-     },
-     {
-      "name": "Map Piece - Washington Monument",
-      "word": "Washington",
-      "icon": "🗼",
-      "alt": "A tall white monument",
-      "why": "George Washington led the meeting"
+      "name": "Map Piece - White House",
+      "word": "White House",
+      "icon": "🏛️",
+      "alt": "Map Piece - White House",
+      "why": "The President, who must follow the rules too"
      }
     ]
    }
@@ -112,15 +126,15 @@
     "html": "<p>These are the models you will use. In VR, type the <b>gray word</b> in the <b>Models</b> search box to find each one.</p>@MODELS@<p>In VR, this page is on the <b>Canvas</b> tab too.</p>"
    },
    {
+    "where": "🥽 In VR",
     "title": "Go in",
     "clip": "step2",
-    "where": "🥽 In VR",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Philadelphia</b> in <b>Filter environments</b>. Click <b>Philadelphia Independence Hall</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Philadelphia</b> in <b>Filter environments</b>. Click <b>Philadelphia Independence Hall</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Build the table",
+    "title": "Build the power line",
     "clip": "step3",
-    "html": "<p>Find a table or an open spot inside the hall. Put the <b>Community</b> book in the middle.</p><p>Put the 2 <b>quills</b> next to the book. Put the <b>clock</b> nearby.</p><p>Put the <b>Washington Monument</b> at the front, for George Washington.</p>"
+    "html": "<p>Find an open spot in the hall. Make a line from the door to the front.</p><p>First, the <b>4 people</b> and the <b>jar</b> for their votes. Next, the <b>Community book</b> and the <b>quill</b> for the Constitution. Last, the <b>White House</b> for the leaders.</p>"
    },
    {
     "title": "Take your photo and send it",
@@ -131,20 +145,20 @@
     "where": "✅ After",
     "title": "Check and leave",
     "clip": "step5",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment. Not there? Open <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
    "after": 3,
    "clip": "extra",
-   "html": "Put the quills on the book, as if someone is about to sign."
+   "html": "Turn the White House to face the people. Leaders work for the people."
   },
-  "full": "One photo that shows the table with all 5 kinds of models."
+  "full": "One photo of the line: 4 people, the vote jar, the Constitution and the White House (8 models)."
  },
  "studio": {
   "kicker": "Collections Day · no headset",
   "title": "Finish the Constitution Story",
-  "look": "Six sentences tell the story of the Constitution. Each one is missing a word. The word buttons are below. Some buttons do not fit anywhere.",
+  "look": "Six sentences tell the story of 1787. Each one is missing a word.",
   "do": "Read the sentence. Tap the missing word, or drag it into the blank.",
   "game": {
    "type": "fill",
@@ -161,60 +175,55 @@
     "alt": "The words We the People in big old handwriting"
    },
    "miss": "That word does not fit. Read the sentence again.",
-   "done": "The story is complete! In the United States, the power comes from the people.",
+   "done": "The story is complete! The people set up the government, and the people keep it working.",
    "words": [
-    "king",
-    "People",
     "Philadelphia",
-    "Rights",
-    "constitution",
-    "election",
+    "Britain",
+    "state",
+    "words",
+    "civility",
+    "volunteerism",
     "Boston",
-    "queen"
+    "France",
+    "pages",
+    "cooperation"
    ],
    "sentences": [
     {
-     "text": "In 1787, leaders met in a city called ___.",
-     "answer": "Philadelphia",
-     "ok": "Yes! They met in Philadelphia all summer."
+     "text": "In the summer of 1787, leaders met in a city called ___.",
+     "answer": "Philadelphia"
     },
     {
-     "text": "A ___ is the written rules that set up a government.",
-     "answer": "constitution",
-     "ok": "Yes! That is what a constitution is."
+     "text": "The country had been free from ___ for only a few years.",
+     "answer": "Britain"
     },
     {
-     "text": "The Constitution begins with three words: We the ___.",
-     "answer": "People",
-     "ok": "Yes! \"We the People.\" It begins with everybody."
+     "text": "Before the Constitution, each ___ had its own rules and its own money.",
+     "answer": "state"
     },
     {
-     "text": "The country's power comes from the people, not from a ___.",
-     "answer": "king",
-     "ok": "Yes! No king. The people choose their leaders."
+     "text": "The U.S. Constitution is one of the shortest in the world, about 4,500 ___.",
+     "answer": "words"
     },
     {
-     "text": "In an ___, each voter gets one vote.",
-     "answer": "election",
-     "ok": "Yes! In an election, all the votes are counted."
+     "text": "Good citizens show ___ by being polite, even when they disagree.",
+     "answer": "civility"
     },
     {
-     "text": "In 1791, the people added a list of their rights, called the Bill of ___.",
-     "answer": "Rights",
-     "ok": "Yes! The Bill of Rights."
+     "text": "Helping others without being paid is called ___.",
+     "answer": "volunteerism"
     }
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
-     "lead": "Where does the power come from?",
-     "starter": "In the United States, the power comes from ..."
+     "lead": "How do the people keep the country working?",
+     "starter": "The people keep the country working when they ..."
     },
     {
-     "lead": "How do people use their power?",
-     "starter": "People use their power when they ..."
+     "lead": "Why does every vote count?",
+     "starter": "Every vote counts because ..."
     }
    ],
    "chips": [
@@ -228,7 +237,67 @@
     "no king"
    ]
   },
-  "full": "All six sentences are finished, and your 2 sentences have 20 words or more."
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w28a",
+    "q": "How do the people use their power?",
+    "choices": [
+     "They vote in elections.",
+     "They follow a king.",
+     "They let the army decide.",
+     "They wait for the President to choose."
+    ],
+    "key": "They vote in elections.",
+    "hint": "In an election, each voter gets one vote.",
+    "ok": "Yes! The people use their power when they vote.",
+    "sum": "The people use their power when they vote in elections.",
+    "src": "How do the people use their power? They vote"
+   },
+   {
+    "id": "w28b",
+    "q": "What did the people add to the Constitution in 1791?",
+    "choices": [
+     "A list of their rights, the Bill of Rights",
+     "The Declaration of Independence",
+     "A new king",
+     "A list of state symbols"
+    ],
+    "key": "A list of their rights, the Bill of Rights",
+    "hint": "The Declaration came in 1776. This came after the Constitution.",
+    "ok": "Yes! In 1791, the people added the Bill of Rights.",
+    "sum": "In 1791, the people added the Bill of Rights to the Constitution.",
+    "src": "in 1791, the people added a list of their rights, called the Bill of Rights"
+   },
+   {
+    "id": "w28c",
+    "q": "What does the word part stitu mean?",
+    "choices": [
+     "To set up",
+     "To remember",
+     "One",
+     "Flower"
+    ],
+    "key": "To set up",
+    "hint": "A constitution sets up a government.",
+    "ok": "Yes! Stitu means to set up.",
+    "sum": "The word part stitu means to set up, like in constitution.",
+    "src": "means \"to set up\""
+   }
+  ],
+  "notes": {
+   "lead": "Which sentence was hardest to finish?",
+   "starter": "The hardest sentence was ..."
+  },
+  "evidence": {
+   "lead": "Show that the Constitution protects everyone. Use a fact from the lesson.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "How can a third grader help their community, like a good citizen?",
+   "starter": "I can help my community by ..."
+  }
  },
- "audioPending": "Q4: brief, step3 and extra are scripted, not recorded (Bethany 19 Nov 2026). Shared clips reused."
+ "audioPending": "Q4: brief, step3 and extra are scripted, not recorded (Bethany 19 Nov 2026). Shared clips reused.",
+ "kit": 2
 }

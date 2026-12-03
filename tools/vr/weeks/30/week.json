@@ -19,7 +19,7 @@
  "badge": {
   "emoji": "🎀",
   "name": "Holiday Ribbon",
-  "line": "Only VR curators earn this one. You built a place where Americans celebrate and remember."
+  "line": "Only VR curators earn this one. You built a holiday year that celebrates and remembers."
  },
  "stamp": "Collections Day · Museum stamp",
  "hook": {
@@ -43,63 +43,84 @@
   "img": "flag",
   "alt": "The Stars and Stripes flying high on a flagpole under a blue sky",
   "cap": "The Stars and Stripes. Flag Day, June 14, honors the flag itself.",
-  "note": "On patriotic holidays, many people visit the monuments in Washington, D.C. Please build a holiday walk!"
+  "note": "On patriotic holidays, people celebrate and remember. Please build a holiday year near the Capitol!"
  },
  "opti": {
-  "brief": "Curators, on patriotic holidays many people visit Washington, D.C. Build a holiday walk of monuments, then send me a photo.",
+  "brief": "Curators, some holidays are bright and some are quiet. Build a holiday year with two sides, then send me one photo.",
   "collections": "No headset today? Come to the collections room. Play the game, then tell me what you found."
  },
  "voice": {
-  "brief": "Curators, on patriotic holidays many people visit Washington, D.C. Build a holiday walk of monuments, then send me a photo.",
+  "brief": "Curators, some holidays are bright and some are quiet. Build a holiday year with two sides, then send me one photo.",
   "step1": "Before your headset, look at the models. Each one has a gray search word.",
   "step2": "Open the On-Demand app. Click Explore. Type the map word, click the map, then click Begin Solo.",
-  "step3": "Find an open space near the Capitol. Put the five models in a line, like a walk visitors can follow.",
+  "step3": "Make two sides. Statue, monument, book and quill go on the bright side. Flowers, candles and Lincoln go on the quiet side.",
   "step4": "Open Library, then Camera. Fit your whole diorama in the tablet. Click Take photo, then send it on the Canvas tab.",
   "step5": "Press the Meta button and click Quit. Then check that your photo is in the Canvas assignment.",
-  "extra": "Have more time? Leave room between the monuments, so visitors can stop at each one.",
+  "extra": "Have more time? Put each side in calendar order, from January to December.",
   "collections": "No headset today? Come to the collections room. Play the game, then tell me what you found."
  },
  "vr": {
-  "h3": "Build the Holiday Walk",
-  "look": "A <b>patriotic holiday</b> is a day a country sets aside to remember something important. A <b>monument</b> helps people remember.",
+  "h3": "Build the Holiday Year",
+  "look": "A <b>patriotic holiday</b> is a day a country sets aside to remember something important. Some holidays are bright: we celebrate. Some are quiet: we remember.",
   "groups": [
    {
-    "title": "Monuments for the holiday walk",
+    "title": "Bright side: we celebrate (4 pieces)",
     "models": [
+     {
+      "name": "Optima Domi Statue of Liberty",
+      "word": "Liberty",
+      "icon": "🗽",
+      "alt": "Optima Domi Statue of Liberty",
+      "why": "Independence Day: free from Britain’s king"
+     },
      {
       "name": "Map Piece - Washington Monument",
       "word": "Washington",
       "icon": "🗼",
-      "alt": "A tall white monument",
-      "why": "Presidents' Day"
+      "alt": "Map Piece - Washington Monument",
+      "why": "Presidents' Day: George Washington, our first President"
+     },
+     {
+      "name": "Book - Community",
+      "word": "Community",
+      "icon": "📘",
+      "alt": "Book - Community",
+      "why": "Constitution Day: the plan for our government"
+     },
+     {
+      "name": "Quill Brown",
+      "word": "Quill",
+      "icon": "🪶",
+      "alt": "Quill Brown",
+      "why": "Constitution Day: signed in 1787"
+     }
+    ]
+   },
+   {
+    "title": "Quiet side: we remember (5 pieces)",
+    "models": [
+     {
+      "name": "Flower Set 1",
+      "word": "Flower Set",
+      "icon": "💐",
+      "alt": "Flower Set 1",
+      "why": "Memorial Day: families place wreaths on graves",
+      "count": 2
+     },
+     {
+      "name": "Candle Small",
+      "word": "Candle Small",
+      "icon": "🕯️",
+      "alt": "Candle Small",
+      "why": "Moments of silence on remembering days",
+      "count": 2
      },
      {
       "name": "Map Piece - Lincoln Memorial",
       "word": "Lincoln",
       "icon": "🏛️",
-      "alt": "A white memorial with columns",
-      "why": "Presidents' Day"
-     },
-     {
-      "name": "Map Piece - Jefferson Memorial",
-      "word": "Jefferson",
-      "icon": "🏛️",
-      "alt": "A round memorial with a dome",
-      "why": "Independence Day: he wrote the Declaration"
-     },
-     {
-      "name": "Map Piece - White House",
-      "word": "White House",
-      "icon": "🏠",
-      "alt": "The White House",
-      "why": "Where the President works"
-     },
-     {
-      "name": "Optima Domi Statue of Liberty",
-      "word": "Liberty",
-      "icon": "🗽",
-      "alt": "The Statue of Liberty",
-      "why": "Freedom"
+      "alt": "Map Piece - Lincoln Memorial",
+      "why": "Martin Luther King Jr. Day: Dr. King led peaceful marches in Washington"
      }
     ]
    }
@@ -112,15 +133,15 @@
     "html": "<p>These are the models you will use. In VR, type the <b>gray word</b> in the <b>Models</b> search box to find each one.</p>@MODELS@<p>In VR, this page is on the <b>Canvas</b> tab too.</p>"
    },
    {
+    "where": "🥽 In VR",
     "title": "Go in",
     "clip": "step2",
-    "where": "🥽 In VR",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Capitol</b> in <b>Filter environments</b>. Click <b>United States Capitol</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Capitol</b> in <b>Filter environments</b>. Click <b>United States Capitol</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Build the walk",
+    "title": "Build the holiday year",
     "clip": "step3",
-    "html": "<p>Find an open space near the Capitol. Put the 5 models in a line, like a walk: <b>White House</b>, <b>Washington Monument</b>, <b>Lincoln Memorial</b>, <b>Jefferson Memorial</b>, <b>Statue of Liberty</b>.</p>"
+    "html": "<p>Find an open space near the Capitol. Make two sides with a path between them.</p><p>Bright side: the <b>Statue of Liberty</b>, the <b>Washington Monument</b>, the <b>book</b> and the <b>quill</b>.</p><p>Quiet side: the <b>flowers</b>, the <b>candles</b> and the <b>Lincoln Memorial</b>.</p>"
    },
    {
     "title": "Take your photo and send it",
@@ -131,21 +152,21 @@
     "where": "✅ After",
     "title": "Check and leave",
     "clip": "step5",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment. Not there? Open <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
    "after": 3,
    "clip": "extra",
-   "html": "Leave room between the monuments, so visitors can stop and remember at each one."
+   "html": "Put the models on each side in calendar order, from January to December."
   },
-  "full": "One photo that shows all 5 monuments in your holiday walk."
+  "full": "One photo: 2 sides, with 4 bright models and 5 quiet models (9 models)."
  },
  "studio": {
   "kicker": "Collections Day · no headset",
   "title": "The Holiday Calendar",
-  "look": "A calendar with all 12 months. Five holiday cards are waiting. Each card tells its date. Then you tell if it is a loud-and-bright day or a quiet-and-serious day.",
-  "do": "Step 1: tap the holiday's month. Step 2: tap the kind of day it is.",
+  "look": "A calendar with all 12 months. Four holiday cards are waiting for their months.",
+  "do": "Step 1: tap the holiday’s month. Step 2: tap the kind of day it is.",
   "game": {
    "type": "calendar",
    "cols": [
@@ -176,75 +197,68 @@
    "kinds": [
     {
      "key": "bright",
-     "name": "Loud and bright: we celebrate",
+     "name": "Bright: we celebrate",
      "icon": "🎆"
     },
     {
      "key": "quiet",
-     "name": "Quiet and serious: we remember",
+     "name": "Quiet: we remember",
      "icon": "🕯️"
+    },
+    {
+     "key": "both",
+     "name": "Both: we celebrate and remember",
+     "icon": "🔔"
     }
    ],
    "cards": [
     {
      "name": "Martin Luther King Jr. Day",
-     "when": "Third Monday of January",
      "icon": "🕊️",
      "month": 1,
      "kind": "quiet",
-     "honors": "It honors Dr.",
-     "okMonth": "Yes! January.",
+     "when": "A day of service",
+     "honors": "It honors Dr. King, who led peaceful marches for fair treatment.",
+     "okMonth": "Yes! The third Monday of January.",
      "ok": "Yes! A quieter day to remember Dr. King and serve others.",
      "miss": "This day is for remembering Dr. King and serving others."
     },
     {
      "name": "Memorial Day",
-     "when": "Last Monday of May",
      "icon": "🌹",
      "month": 5,
      "kind": "quiet",
-     "honors": "It honors people who died serving in the U.S.",
-     "okMonth": "Yes! May.",
+     "when": "A quiet day at the end of spring",
+     "honors": "It honors the men and women who died serving in the military.",
+     "okMonth": "Yes! The last Monday of May.",
      "ok": "Yes! A quiet, serious day of remembering.",
-     "miss": "Families visit graves on this day. Is that loud or quiet?"
+     "miss": "Families visit graves on this day. Is that bright or quiet?"
     },
     {
      "name": "Flag Day",
-     "when": "June 14",
      "icon": "⭐",
      "month": 6,
      "kind": "bright",
+     "when": "Flags fly on houses",
      "honors": "It honors the American flag, adopted on this day in 1777.",
-     "okMonth": "Yes! June.",
+     "okMonth": "Yes! June 14.",
      "ok": "Yes! A bright day to celebrate the flag.",
      "miss": "People proudly fly flags on this day. Is that a celebration?"
     },
     {
-     "name": "Independence Day",
-     "when": "July 4",
-     "icon": "🎆",
-     "month": 7,
-     "kind": "bright",
-     "honors": "It celebrates the Declaration of Independence in 1776.",
-     "okMonth": "Yes! July.",
-     "ok": "Yes! The big, loud, bright one.",
-     "miss": "Fireworks and parades! Is that loud or quiet?"
-    },
-    {
      "name": "Veterans Day",
-     "when": "November 11",
      "icon": "🎖️",
      "month": 11,
-     "kind": "quiet",
-     "honors": "It honors all the men and women who have served in the U.S.",
-     "okMonth": "Yes! November.",
-     "ok": "Yes! A serious day to thank and remember veterans.",
-     "miss": "This day thanks people who served. Is it a serious day?"
+     "kind": "both",
+     "when": "Thanks to all who served",
+     "honors": "It honors all the men and women who have served in the military.",
+     "okMonth": "Yes! November 11.",
+     "ok": "Yes! Veterans Day both celebrates and remembers.",
+     "miss": "This day thanks and remembers. Look for the third button."
     }
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
      "lead": "Pick one holiday. What does it honor?",
@@ -266,7 +280,67 @@
     "honor"
    ]
   },
-  "full": "All five holidays are on the calendar, and your 2 sentences have 20 words or more."
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w30a",
+    "q": "Who makes national holidays by law?",
+    "choices": [
+     "Congress",
+     "The President alone",
+     "Your town or city",
+     "The Florida lawmakers"
+    ],
+    "key": "Congress",
+    "hint": "Florida lists its own holidays. Think of the lawmakers for the whole country.",
+    "ok": "Yes! Congress makes national holidays by law.",
+    "sum": "Congress, the lawmakers for the whole country, makes national holidays.",
+    "src": "Congress, the lawmakers for the whole country, makes national holidays by law."
+   },
+   {
+    "id": "w30b",
+    "q": "How is Veterans Day different from Memorial Day?",
+    "choices": [
+     "Veterans Day is for all who served. Memorial Day is for those who died serving.",
+     "Memorial Day is for all who served. Veterans Day is for those who died serving.",
+     "They are the same day.",
+     "Veterans Day is only for Presidents."
+    ],
+    "key": "Veterans Day is for all who served. Memorial Day is for those who died serving.",
+    "hint": "Memorial Day is the quiet one in May.",
+    "ok": "Yes! Veterans Day is for all who served.",
+    "sum": "Veterans Day honors all who served. Memorial Day honors those who died serving.",
+    "src": "Different from Memorial Day, which is for those who died while serving."
+   },
+   {
+    "id": "w30c",
+    "q": "What do many families do on Memorial Day?",
+    "choices": [
+     "Place flags or wreaths on graves",
+     "Watch fireworks at picnics",
+     "Go to school as usual",
+     "Vote in an election"
+    ],
+    "key": "Place flags or wreaths on graves",
+    "hint": "Memorial Day is a quiet day of remembering.",
+    "ok": "Yes! Families remember the people who died serving.",
+    "sum": "On Memorial Day, many families place flags or wreaths on graves.",
+    "src": "Many families visit cemeteries and place flags or wreaths on graves."
+   }
+  ],
+  "notes": {
+   "lead": "Which holiday was hardest to place? Why?",
+   "starter": "The hardest holiday was ..."
+  },
+  "evidence": {
+   "lead": "Show the difference between a bright day and a quiet day. Use the lesson.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "Which holiday matters most to your family? Why?",
+   "starter": "The holiday that matters most to my family is ... because ..."
+  }
  },
- "audioPending": "Q4: brief, step3 and extra are scripted, not recorded (Bethany 19 Nov 2026). Shared clips reused."
+ "audioPending": "Q4: brief, step3 and extra are scripted, not recorded (Bethany 19 Nov 2026). Shared clips reused.",
+ "kit": 2
 }

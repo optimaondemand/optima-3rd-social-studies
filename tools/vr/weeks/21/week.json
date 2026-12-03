@@ -19,7 +19,7 @@
  "badge": {
   "emoji": "🎀",
   "name": "Wide West Ribbon",
-  "line": "Only VR curators earn this one. You scouted a town like the ones people built in the West."
+  "line": "Only VR curators earn this one. You built the West at work and told what makes it its own region."
  },
  "stamp": "Collections Day · Museum stamp",
  "hook": {
@@ -43,62 +43,117 @@
   "img": "rainier",
   "alt": "A tall snowy mountain behind a calm lake and dark green trees",
   "cap": "Mount Rainier in Washington, in the West.",
-  "note": "Long ago, people built new towns all over the West. Please visit one and tell me about it!"
+  "note": "Long ago, railroads crossed the West. Please build the West at work and tell me about it!"
  },
  "opti": {
-  "brief": "Curators, long ago people built new towns all across the West. Visit one in VR, then record a short video for me.",
+  "brief": "Curators, the West is the biggest region, with many kinds of work. Build the West at work, then record a short video.",
   "collections": "No headset today? Come to the collections room. Play the game, then tell me what you found."
  },
  "voice": {
-  "brief": "Curators, long ago people built new towns all across the West. Visit one in VR, then record a short video for me.",
-  "step1": "Before your headset, read about the place. Then press Practice and say your two sentences before the timer ends.",
+  "brief": "Curators, the West is the biggest region, with many kinds of work. Build the West at work, then record a short video.",
+  "step1": "Before your headset, look at the models and their gray search words. Then practice your two sentences.",
   "step2": "Open the On-Demand app. Click Explore. Type the map word, click the map, then click Begin Solo.",
-  "step3": "Move with the thumbstick. Walk down the main street. Look at the buildings and the train tracks.",
+  "step3": "Lay the three tracks and put the train on them. Then add the cows, fruit, fish and volcano along the line.",
   "step4": "Open Library, then Camera. Click Record video and say your two sentences. Click again to stop. Then send it on the Canvas tab.",
   "step5": "Press the Meta button and click Quit. Then open the Canvas assignment and check that your video is there.",
-  "extra": "Have more time? Turn slowly while you record, so I can see the whole main street.",
+  "extra": "Have more time? Put the train at the end of the track, as if it just crossed the mountains.",
   "collections": "No headset today? Come to the collections room. Play the game, then tell me what you found."
  },
  "vr": {
-  "h3": "Scout the Western Town",
-  "look": "The <b>West</b> is the biggest region. It has the Rocky Mountains, deserts, forests, Alaska and Hawaii. Long ago, people came west to farm, ranch, look for gold and build railroads.",
-  "groups": [],
+  "h3": "Build the West at Work",
+  "look": "The West is the biggest region. People there work on railroads, ranches, farms and fishing boats. Your build shows the land and the work of the West.",
+  "groups": [
+   {
+    "title": "The railroad (4 pieces)",
+    "models": [
+     {
+      "name": "Straight Train Track",
+      "word": "Straight",
+      "icon": "🛤️",
+      "alt": "Straight Train Track",
+      "why": "Chinese workers helped build railroads in the 1860s",
+      "count": 3
+     },
+     {
+      "name": "Western Town Green Train",
+      "word": "Green Train",
+      "icon": "🚂",
+      "alt": "Western Town Green Train",
+      "why": "Trains carried people and goods across the West"
+     }
+    ]
+   },
+   {
+    "title": "Land and work (5 pieces)",
+    "models": [
+     {
+      "name": "OptimaED Dairy Cow",
+      "word": "Cow",
+      "icon": "🐄",
+      "alt": "OptimaED Dairy Cow",
+      "why": "Ranches in Montana",
+      "count": 2
+     },
+     {
+      "name": "Fruit Basket",
+      "word": "Fruit Basket",
+      "icon": "🧺",
+      "alt": "Fruit Basket",
+      "why": "Fruit and almonds grown in California"
+     },
+     {
+      "name": "Striped Fish",
+      "word": "Striped",
+      "icon": "🐟",
+      "alt": "Striped Fish",
+      "why": "Fishing in Alaska"
+     },
+     {
+      "name": "Inactive Volcano",
+      "word": "Volcano",
+      "icon": "🌋",
+      "alt": "Inactive Volcano",
+      "why": "Volcanoes in the Cascades and Hawaii"
+     }
+    ]
+   }
+  ],
   "steps": [
    {
     "where": "🖥️ Before your headset",
     "title": "Get ready",
     "clip": "step1",
-    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab too.</p>"
+    "html": "@PLACE@<p>These are the models you will use. In VR, type the <b>gray word</b> in the <b>Models</b> search box to find each one.</p>@MODELS@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice them before the timer ends.</p>@TIMER@"
    },
    {
+    "where": "🥽 In VR",
     "title": "Go in",
     "clip": "step2",
-    "where": "🥽 In VR",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Western</b> in <b>Filter environments</b>. Click <b>Western Town</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Western</b> in <b>Filter environments</b>. Click <b>Western Town</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Scout the town",
+    "title": "Build the West at work",
     "clip": "step3",
-    "html": "<p>Move with the <b>thumbstick</b>. Walk down the main street. Look at the buildings and the train.</p>"
+    "html": "<p>Lay the <b>3 tracks</b> in a line down the street. Put the <b>train</b> on the tracks.</p><p>Along the tracks, put the <b>cows</b> for a ranch and the <b>fruit basket</b> for a farm. Put the <b>fish</b> for Alaska and the <b>volcano</b> at the end.</p>"
    },
    {
     "title": "Record your video and send it",
     "clip": "step4",
-    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Move the tablet until the street and the buildings fit.</p><p>Click <b>Record video</b>. Say your 2 sentences. Click it again to stop.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 Want to fix it? Record a new video and send it again.</div>"
+    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your build in the tablet.</p><p>Click <b>Record video</b> and say your 2 sentences. Click it again to stop.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, then <b>Use this file</b> and <b>Submit to Canvas</b>.</p><div class=\"vr-how\">🔁 Want to fix it? Record a new video and send it again.</div>"
    },
    {
     "where": "✅ After",
     "title": "Check and leave",
     "clip": "step5",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment. Not there? Open <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
    "after": 3,
    "clip": "extra",
-   "html": "Turn slowly while you record, so Opti sees the whole main street."
+   "html": "Put the train at the end of the track, as if it just crossed the mountains."
   },
-  "full": "One video, 30 seconds or less, that shows the town while you say both sentences.",
+  "full": "One video of 30 seconds or less. It shows the train, the tracks and 4 kinds of work (9 models).",
   "place": [
    {
     "img": "denver",
@@ -108,15 +163,15 @@
    }
   ],
   "say": [
-   "This is a town like the ones built in the West, and I see ___.",
-   "People came to the West to ___."
+   "My model shows people in the West ___.",
+   "The West is its own region because ___."
   ],
   "seconds": 30
  },
  "studio": {
   "kicker": "Collections Day · no headset",
   "title": "Which One Does Not Belong?",
-  "look": "Four rounds. Each round shows four museum cards about the West and the Southwest. Three cards belong together. One does not.",
+  "look": "Four rounds of four cards. In each round, one card does not belong.",
   "do": "Read the question. Tap the card that does NOT belong.",
   "game": {
    "type": "odd",
@@ -138,14 +193,14 @@
      "ok": "Yes! The Statue of Liberty is in the Northeast.",
      "items": [
       {
-       "name": "Mount Rainier, Washington",
-       "img": "rainier",
-       "alt": "A snowy mountain"
+       "name": "Mount St. Helens, Washington",
+       "icon": "🌋",
+       "alt": "A volcano"
       },
       {
-       "name": "Golden Gate Bridge, California",
-       "img": "gate",
-       "alt": "A red bridge over the water"
+       "name": "The Great Salt Lake, Utah",
+       "icon": "🏞️",
+       "alt": "A wide lake"
       },
       {
        "name": "Statue of Liberty, New York",
@@ -241,7 +296,6 @@
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
      "lead": "What makes the West its own region?",
@@ -262,6 +316,66 @@
     "Pacific Ocean"
    ]
   },
-  "full": "All four rounds are done, and your 2 sentences have 20 words or more."
- }
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w21a",
+    "q": "Who helped build the railroads in the West in the 1860s?",
+    "choices": [
+     "Chinese workers",
+     "Pilgrims from England",
+     "Spanish explorers",
+     "Farm workers led by Cesar Chavez"
+    ],
+    "key": "Chinese workers",
+    "hint": "Their families still live in the West today.",
+    "ok": "Yes! Chinese workers helped build the railroads.",
+    "sum": "Chinese workers helped build the railroads in the West in the 1860s.",
+    "src": "Chinese workers who helped build the railroads in the 1860s"
+   },
+   {
+    "id": "w21b",
+    "q": "Whose ancestors sailed to Hawaii about 1,000 years ago?",
+    "choices": [
+     "Native Hawaiians",
+     "Chinese railroad workers",
+     "The Shoshone",
+     "Spanish explorers"
+    ],
+    "key": "Native Hawaiians",
+    "hint": "Their families have lived on the islands the longest.",
+    "ok": "Yes! Native Hawaiian ancestors sailed there long ago.",
+    "sum": "The ancestors of Native Hawaiians sailed to the islands about 1,000 years ago.",
+    "src": "whose ancestors sailed to the islands about 1,000 years ago"
+   },
+   {
+    "id": "w21c",
+    "q": "Which mountains in the West have active volcanoes?",
+    "choices": [
+     "The Cascade Range",
+     "The Appalachian Mountains",
+     "The Rocky Mountains",
+     "The Ozark Mountains"
+    ],
+    "key": "The Cascade Range",
+    "hint": "Mount St. Helens is in this range, in Washington.",
+    "ok": "Yes! The Cascades have active volcanoes.",
+    "sum": "The Cascade Range in the West has active volcanoes.",
+    "src": "The Cascades have active volcanoes!"
+   }
+  ],
+  "notes": {
+   "lead": "Pick one round. Which card did NOT belong, and why?",
+   "starter": "In one round, the card that did not belong was ..."
+  },
+  "evidence": {
+   "lead": "Name one kind of work in the West. Use a fact from the lesson.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "Where in the West would you most like to visit? Why?",
+   "starter": "I would like to visit ... because ..."
+  }
+ },
+ "kit": 2
 }
