@@ -181,7 +181,7 @@ if re.search('[\U0001F1E6-\U0001F1FF]', txt): F('flag emoji (Windows shows lette
 if len(sys.argv) > 2:
     s = open(sys.argv[2], encoding='utf-8').read()
     s = re.sub(r'(?s)<details class="vr-help".*?</details>', '', s)
-    s = re.sub(r'(?s)<style.*?</style>|<script.*?</script>|<footer.*?</footer>|<textarea.*?</textarea>|<div class="bub">.*?</div>|<span class="vr-word">.*?</span>|<div class="vr-video".*?</video></div></div>|<div class="vr-badge".*?</div></div>|<div class="wl-details".*?</div>', '', s)
+    s = re.sub(r'(?s)<div id="optima-read-aloud">.*?<!-- END OPTIMA READ-ALOUD PLAYER -->|<style.*?</style>|<script.*?</script>|<footer.*?</footer>|<textarea.*?</textarea>|<div class="bub">.*?</div>|<span class="vr-word">.*?</span>|<div class="vr-video".*?</video></div></div>|<div class="vr-badge".*?</div></div>|<div class="wl-details".*?</div>', '', s)
     def wc(x): return len(re.findall(r"[A-Za-z0-9’']+", html.unescape(re.sub(r'<[^>]+>', ' ', x))))
     a = s.find('<section class="vr-pane on"'); b = s.find('<section class="vr-pane" id="vr-studio"')
     top, vr, st = wc(s[:a]), wc(s[a:b]), wc(s[b:])
