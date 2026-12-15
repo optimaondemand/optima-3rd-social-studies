@@ -1,0 +1,3340 @@
+{
+ "lessons": {
+  "3.09.03": {
+   "clips": [
+    {
+     "kind": "opti",
+     "slot": "lobby-1",
+     "text": "Hoo, Trade and Choice Curator! Four new booths just opened on the back wall. Visitors keep walking up to the wrong one. Read each visitor's wish, then send them to the booth that can help.",
+     "file": "audio/guide/g3ss-3-09-03-lobby-1.mp3",
+     "chars": 188,
+     "action": "record",
+     "credits": 188
+    },
+    {
+     "kind": "opti",
+     "slot": "backpack-1",
+     "text": "Meet Max and his backpack. Max will stop at five places and pay at each one. Watch the backpack. Some things go in, and some things can't.",
+     "file": "audio/guide/g3ss-3-09-03-backpack-1.mp3",
+     "chars": 138,
+     "action": "record",
+     "credits": 138
+    },
+    {
+     "kind": "opti",
+     "slot": "shops-1",
+     "text": "These two photos are real. They were taken more than eighty years ago. One shows apples for sale on a sidewalk. The other shows a shoemaker at work. Let's look closely.",
+     "file": "audio/guide/g3ss-3-09-03-shops-1.mp3",
+     "chars": 168,
+     "action": "record",
+     "credits": 168
+    },
+    {
+     "kind": "opti",
+     "slot": "workroom-1",
+     "text": "Word puzzle time! The word part vend means to sell. A vendor is a person who sells things. Find vend in three words.",
+     "file": "audio/guide/g3ss-3-09-03-workroom-1.mp3",
+     "chars": 116,
+     "action": "record",
+     "credits": 116
+    },
+    {
+     "kind": "opti",
+     "slot": "exhibit-1",
+     "text": "The head curator needs four labels for the booths. Write one sentence for each word. Then hang the signs and watch the visitors find the right booths!",
+     "file": "audio/guide/g3ss-3-09-03-exhibit-1.mp3",
+     "chars": 150,
+     "action": "record",
+     "credits": 150
+    },
+    {
+     "kind": "how",
+     "slot": "how-booths",
+     "text": "Read the wish card. Then tap the booth that can help, or drag the visitor to it.",
+     "file": "audio/guide/g3ss-3-09-03-how-booths.mp3",
+     "chars": 80,
+     "action": "record",
+     "credits": 80
+    },
+    {
+     "kind": "how",
+     "slot": "how-backpack",
+     "text": "Tap Pay at each stop and watch the backpack. Then say what Max got: a good or a service.",
+     "file": "audio/guide/g3ss-3-09-03-how-backpack.mp3",
+     "chars": 88,
+     "action": "record",
+     "credits": 88
+    },
+    {
+     "kind": "how",
+     "slot": "how-coins",
+     "text": "Read who needs what. Tap the person who sells it. Watch the coin travel.",
+     "file": "audio/guide/g3ss-3-09-03-how-coins.mp3",
+     "chars": 72,
+     "action": "record",
+     "credits": 72
+    }
+   ],
+   "words": [
+    {
+     "word": "service",
+     "file": "audio/words/g3ss-word-service.mp3",
+     "action": "record",
+     "credits": 7
+    },
+    {
+     "word": "buyer",
+     "file": "audio/words/g3ss-word-buyer.mp3",
+     "action": "record",
+     "credits": 5
+    },
+    {
+     "word": "seller",
+     "file": "audio/words/g3ss-word-seller.mp3",
+     "action": "record",
+     "credits": 6
+    },
+    {
+     "word": "barber",
+     "file": "audio/words/g3ss-word-barber.mp3",
+     "action": "record",
+     "credits": 6
+    },
+    {
+     "word": "shoe repair",
+     "file": "audio/words/g3ss-word-shoe-repair.mp3",
+     "action": "record",
+     "credits": 11
+    },
+    {
+     "word": "shoemaker",
+     "file": "audio/words/g3ss-word-shoemaker.mp3",
+     "action": "record",
+     "credits": 9
+    },
+    {
+     "word": "vendor",
+     "file": "audio/words/g3ss-word-vendor.mp3",
+     "action": "record",
+     "credits": 6
+    }
+   ],
+   "credits": 1050,
+   "budget": 1750
+  },
+  "3.09.04": {
+   "clips": [
+    {
+     "kind": "opti",
+     "slot": "lobby-1",
+     "text": "Hoo, Trade and Choice Curator! Before money, people traded things for things. You have a goat, and you want one loaf of bread. Let's see how long that takes.",
+     "file": "audio/guide/g3ss-3-09-04-lobby-1.mp3",
+     "chars": 157,
+     "action": "record",
+     "credits": 157
+    },
+    {
+     "kind": "opti",
+     "slot": "bench-1",
+     "text": "This is the Money Test Bench. Four things people have used as money sit on it. Each machine tests one rule. Run every test and watch what happens.",
+     "file": "audio/guide/g3ss-3-09-04-bench-1.mp3",
+     "chars": 146,
+     "action": "record",
+     "credits": 146
+    },
+    {
+     "kind": "opti",
+     "slot": "money-1",
+     "text": "These are real pieces of money from museums: a silver dollar from 1795, little cowrie shells, and a paper bill from 1861. Let's look closely.",
+     "file": "audio/guide/g3ss-3-09-04-money-1.mp3",
+     "chars": 141,
+     "action": "record",
+     "credits": 141
+    },
+    {
+     "kind": "opti",
+     "slot": "workroom-1",
+     "text": "Word puzzle time! The word part port means carry. Something portable is easy to carry. Find port in three words.",
+     "file": "audio/guide/g3ss-3-09-04-workroom-1.mp3",
+     "chars": 112,
+     "action": "record",
+     "credits": 112
+    },
+    {
+     "kind": "opti",
+     "slot": "exhibit-1",
+     "text": "A new card is on your desk. Would chocolate bars work as money? Test them with the four rules. Then put your chocolate in the money case.",
+     "file": "audio/guide/g3ss-3-09-04-exhibit-1.mp3",
+     "chars": 137,
+     "action": "record",
+     "credits": 137
+    },
+    {
+     "kind": "how",
+     "slot": "how-barter",
+     "text": "Tap a person to offer what you are holding. A trade only works if they want it.",
+     "file": "audio/guide/g3ss-3-09-04-how-barter.mp3",
+     "chars": 79,
+     "action": "record",
+     "credits": 79
+    },
+    {
+     "kind": "how",
+     "slot": "how-bench",
+     "text": "Run each machine, one at a time. Read what happened to each thing. Then answer two questions.",
+     "file": "audio/guide/g3ss-3-09-04-how-bench.mp3",
+     "chars": 93,
+     "action": "record",
+     "credits": 93
+    },
+    {
+     "kind": "how",
+     "slot": "how-trust",
+     "text": "Pay at each stall. Then flip the switch and try again.",
+     "file": "audio/guide/g3ss-3-09-04-how-trust.mp3",
+     "chars": 54,
+     "action": "record",
+     "credits": 54
+    }
+   ],
+   "words": [
+    {
+     "word": "money",
+     "file": "audio/words/g3ss-word-money.mp3",
+     "action": "record",
+     "credits": 5
+    },
+    {
+     "word": "durable",
+     "file": "audio/words/g3ss-word-durable.mp3",
+     "action": "record",
+     "credits": 7
+    },
+    {
+     "word": "portable",
+     "file": "audio/words/g3ss-word-portable.mp3",
+     "action": "record",
+     "credits": 8
+    },
+    {
+     "word": "divisible",
+     "file": "audio/words/g3ss-word-divisible.mp3",
+     "action": "record",
+     "credits": 9
+    },
+    {
+     "word": "trusted",
+     "file": "audio/words/g3ss-word-trusted.mp3",
+     "action": "record",
+     "credits": 7
+    },
+    {
+     "word": "cowrie shell",
+     "file": "audio/words/g3ss-word-cowrie-shell.mp3",
+     "action": "record",
+     "credits": 12
+    },
+    {
+     "word": "courage",
+     "file": "audio/words/g3ss-word-courage.mp3",
+     "action": "record",
+     "credits": 7
+    }
+   ],
+   "credits": 974,
+   "budget": 1750
+  },
+  "3.09.05": {
+   "clips": [
+    {
+     "kind": "opti",
+     "slot": "lobby-1",
+     "text": "Hoo, Trade and Choice Curator! You're on a trip with U.S. dollars in your pocket. Try to buy a snack in Canada, then in Mexico. Listen to what each seller says.",
+     "file": "audio/guide/g3ss-3-09-05-lobby-1.mp3",
+     "chars": 160,
+     "action": "record",
+     "credits": 160
+    },
+    {
+     "kind": "opti",
+     "slot": "trip-1",
+     "text": "Time for a bigger trip! At each stop, swap your U.S. dollars at the exchange booth. Then pay with the right money to buy a snack.",
+     "file": "audio/guide/g3ss-3-09-05-trip-1.mp3",
+     "chars": 129,
+     "action": "record",
+     "credits": 129
+    },
+    {
+     "kind": "opti",
+     "slot": "peso-1",
+     "text": "These are real, and they are more than two hundred years old. One silver coin from Mexico City was used all over North America. Let's look closely.",
+     "file": "audio/guide/g3ss-3-09-05-peso-1.mp3",
+     "chars": 147,
+     "action": "record",
+     "credits": 147
+    },
+    {
+     "kind": "opti",
+     "slot": "workroom-1",
+     "text": "Word puzzle time! The word part inter means between. International means between nations. Find inter in three words.",
+     "file": "audio/guide/g3ss-3-09-05-workroom-1.mp3",
+     "chars": 116,
+     "action": "record",
+     "credits": 116
+    },
+    {
+     "kind": "opti",
+     "slot": "exhibit-1",
+     "text": "The money case has three new sections. Write one sentence for each one, and one sentence about why every currency works. Then hang your panels!",
+     "file": "audio/guide/g3ss-3-09-05-exhibit-1.mp3",
+     "chars": 143,
+     "action": "record",
+     "credits": 143
+    },
+    {
+     "kind": "how",
+     "slot": "how-snack",
+     "text": "Tap Pay with U.S. dollars at each stand. Read what the seller says.",
+     "file": "audio/guide/g3ss-3-09-05-how-snack.mp3",
+     "chars": 67,
+     "action": "record",
+     "credits": 67
+    },
+    {
+     "kind": "how",
+     "slot": "how-trip",
+     "text": "At each stop, tap Exchange my money. Then pick the right money to buy a snack.",
+     "file": "audio/guide/g3ss-3-09-05-how-trip.mp3",
+     "chars": 78,
+     "action": "record",
+     "credits": 78
+    },
+    {
+     "kind": "how",
+     "slot": "how-islands",
+     "text": "Tap each glowing island to see its money. Then show the shared money.",
+     "file": "audio/guide/g3ss-3-09-05-how-islands.mp3",
+     "chars": 69,
+     "action": "record",
+     "credits": 69
+    }
+   ],
+   "words": [
+    {
+     "word": "currency",
+     "file": "audio/words/g3ss-word-currency.mp3",
+     "action": "record",
+     "credits": 8
+    },
+    {
+     "word": "Canadian dollar",
+     "file": "audio/words/g3ss-word-canadian-dollar.mp3",
+     "action": "record",
+     "credits": 15
+    },
+    {
+     "word": "Mexican peso",
+     "file": "audio/words/g3ss-word-mexican-peso.mp3",
+     "action": "record",
+     "credits": 12
+    },
+    {
+     "word": "Jamaican dollar",
+     "file": "audio/words/g3ss-word-jamaican-dollar.mp3",
+     "action": "record",
+     "credits": 15
+    },
+    {
+     "word": "Eastern Caribbean dollar",
+     "file": "audio/words/g3ss-word-eastern-caribbean-dollar.mp3",
+     "action": "record",
+     "credits": 24
+    },
+    {
+     "word": "loonie",
+     "file": "audio/words/g3ss-word-loonie.mp3",
+     "action": "record",
+     "credits": 6
+    },
+    {
+     "word": "international",
+     "file": "audio/words/g3ss-word-international.mp3",
+     "action": "record",
+     "credits": 13
+    }
+   ],
+   "credits": 1002,
+   "budget": 1750
+  },
+  "3.09.06": {
+   "clips": [
+    {
+     "kind": "opti",
+     "slot": "lobby-1",
+     "text": "Hoo, Trade and Choice Curator! This farm is in Canada. Let's plant two things here and watch what happens when the seasons change.",
+     "file": "audio/guide/g3ss-3-09-06-lobby-1.mp3",
+     "chars": 130,
+     "action": "record",
+     "credits": 130
+    },
+    {
+     "kind": "opti",
+     "slot": "routes-1",
+     "text": "Here's the curator's big map. Each crate holds something a region has plenty of. Send each crate to a region that needs it. Then pick how it travels.",
+     "file": "audio/guide/g3ss-3-09-06-routes-1.mp3",
+     "chars": 149,
+     "action": "record",
+     "credits": 149
+    },
+    {
+     "kind": "opti",
+     "slot": "boat-1",
+     "text": "This photo is more than one hundred years old. These workers in Jamaica are loading a ship. Let's look closely at what they're carrying and where it's going.",
+     "file": "audio/guide/g3ss-3-09-06-boat-1.mp3",
+     "chars": 157,
+     "action": "record",
+     "credits": 157
+    },
+    {
+     "kind": "opti",
+     "slot": "workroom-1",
+     "text": "Word puzzle time! The word part trans means across. Find trans in three words.",
+     "file": "audio/guide/g3ss-3-09-06-workroom-1.mp3",
+     "chars": 78,
+     "action": "record",
+     "credits": 78
+    },
+    {
+     "kind": "opti",
+     "slot": "exhibit-1",
+     "text": "Pick one trade route from the map. Write four sentences on its shipping tag. Then tie the tag on and send the cargo on its way!",
+     "file": "audio/guide/g3ss-3-09-06-exhibit-1.mp3",
+     "chars": 127,
+     "action": "record",
+     "credits": 127
+    },
+    {
+     "kind": "how",
+     "slot": "how-grow",
+     "text": "Plant the wheat. Then plant the orange tree. Then let winter come and watch what happens.",
+     "file": "audio/guide/g3ss-3-09-06-how-grow.mp3",
+     "chars": 89,
+     "action": "record",
+     "credits": 89
+    },
+    {
+     "kind": "how",
+     "slot": "how-routes",
+     "text": "Read the crate. Find a region that needs it in the chart. Drag the crate there, or tap that region. Then pick how it travels.",
+     "file": "audio/guide/g3ss-3-09-06-how-routes.mp3",
+     "chars": 125,
+     "action": "record",
+     "credits": 125
+    },
+    {
+     "kind": "how",
+     "slot": "how-breakfast",
+     "text": "Tap a food on the tray. Watch where it grew, and follow its arrow to your kitchen. Do all five.",
+     "file": "audio/guide/g3ss-3-09-06-how-breakfast.mp3",
+     "chars": 95,
+     "action": "record",
+     "credits": 95
+    }
+   ],
+   "words": [
+    {
+     "word": "trade route",
+     "file": "audio/words/g3ss-word-trade-route.mp3",
+     "action": "record",
+     "credits": 11
+    },
+    {
+     "word": "cargo",
+     "file": "audio/words/g3ss-word-cargo.mp3",
+     "action": "record",
+     "credits": 5
+    },
+    {
+     "word": "transport",
+     "file": "audio/words/g3ss-word-transport.mp3",
+     "action": "record",
+     "credits": 9
+    },
+    {
+     "word": "citrus",
+     "file": "audio/words/g3ss-word-citrus.mp3",
+     "action": "record",
+     "credits": 6
+    },
+    {
+     "word": "economist",
+     "file": "audio/words/g3ss-word-economist.mp3",
+     "action": "record",
+     "credits": 9
+    },
+    {
+     "word": "avocado",
+     "file": "audio/words/g3ss-word-avocado.mp3",
+     "action": "record",
+     "credits": 7
+    },
+    {
+     "word": "steamship",
+     "file": "audio/words/g3ss-word-steamship.mp3",
+     "action": "record",
+     "credits": 9
+    }
+   ],
+   "credits": 1006,
+   "budget": 1750
+  },
+  "3.09.07": {
+   "clips": [
+    {
+     "kind": "opti",
+     "slot": "lobby-1",
+     "text": "Hoo, Trade and Choice Curator! You came to this stand with five dollars to buy your lunch snack. But look, a shiny toy is blinking. Let's see what happens when you grab it.",
+     "file": "audio/guide/g3ss-3-09-07-lobby-1.mp3",
+     "chars": 172,
+     "action": "record",
+     "credits": 172
+    },
+    {
+     "kind": "opti",
+     "slot": "board-1",
+     "text": "This is the Decision Board. The town is asking: should we build a new harbor? Slide each tile into Costs or Benefits. Then decide how heavy each one is.",
+     "file": "audio/guide/g3ss-3-09-07-board-1.mp3",
+     "chars": 152,
+     "action": "record",
+     "credits": 152
+    },
+    {
+     "kind": "opti",
+     "slot": "harbor-1",
+     "text": "This photo is more than one hundred years old. It shows a new fish pier in Boston. One building is still going up. Let's look closely at the pier, the boats, and the builders.",
+     "file": "audio/guide/g3ss-3-09-07-harbor-1.mp3",
+     "chars": 175,
+     "action": "record",
+     "credits": 175
+    },
+    {
+     "kind": "opti",
+     "slot": "workroom-1",
+     "text": "Word puzzle time! The word part bene means good or well. Find bene in three words.",
+     "file": "audio/guide/g3ss-3-09-07-workroom-1.mp3",
+     "chars": 82,
+     "action": "record",
+     "credits": 82
+    },
+    {
+     "kind": "opti",
+     "slot": "exhibit-1",
+     "text": "Now the board is yours. A family has twenty dollars and one choice to make. Write your own cost tiles and benefit tiles. Then decide, and stamp it.",
+     "file": "audio/guide/g3ss-3-09-07-exhibit-1.mp3",
+     "chars": 147,
+     "action": "record",
+     "credits": 147
+    },
+    {
+     "kind": "how",
+     "slot": "how-stand",
+     "text": "Grab the shiny toy. Then try to buy your lunch snack. Then answer two questions.",
+     "file": "audio/guide/g3ss-3-09-07-how-stand.mp3",
+     "chars": 80,
+     "action": "record",
+     "credits": 80
+    },
+    {
+     "kind": "how",
+     "slot": "how-board",
+     "text": "Read the tile. Slide it into Costs or Benefits. When all eight are on the board, pick Heavy or Light for each one.",
+     "file": "audio/guide/g3ss-3-09-07-how-board.mp3",
+     "chars": 114,
+     "action": "record",
+     "credits": 114
+    },
+    {
+     "kind": "how",
+     "slot": "how-puppy",
+     "text": "Tap each thing around the puppy. Find four costs and two benefits.",
+     "file": "audio/guide/g3ss-3-09-07-how-puppy.mp3",
+     "chars": 66,
+     "action": "record",
+     "credits": 66
+    }
+   ],
+   "words": [
+    {
+     "word": "cost",
+     "file": "audio/words/g3ss-word-cost.mp3",
+     "action": "record",
+     "credits": 4
+    },
+    {
+     "word": "decision",
+     "file": "audio/words/g3ss-word-decision.mp3",
+     "action": "record",
+     "credits": 8
+    },
+    {
+     "word": "weigh",
+     "file": "audio/words/g3ss-word-weigh.mp3",
+     "action": "record",
+     "credits": 5
+    },
+    {
+     "word": "self-governance",
+     "file": "audio/words/g3ss-word-self-governance.mp3",
+     "action": "record",
+     "credits": 15
+    },
+    {
+     "word": "pier",
+     "file": "audio/words/g3ss-word-pier.mp3",
+     "action": "record",
+     "credits": 4
+    },
+    {
+     "word": "scaffolding",
+     "file": "audio/words/g3ss-word-scaffolding.mp3",
+     "action": "record",
+     "credits": 11
+    },
+    {
+     "word": "effort",
+     "file": "audio/words/g3ss-word-effort.mp3",
+     "action": "record",
+     "credits": 6
+    }
+   ],
+   "credits": 1041,
+   "budget": 1750
+  },
+  "3.09.08": {
+   "clips": [
+    {
+     "kind": "opti",
+     "slot": "lobby-1",
+     "text": "Hoo, Trade and Choice Curator! The Marketplace Hall is almost done. One gold frame on the back wall is still empty. Before you fill it, come see this little egg stand. Nobody is selling here. There is just a jar.",
+     "file": "audio/guide/g3ss-3-09-08-lobby-1.mp3",
+     "chars": 212,
+     "action": "record",
+     "credits": 212
+    },
+    {
+     "kind": "opti",
+     "slot": "markets-1",
+     "text": "Here are two markets. They have the same booths, the same money, and the same trade routes. Look inside each pair of booths. Then run the days and watch what happens.",
+     "file": "audio/guide/g3ss-3-09-08-markets-1.mp3",
+     "chars": 166,
+     "action": "record",
+     "credits": 166
+    },
+    {
+     "kind": "opti",
+     "slot": "photo-1",
+     "text": "This photo was taken in Seattle, Washington, in 1917. The men are city inspectors. Their job was to check the scales that sellers used. Let's look at what they found.",
+     "file": "audio/guide/g3ss-3-09-08-photo-1.mp3",
+     "chars": 166,
+     "action": "record",
+     "credits": 166
+    },
+    {
+     "kind": "opti",
+     "slot": "workroom-1",
+     "text": "Word puzzle time! The word parts spond and spons mean promise. Find them in three words.",
+     "file": "audio/guide/g3ss-3-09-08-workroom-1.mp3",
+     "chars": 88,
+     "action": "record",
+     "credits": 88
+    },
+    {
+     "kind": "opti",
+     "slot": "exhibit-1",
+     "text": "This is it, Curator. The gold frame is waiting. Pick four words from our hall. Then write your plaque one line at a time, and hang it.",
+     "file": "audio/guide/g3ss-3-09-08-exhibit-1.mp3",
+     "chars": 134,
+     "action": "record",
+     "credits": 134
+    },
+    {
+     "kind": "how",
+     "slot": "how-box",
+     "text": "Choose what to do at the stand. Then see the stand one week later. Then answer two questions.",
+     "file": "audio/guide/g3ss-3-09-08-how-box.mp3",
+     "chars": 93,
+     "action": "record",
+     "credits": 93
+    },
+    {
+     "kind": "how",
+     "slot": "how-markets",
+     "text": "Tap the button to look inside each pair of booths. Then run the days and watch both markets.",
+     "file": "audio/guide/g3ss-3-09-08-how-markets.mp3",
+     "chars": 92,
+     "action": "record",
+     "credits": 92
+    },
+    {
+     "kind": "how",
+     "slot": "how-inspector",
+     "text": "Set the 1 pound weight on each scale. Read the needle. Then stamp the seal or hang a FIX IT tag.",
+     "file": "audio/guide/g3ss-3-09-08-how-inspector.mp3",
+     "chars": 96,
+     "action": "record",
+     "credits": 96
+    }
+   ],
+   "words": [
+    {
+     "word": "virtue",
+     "file": "audio/words/g3ss-word-virtue.mp3",
+     "action": "record",
+     "credits": 6
+    },
+    {
+     "word": "trust",
+     "file": "audio/words/g3ss-word-trust.mp3",
+     "action": "record",
+     "credits": 5
+    },
+    {
+     "word": "promise",
+     "file": "audio/words/g3ss-word-promise.mp3",
+     "action": "record",
+     "credits": 7
+    },
+    {
+     "word": "inspector",
+     "file": "audio/words/g3ss-word-inspector.mp3",
+     "action": "record",
+     "credits": 9
+    },
+    {
+     "word": "scale",
+     "file": "audio/words/g3ss-word-scale.mp3",
+     "action": "record",
+     "credits": 5
+    },
+    {
+     "word": "plaque",
+     "file": "audio/words/g3ss-word-plaque.mp3",
+     "action": "record",
+     "credits": 6
+    },
+    {
+     "word": "community",
+     "file": "audio/words/g3ss-word-community.mp3",
+     "action": "record",
+     "credits": 9
+    }
+   ],
+   "credits": 1094,
+   "budget": 1750
+  },
+  "3.10.01": {
+   "clips": [
+    {
+     "kind": "opti",
+     "slot": "lobby-1",
+     "text": "Hoo, welcome to Citizenship Hall! You have a new job today: Civic Curator. Look at this model town. Something is missing here. Start at the corner, where everyone wants to cross at once.",
+     "file": "audio/guide/g3ss-3-10-01-lobby-1.mp3",
+     "chars": 186,
+     "action": "record",
+     "credits": 186
+    },
+    {
+     "kind": "opti",
+     "slot": "town-1",
+     "text": "Here is the whole model town. It has houses, a garden, and children, but it has three troubles. Tap each trouble. Then pick the fix that helps.",
+     "file": "audio/guide/g3ss-3-10-01-town-1.mp3",
+     "chars": 143,
+     "action": "record",
+     "credits": 143
+    },
+    {
+     "kind": "opti",
+     "slot": "words-1",
+     "text": "These words are more than two hundred years old. They are the first words of the United States Constitution. It starts with three big words. Can you read them?",
+     "file": "audio/guide/g3ss-3-10-01-words-1.mp3",
+     "chars": 159,
+     "action": "record",
+     "credits": 159
+    },
+    {
+     "kind": "opti",
+     "slot": "workroom-1",
+     "text": "Word puzzle time! The word part civ means citizen. Find civ in three words.",
+     "file": "audio/guide/g3ss-3-10-01-workroom-1.mp3",
+     "chars": 75,
+     "action": "record",
+     "credits": 75
+    },
+    {
+     "kind": "opti",
+     "slot": "exhibit-1",
+     "text": "The hall is still dark, Curator. It needs its first label. Pick one job of a government. Then write three sentences, and hang your label by the model town.",
+     "file": "audio/guide/g3ss-3-10-01-exhibit-1.mp3",
+     "chars": 155,
+     "action": "record",
+     "credits": 155
+    },
+    {
+     "kind": "how",
+     "slot": "how-corner",
+     "text": "Press Go and watch the corner. Then add one rule and press Go again. Then answer two questions.",
+     "file": "audio/guide/g3ss-3-10-01-how-corner.mp3",
+     "chars": 95,
+     "action": "record",
+     "credits": 95
+    },
+    {
+     "kind": "how",
+     "slot": "how-town",
+     "text": "Tap a glowing trouble. Read what is wrong. Then pick the fix that helps.",
+     "file": "audio/guide/g3ss-3-10-01-how-town.mp3",
+     "chars": 72,
+     "action": "record",
+     "credits": 72
+    },
+    {
+     "kind": "how",
+     "slot": "how-jar",
+     "text": "Fill the Town Jar. Then spend the coins on things for the whole town.",
+     "file": "audio/guide/g3ss-3-10-01-how-jar.mp3",
+     "chars": 69,
+     "action": "record",
+     "credits": 69
+    }
+   ],
+   "words": [
+    {
+     "word": "government",
+     "file": "audio/words/g3ss-word-government.mp3",
+     "action": "record",
+     "credits": 10
+    },
+    {
+     "word": "citizen",
+     "file": "audio/words/g3ss-word-citizen.mp3",
+     "action": "record",
+     "credits": 7
+    },
+    {
+     "word": "common good",
+     "file": "audio/words/g3ss-word-common-good.mp3",
+     "action": "record",
+     "credits": 11
+    },
+    {
+     "word": "order",
+     "file": "audio/words/g3ss-word-order.mp3",
+     "action": "record",
+     "credits": 5
+    },
+    {
+     "word": "safety",
+     "file": "audio/words/g3ss-word-safety.mp3",
+     "action": "record",
+     "credits": 6
+    },
+    {
+     "word": "taxes",
+     "file": "audio/words/g3ss-word-taxes.mp3",
+     "action": "record",
+     "credits": 5
+    },
+    {
+     "word": "Constitution",
+     "file": "audio/words/g3ss-word-constitution.mp3",
+     "action": "record",
+     "credits": 12
+    },
+    {
+     "word": "Preamble",
+     "file": "audio/words/g3ss-word-preamble.mp3",
+     "action": "record",
+     "credits": 8
+    }
+   ],
+   "credits": 1018,
+   "budget": 1750
+  },
+  "3.10.02": {
+   "clips": [
+    {
+     "kind": "opti",
+     "slot": "lobby-1",
+     "text": "Hoo, welcome back to Citizenship Hall, Curator! The cloth is still on the long glass case. Before we lift it, let's visit the playground. Who should pick the recess game: one boss, or everyone?",
+     "file": "audio/guide/g3ss-3-10-02-lobby-1.mp3",
+     "chars": 193,
+     "action": "record",
+     "credits": 193
+    },
+    {
+     "kind": "opti",
+     "slot": "flip-1",
+     "text": "This town square has a king. Watch the arrows. They show who holds the power. Then flip the square to We the People, and watch the arrows turn around.",
+     "file": "audio/guide/g3ss-3-10-02-flip-1.mp3",
+     "chars": 150,
+     "action": "record",
+     "credits": 150
+    },
+    {
+     "kind": "opti",
+     "slot": "lamp-1",
+     "text": "Here it is: the long glass case. Under the cloth is the real first page of the Constitution, from 1787. The page is very old, so the case lamp lights one part at a time.",
+     "file": "audio/guide/g3ss-3-10-02-lamp-1.mp3",
+     "chars": 169,
+     "action": "record",
+     "credits": 169
+    },
+    {
+     "kind": "opti",
+     "slot": "workroom-1",
+     "text": "Word puzzle time! The word part stitu means to set up. Build four words that have stitu inside.",
+     "file": "audio/guide/g3ss-3-10-02-workroom-1.mp3",
+     "chars": 95,
+     "action": "record",
+     "credits": 95
+    },
+    {
+     "kind": "opti",
+     "slot": "exhibit-1",
+     "text": "Now it's your turn to speak, Curator. Who should hold the power: one strong leader, or the people? Pick a side, give your reasons, and drop your ballot in the box.",
+     "file": "audio/guide/g3ss-3-10-02-exhibit-1.mp3",
+     "chars": 163,
+     "action": "record",
+     "credits": 163
+    },
+    {
+     "kind": "how",
+     "slot": "how-flip",
+     "text": "Press each button, one at a time. Watch which way the arrows point. Then answer two questions.",
+     "file": "audio/guide/g3ss-3-10-02-how-flip.mp3",
+     "chars": 94,
+     "action": "record",
+     "credits": 94
+    },
+    {
+     "kind": "how",
+     "slot": "how-kp",
+     "text": "Read each card. Then put it on the King stand or the President stand.",
+     "file": "audio/guide/g3ss-3-10-02-how-kp.mp3",
+     "chars": 69,
+     "action": "record",
+     "credits": 69
+    },
+    {
+     "kind": "how",
+     "slot": "how-ballot",
+     "text": "Pick a side, two reasons, and one piece of evidence. Write your sentences. Then drop your ballot in the box.",
+     "file": "audio/guide/g3ss-3-10-02-how-ballot.mp3",
+     "chars": 108,
+     "action": "record",
+     "credits": 108
+    }
+   ],
+   "words": [
+    {
+     "word": "We the People",
+     "file": "audio/words/g3ss-word-we-the-people.mp3",
+     "action": "record",
+     "credits": 13
+    },
+    {
+     "word": "power",
+     "file": "audio/words/g3ss-word-power.mp3",
+     "action": "record",
+     "credits": 5
+    },
+    {
+     "word": "vote",
+     "file": "audio/words/g3ss-word-vote.mp3",
+     "action": "record",
+     "credits": 4
+    },
+    {
+     "word": "king",
+     "file": "audio/words/g3ss-word-king.mp3",
+     "action": "record",
+     "credits": 4
+    },
+    {
+     "word": "President",
+     "file": "audio/words/g3ss-word-president.mp3",
+     "action": "record",
+     "credits": 9
+    },
+    {
+     "word": "Article",
+     "file": "audio/words/g3ss-word-article.mp3",
+     "action": "record",
+     "credits": 7
+    },
+    {
+     "word": "tyrant",
+     "file": "audio/words/g3ss-word-tyrant.mp3",
+     "action": "record",
+     "credits": 6
+    },
+    {
+     "word": "Bill of Rights",
+     "file": "audio/words/g3ss-word-bill-of-rights.mp3",
+     "action": "record",
+     "credits": 14
+    },
+    {
+     "word": "Constitution",
+     "file": "audio/words/g3ss-word-constitution.mp3",
+     "action": "dup-of-3.10.01",
+     "credits": 0
+    },
+    {
+     "word": "Preamble",
+     "file": "audio/words/g3ss-word-preamble.mp3",
+     "action": "dup-of-3.10.01",
+     "credits": 0
+    }
+   ],
+   "credits": 1103,
+   "budget": 1750
+  },
+  "3.10.03": {
+   "clips": [
+    {
+     "kind": "opti",
+     "slot": "lobby-1",
+     "text": "Hoo, welcome back to Citizenship Hall, Curator! See the tall model in the middle of the hall? Before we climb it, let's write a letter. Every line of an address names a place, and every place has a government.",
+     "file": "audio/guide/g3ss-3-10-03-lobby-1.mp3",
+     "chars": 209,
+     "action": "record",
+     "credits": 209
+    },
+    {
+     "kind": "opti",
+     "slot": "floor-1",
+     "text": "Here's my trick for the elevator. The closer a job is to your front door, the lower the floor. Jobs that must be the same for the whole country ride all the way to the top.",
+     "file": "audio/guide/g3ss-3-10-03-floor-1.mp3",
+     "chars": 172,
+     "action": "record",
+     "credits": 172
+    },
+    {
+     "kind": "opti",
+     "slot": "xray-1",
+     "text": "This is a school, a lot like yours. Turn on the three colored layers, one at a time. Each color shows one level of government helping the very same school.",
+     "file": "audio/guide/g3ss-3-10-03-xray-1.mp3",
+     "chars": 155,
+     "action": "record",
+     "credits": 155
+    },
+    {
+     "kind": "opti",
+     "slot": "workroom-1",
+     "text": "Word puzzle time! The word part loc means place. Hook four loc words onto the little train, and watch it roll from place to place.",
+     "file": "audio/guide/g3ss-3-10-03-workroom-1.mp3",
+     "chars": 130,
+     "action": "record",
+     "credits": 130
+    },
+    {
+     "kind": "opti",
+     "slot": "exhibit-1",
+     "text": "The model still needs its plaques, Curator. Write one plaque for each level, and one for the base. Then we'll light up the whole model.",
+     "file": "audio/guide/g3ss-3-10-03-exhibit-1.mp3",
+     "chars": 135,
+     "action": "record",
+     "credits": 135
+    },
+    {
+     "kind": "how",
+     "slot": "how-envelope",
+     "text": "Write the address one line at a time. Watch the model light up. Then answer two questions.",
+     "file": "audio/guide/g3ss-3-10-03-how-envelope.mp3",
+     "chars": 90,
+     "action": "record",
+     "credits": 90
+    },
+    {
+     "kind": "how",
+     "slot": "how-floor",
+     "text": "Read the ticket. Press the floor you think does that job. The elevator takes you there.",
+     "file": "audio/guide/g3ss-3-10-03-how-floor.mp3",
+     "chars": 87,
+     "action": "record",
+     "credits": 87
+    },
+    {
+     "kind": "how",
+     "slot": "how-plaques",
+     "text": "Write one sentence for each plaque. Then read all four and install your plaques.",
+     "file": "audio/guide/g3ss-3-10-03-how-plaques.mp3",
+     "chars": 80,
+     "action": "record",
+     "credits": 80
+    }
+   ],
+   "words": [
+    {
+     "word": "local",
+     "file": "audio/words/g3ss-word-local.mp3",
+     "action": "record",
+     "credits": 5
+    },
+    {
+     "word": "state",
+     "file": "audio/words/g3ss-word-state.mp3",
+     "action": "record",
+     "credits": 5
+    },
+    {
+     "word": "national",
+     "file": "audio/words/g3ss-word-national.mp3",
+     "action": "record",
+     "credits": 8
+    },
+    {
+     "word": "federal",
+     "file": "audio/words/g3ss-word-federal.mp3",
+     "action": "record",
+     "credits": 7
+    },
+    {
+     "word": "mayor",
+     "file": "audio/words/g3ss-word-mayor.mp3",
+     "action": "record",
+     "credits": 5
+    },
+    {
+     "word": "governor",
+     "file": "audio/words/g3ss-word-governor.mp3",
+     "action": "record",
+     "credits": 8
+    },
+    {
+     "word": "city hall",
+     "file": "audio/words/g3ss-word-city-hall.mp3",
+     "action": "record",
+     "credits": 9
+    },
+    {
+     "word": "Capitol",
+     "file": "audio/words/g3ss-word-capitol.mp3",
+     "action": "record",
+     "credits": 7
+    },
+    {
+     "word": "Tallahassee",
+     "file": "audio/words/g3ss-word-tallahassee.mp3",
+     "action": "record",
+     "credits": 11
+    }
+   ],
+   "credits": 1123,
+   "budget": 1750
+  },
+  "3.10.04": {
+   "clips": [
+    {
+     "kind": "opti",
+     "slot": "lobby-1",
+     "text": "Hoo, welcome to a brand-new corner of Citizenship Hall, Curator: the Florida case! Before we open it, let's sail back to the spring of 1513 and find out how Florida got its name.",
+     "file": "audio/guide/g3ss-3-10-04-lobby-1.mp3",
+     "chars": 178,
+     "action": "record",
+     "credits": 178
+    },
+    {
+     "kind": "opti",
+     "slot": "seal-1",
+     "text": "Look at these two seals. The old one had some things that were not true about Florida. In 1985, Florida fixed them. Find each fix, one at a time.",
+     "file": "audio/guide/g3ss-3-10-04-seal-1.mp3",
+     "chars": 145,
+     "action": "record",
+     "credits": 145
+    },
+    {
+     "kind": "opti",
+     "slot": "hero-1",
+     "text": "This lit spot in the case honors a Florida hero, Mary McLeod Bethune. She was a teacher who served her state and her whole country. Light up her three objects, one at a time.",
+     "file": "audio/guide/g3ss-3-10-04-hero-1.mp3",
+     "chars": 174,
+     "action": "record",
+     "credits": 174
+    },
+    {
+     "kind": "opti",
+     "slot": "workroom-1",
+     "text": "Word puzzle time! The word part flor means flower. Each time you pick the right meaning, a bud on the orange branch opens into a blossom.",
+     "file": "audio/guide/g3ss-3-10-04-workroom-1.mp3",
+     "chars": 137,
+     "action": "record",
+     "credits": 137
+    },
+    {
+     "kind": "opti",
+     "slot": "exhibit-1",
+     "text": "Here's the big question, Curator. If Florida could put just one symbol on every welcome sign, should it be the sabal palm or the state seal? Pick a side, and tell the truth about why.",
+     "file": "audio/guide/g3ss-3-10-04-exhibit-1.mp3",
+     "chars": 183,
+     "action": "record",
+     "credits": 183
+    },
+    {
+     "kind": "how",
+     "slot": "how-land",
+     "text": "Sail closer. Tap the flowers to spell the name. Then answer two questions.",
+     "file": "audio/guide/g3ss-3-10-04-how-land.mp3",
+     "chars": 74,
+     "action": "record",
+     "credits": 74
+    },
+    {
+     "kind": "how",
+     "slot": "how-seal",
+     "text": "Tap each thing the old seal got wrong. Then tap the four parts of today's seal.",
+     "file": "audio/guide/g3ss-3-10-04-how-seal.mp3",
+     "chars": 79,
+     "action": "record",
+     "credits": 79
+    },
+    {
+     "kind": "how",
+     "slot": "how-case",
+     "text": "Pick a side, two reasons, and one piece of evidence. Then write it and install your pick.",
+     "file": "audio/guide/g3ss-3-10-04-how-case.mp3",
+     "chars": 89,
+     "action": "record",
+     "credits": 89
+    }
+   ],
+   "words": [
+    {
+     "word": "symbol",
+     "file": "audio/words/g3ss-word-symbol.mp3",
+     "action": "record",
+     "credits": 6
+    },
+    {
+     "word": "seal",
+     "file": "audio/words/g3ss-word-seal.mp3",
+     "action": "record",
+     "credits": 4
+    },
+    {
+     "word": "sabal palm",
+     "file": "audio/words/g3ss-word-sabal-palm.mp3",
+     "action": "record",
+     "credits": 10
+    },
+    {
+     "word": "mockingbird",
+     "file": "audio/words/g3ss-word-mockingbird.mp3",
+     "action": "record",
+     "credits": 11
+    },
+    {
+     "word": "orange blossom",
+     "file": "audio/words/g3ss-word-orange-blossom.mp3",
+     "action": "record",
+     "credits": 14
+    },
+    {
+     "word": "explorer",
+     "file": "audio/words/g3ss-word-explorer.mp3",
+     "action": "record",
+     "credits": 8
+    },
+    {
+     "word": "Legislature",
+     "file": "audio/words/g3ss-word-legislature.mp3",
+     "action": "record",
+     "credits": 11
+    },
+    {
+     "word": "patriotism",
+     "file": "audio/words/g3ss-word-patriotism.mp3",
+     "action": "record",
+     "credits": 10
+    }
+   ],
+   "credits": 1133,
+   "budget": 1750
+  },
+  "3.10.05": {
+   "clips": [
+    {
+     "kind": "opti",
+     "slot": "lobby-1",
+     "text": "Hoo, look what's new in Citizenship Hall, Curator: a voting booth! It has a curtain, a ballot card, and a stamp on a chain. Let's find out why a booth needs a curtain.",
+     "file": "audio/guide/g3ss-3-10-05-lobby-1.mp3",
+     "chars": 167,
+     "action": "record",
+     "credits": 167
+    },
+    {
+     "kind": "opti",
+     "slot": "fair-1",
+     "text": "This is the Fairness Machine. Three switches keep an election fair. Run it once with every switch on. Then turn off one switch at a time, and watch what goes wrong.",
+     "file": "audio/guide/g3ss-3-10-05-fair-1.mp3",
+     "chars": 164,
+     "action": "record",
+     "credits": 164
+    },
+    {
+     "kind": "opti",
+     "slot": "photo-1",
+     "text": "This booth is real. It stood in a school gym on Election Day in 2012. Look closely at three things in the photo. Then I have a big question for you about one single vote.",
+     "file": "audio/guide/g3ss-3-10-05-photo-1.mp3",
+     "chars": 170,
+     "action": "record",
+     "credits": 170
+    },
+    {
+     "kind": "opti",
+     "slot": "workroom-1",
+     "text": "Word puzzle time! The root elect means to choose, to pick out. Each time you pick the right meaning, the stamp marks a ballot and drops it in the box.",
+     "file": "audio/guide/g3ss-3-10-05-workroom-1.mp3",
+     "chars": 150,
+     "action": "record",
+     "credits": 150
+    },
+    {
+     "kind": "opti",
+     "slot": "exhibit-1",
+     "text": "Now it's your turn to label the booth, Curator. Pick one rule that keeps voting fair, and tell visitors why it matters. Voting is a quiet way to serve your community.",
+     "file": "audio/guide/g3ss-3-10-05-exhibit-1.mp3",
+     "chars": 166,
+     "action": "record",
+     "credits": 166
+    },
+    {
+     "kind": "how",
+     "slot": "how-curtain",
+     "text": "Press Start and watch the voter. Then close the curtain and answer two questions.",
+     "file": "audio/guide/g3ss-3-10-05-how-curtain.mp3",
+     "chars": 81,
+     "action": "record",
+     "credits": 81
+    },
+    {
+     "kind": "how",
+     "slot": "how-fair",
+     "text": "Run the election. Then turn off one switch at a time, run it again, and see what goes wrong.",
+     "file": "audio/guide/g3ss-3-10-05-how-fair.mp3",
+     "chars": 92,
+     "action": "record",
+     "credits": 92
+    },
+    {
+     "kind": "how",
+     "slot": "how-label",
+     "text": "Pick a rule and what goes wrong without it. Write your label, then install it on the booth.",
+     "file": "audio/guide/g3ss-3-10-05-how-label.mp3",
+     "chars": 91,
+     "action": "record",
+     "credits": 91
+    }
+   ],
+   "words": [
+    {
+     "word": "election",
+     "file": "audio/words/g3ss-word-election.mp3",
+     "action": "record",
+     "credits": 8
+    },
+    {
+     "word": "ballot",
+     "file": "audio/words/g3ss-word-ballot.mp3",
+     "action": "record",
+     "credits": 6
+    },
+    {
+     "word": "secret ballot",
+     "file": "audio/words/g3ss-word-secret-ballot.mp3",
+     "action": "record",
+     "credits": 13
+    },
+    {
+     "word": "majority",
+     "file": "audio/words/g3ss-word-majority.mp3",
+     "action": "record",
+     "credits": 8
+    },
+    {
+     "word": "register",
+     "file": "audio/words/g3ss-word-register.mp3",
+     "action": "record",
+     "credits": 8
+    },
+    {
+     "word": "polling place",
+     "file": "audio/words/g3ss-word-polling-place.mp3",
+     "action": "record",
+     "credits": 13
+    },
+    {
+     "word": "eligible",
+     "file": "audio/words/g3ss-word-eligible.mp3",
+     "action": "record",
+     "credits": 8
+    }
+   ],
+   "credits": 1145,
+   "budget": 1750
+  },
+  "3.10.06": {
+   "clips": [
+    {
+     "kind": "opti",
+     "slot": "lobby-1",
+     "text": "Hoo, look at the long wall in Citizenship Hall, Curator! It holds a whole year of special days, from January to December. But watch what happens to a wall that nobody remembers.",
+     "file": "audio/guide/g3ss-3-10-06-lobby-1.mp3",
+     "chars": 177,
+     "action": "record",
+     "credits": 177
+    },
+    {
+     "kind": "opti",
+     "slot": "hang-1",
+     "text": "Here comes the curator's cart, with eight objects for the wall. For each one, find its month, pick what it honors, and choose its light: bright gold, or a soft candle glow.",
+     "file": "audio/guide/g3ss-3-10-06-hang-1.mp3",
+     "chars": 172,
+     "action": "record",
+     "credits": 172
+    },
+    {
+     "kind": "opti",
+     "slot": "photo-1",
+     "text": "This photo is real. It was taken at Arlington National Cemetery, just before Memorial Day. Let's count ten flags together, one at a time. Then I'll tell you how many there really are.",
+     "file": "audio/guide/g3ss-3-10-06-photo-1.mp3",
+     "chars": 183,
+     "action": "record",
+     "credits": 183
+    },
+    {
+     "kind": "opti",
+     "slot": "workroom-1",
+     "text": "Word puzzle time! The root memor means mindful, remembering. These chalk words are fading. Pick the right meaning, and the word gets carved in stone, so it stays.",
+     "file": "audio/guide/g3ss-3-10-06-workroom-1.mp3",
+     "chars": 162,
+     "action": "record",
+     "credits": 162
+    },
+    {
+     "kind": "opti",
+     "slot": "exhibit-1",
+     "text": "Now it's time for the Big Question, Curator. Which kind of holiday matters more: the bright ones, or the quiet ones? Pick a side, give your reasons, and light up the whole year.",
+     "file": "audio/guide/g3ss-3-10-06-exhibit-1.mp3",
+     "chars": 177,
+     "action": "record",
+     "credits": 177
+    },
+    {
+     "kind": "how",
+     "slot": "how-wall",
+     "text": "Press Skip ahead and watch the wall. Then tap each grey object to bring it back.",
+     "file": "audio/guide/g3ss-3-10-06-how-wall.mp3",
+     "chars": 80,
+     "action": "record",
+     "credits": 80
+    },
+    {
+     "kind": "how",
+     "slot": "how-hang",
+     "text": "For each object, tap its month, pick what it honors, then pick its light.",
+     "file": "audio/guide/g3ss-3-10-06-how-hang.mp3",
+     "chars": 73,
+     "action": "record",
+     "credits": 73
+    },
+    {
+     "kind": "how",
+     "slot": "how-year",
+     "text": "Pick a side, two reasons, and one holiday. Write it, then light up the year.",
+     "file": "audio/guide/g3ss-3-10-06-how-year.mp3",
+     "chars": 76,
+     "action": "record",
+     "credits": 76
+    }
+   ],
+   "words": [
+    {
+     "word": "patriotic holiday",
+     "file": "audio/words/g3ss-word-patriotic-holiday.mp3",
+     "action": "record",
+     "credits": 17
+    },
+    {
+     "word": "observance",
+     "file": "audio/words/g3ss-word-observance.mp3",
+     "action": "record",
+     "credits": 10
+    },
+    {
+     "word": "memorial",
+     "file": "audio/words/g3ss-word-memorial.mp3",
+     "action": "exists",
+     "credits": 0
+    },
+    {
+     "word": "veteran",
+     "file": "audio/words/g3ss-word-veteran.mp3",
+     "action": "record",
+     "credits": 7
+    },
+    {
+     "word": "celebrate",
+     "file": "audio/words/g3ss-word-celebrate.mp3",
+     "action": "record",
+     "credits": 9
+    },
+    {
+     "word": "remember",
+     "file": "audio/words/g3ss-word-remember.mp3",
+     "action": "record",
+     "credits": 8
+    },
+    {
+     "word": "Juneteenth",
+     "file": "audio/words/g3ss-word-juneteenth.mp3",
+     "action": "record",
+     "credits": 10
+    },
+    {
+     "word": "Declaration of Independence",
+     "file": "audio/words/g3ss-word-declaration-of-independence.mp3",
+     "action": "record",
+     "credits": 27
+    }
+   ],
+   "credits": 1188,
+   "budget": 1750
+  },
+  "3.10.07": {
+   "clips": [
+    {
+     "kind": "opti",
+     "slot": "lobby-1",
+     "text": "Hoo, Curator, look at the back wall of Citizenship Hall! Four bronze plaques are lying face down on a velvet cloth, and they are dusty. Let's turn them over, one at a time, and read what they say.",
+     "file": "audio/guide/g3ss-3-10-07-lobby-1.mp3",
+     "chars": 196,
+     "action": "record",
+     "credits": 196
+    },
+    {
+     "kind": "opti",
+     "slot": "week-1",
+     "text": "Clean bronze still looks dull. It only shines when you polish it again and again. For each day this week, read what happened, and pick the plaque it belongs to. Watch which plaques shine by Friday.",
+     "file": "audio/guide/g3ss-3-10-07-week-1.mp3",
+     "chars": 197,
+     "action": "record",
+     "credits": 197
+    },
+    {
+     "kind": "opti",
+     "slot": "photo-1",
+     "text": "This photo is real. These volunteers cleaned up a national park site in Nevada, in 2015. Look closely at three spots in the picture, and hang the right virtue tag on each one.",
+     "file": "audio/guide/g3ss-3-10-07-photo-1.mp3",
+     "chars": 175,
+     "action": "record",
+     "credits": 175
+    },
+    {
+     "kind": "opti",
+     "slot": "workroom-1",
+     "text": "Word puzzle time! The root volunt means willing, of your own choice. Here is a sign-up sheet for helpers. Fill in each blank with the right volunt word, and watch the names come in.",
+     "file": "audio/guide/g3ss-3-10-07-workroom-1.mp3",
+     "chars": 181,
+     "action": "record",
+     "credits": 181
+    },
+    {
+     "kind": "opti",
+     "slot": "exhibit-1",
+     "text": "The plaques are ready, Curator. Visitors may only have time to read one. Which virtue does your community need most? Pick it, tell what it means, and hang it at the heart of the hall.",
+     "file": "audio/guide/g3ss-3-10-07-exhibit-1.mp3",
+     "chars": 183,
+     "action": "record",
+     "credits": 183
+    },
+    {
+     "kind": "how",
+     "slot": "how-dust",
+     "text": "Tap a plaque to turn it over. Then rub the dust off to read the word.",
+     "file": "audio/guide/g3ss-3-10-07-how-dust.mp3",
+     "chars": 69,
+     "action": "record",
+     "credits": 69
+    },
+    {
+     "kind": "how",
+     "slot": "how-week",
+     "text": "Read each day's scene. Tap the plaque it belongs to, and that plaque gets a polish.",
+     "file": "audio/guide/g3ss-3-10-07-how-week.mp3",
+     "chars": 83,
+     "action": "record",
+     "credits": 83
+    },
+    {
+     "kind": "how",
+     "slot": "how-heart",
+     "text": "Pick a plaque, a place, and one action. Write it, then hang it at the heart of the hall.",
+     "file": "audio/guide/g3ss-3-10-07-how-heart.mp3",
+     "chars": 88,
+     "action": "record",
+     "credits": 88
+    }
+   ],
+   "words": [
+    {
+     "word": "civic virtue",
+     "file": "audio/words/g3ss-word-civic-virtue.mp3",
+     "action": "record",
+     "credits": 12
+    },
+    {
+     "word": "civility",
+     "file": "audio/words/g3ss-word-civility.mp3",
+     "action": "record",
+     "credits": 8
+    },
+    {
+     "word": "cooperation",
+     "file": "audio/words/g3ss-word-cooperation.mp3",
+     "action": "record",
+     "credits": 11
+    },
+    {
+     "word": "volunteerism",
+     "file": "audio/words/g3ss-word-volunteerism.mp3",
+     "action": "record",
+     "credits": 12
+    },
+    {
+     "word": "volunteer",
+     "file": "audio/words/g3ss-word-volunteer.mp3",
+     "action": "record",
+     "credits": 9
+    },
+    {
+     "word": "voluntary",
+     "file": "audio/words/g3ss-word-voluntary.mp3",
+     "action": "record",
+     "credits": 9
+    },
+    {
+     "word": "involuntary",
+     "file": "audio/words/g3ss-word-involuntary.mp3",
+     "action": "record",
+     "credits": 11
+    },
+    {
+     "word": "habit",
+     "file": "audio/words/g3ss-word-habit.mp3",
+     "action": "record",
+     "credits": 5
+    }
+   ],
+   "credits": 1249,
+   "budget": 1750
+  },
+  "3.10.08": {
+   "clips": [
+    {
+     "kind": "opti",
+     "slot": "lobby-1",
+     "text": "Hoo, Curator. The lights are low, and one spotlight shines on the center pedestal. All we can see are shadows on the wall. Read each clue, guess the object, and then light it up.",
+     "file": "audio/guide/g3ss-3-10-08-lobby-1.mp3",
+     "chars": 178,
+     "action": "record",
+     "credits": 178
+    },
+    {
+     "kind": "opti",
+     "slot": "pillars-1",
+     "text": "A country is a bit like a big building. It needs more than one pillar to stand. Read each card, and pick the pillar it holds up: symbols, individuals, documents, or events.",
+     "file": "audio/guide/g3ss-3-10-08-pillars-1.mp3",
+     "chars": 172,
+     "action": "record",
+     "credits": 172
+    },
+    {
+     "kind": "opti",
+     "slot": "brave-1",
+     "text": "Two stories of courage. One happened on a city bus. One happened high in the sky. Read what happened, put it in order, and decide what each one shows.",
+     "file": "audio/guide/g3ss-3-10-08-brave-1.mp3",
+     "chars": 150,
+     "action": "record",
+     "credits": 150
+    },
+    {
+     "kind": "opti",
+     "slot": "seal-1",
+     "text": "This is the real Great Seal of the United States. Move the magnifying glass over it. The number thirteen is hiding on this seal, again and again. Let's find it.",
+     "file": "audio/guide/g3ss-3-10-08-seal-1.mp3",
+     "chars": 160,
+     "action": "record",
+     "credits": 160
+    },
+    {
+     "kind": "opti",
+     "slot": "exhibit-1",
+     "text": "This is the last big question in Citizenship Hall, Curator. Pick a side, give two reasons, and name one example. Then close the hall, and watch what all your exhibits become.",
+     "file": "audio/guide/g3ss-3-10-08-exhibit-1.mp3",
+     "chars": 174,
+     "action": "record",
+     "credits": 174
+    },
+    {
+     "kind": "how",
+     "slot": "how-shadow",
+     "text": "Read the clue. Pick what the shadow is. Then light it up.",
+     "file": "audio/guide/g3ss-3-10-08-how-shadow.mp3",
+     "chars": 57,
+     "action": "record",
+     "credits": 57
+    },
+    {
+     "kind": "how",
+     "slot": "how-pillars",
+     "text": "Read the card. Tap the pillar it holds up, or press a button.",
+     "file": "audio/guide/g3ss-3-10-08-how-pillars.mp3",
+     "chars": 61,
+     "action": "record",
+     "credits": 61
+    },
+    {
+     "kind": "how",
+     "slot": "how-badge",
+     "text": "Pick a side, two reasons, and one example. Write it, then close the hall.",
+     "file": "audio/guide/g3ss-3-10-08-how-badge.mp3",
+     "chars": 73,
+     "action": "record",
+     "credits": 73
+    }
+   ],
+   "words": [
+    {
+     "word": "individual",
+     "file": "audio/words/g3ss-word-individual.mp3",
+     "action": "record",
+     "credits": 10
+    },
+    {
+     "word": "document",
+     "file": "audio/words/g3ss-word-document.mp3",
+     "action": "record",
+     "credits": 8
+    },
+    {
+     "word": "event",
+     "file": "audio/words/g3ss-word-event.mp3",
+     "action": "record",
+     "credits": 5
+    },
+    {
+     "word": "motto",
+     "file": "audio/words/g3ss-word-motto.mp3",
+     "action": "record",
+     "credits": 5
+    },
+    {
+     "word": "heroism",
+     "file": "audio/words/g3ss-word-heroism.mp3",
+     "action": "record",
+     "credits": 7
+    },
+    {
+     "word": "Great Seal",
+     "file": "audio/words/g3ss-word-great-seal.mp3",
+     "action": "record",
+     "credits": 10
+    },
+    {
+     "word": "unite",
+     "file": "audio/words/g3ss-word-unite.mp3",
+     "action": "record",
+     "credits": 5
+    },
+    {
+     "word": "unity",
+     "file": "audio/words/g3ss-word-unity.mp3",
+     "action": "record",
+     "credits": 5
+    }
+   ],
+   "credits": 1080,
+   "budget": 1750
+  },
+  "3.11.01": {
+   "clips": [
+    {
+     "kind": "opti",
+     "slot": "lobby-1",
+     "text": "Hoo, Exhibit Designer. Welcome to the Grand Exhibition Hall, the last room in the museum. The director left you a folder full of badges. Each badge came from a room you worked in this year. Let's put every badge back where it came from.",
+     "file": "audio/guide/g3ss-3-11-01-lobby-1.mp3",
+     "chars": 236,
+     "action": "record",
+     "credits": 236
+    },
+    {
+     "kind": "opti",
+     "slot": "wall-1",
+     "text": "Uh oh. Someone pinned everything they could find on this panel about the Great Plains. A visitor won't know where to look. Look at each piece, one at a time, and decide: keep it, or take it down.",
+     "file": "audio/guide/g3ss-3-11-01-wall-1.mp3",
+     "chars": 195,
+     "action": "record",
+     "credits": 195
+    },
+    {
+     "kind": "opti",
+     "slot": "border-1",
+     "text": "This is a real photo of the Great Lakes, taken from space. Look closely. Can you find the line between the United States and Canada? Then we'll draw it on, and see where the region goes.",
+     "file": "audio/guide/g3ss-3-11-01-border-1.mp3",
+     "chars": 186,
+     "action": "record",
+     "credits": 186
+    },
+    {
+     "kind": "opti",
+     "slot": "plate-1",
+     "text": "Every curator gets a brass name plate. This one is covered in dust. The word curator comes from an old word that means care. Each right word you find polishes the plate a little more.",
+     "file": "audio/guide/g3ss-3-11-01-plate-1.mp3",
+     "chars": 183,
+     "action": "record",
+     "credits": 183
+    },
+    {
+     "kind": "opti",
+     "slot": "exhibit-1",
+     "text": "Now the panel is yours, Exhibit Designer. Pick one place. Then pick one map, one source, one fact about the people, and one virtue. Write your plan, and pin it up for the director.",
+     "file": "audio/guide/g3ss-3-11-01-exhibit-1.mp3",
+     "chars": 180,
+     "action": "record",
+     "credits": 180
+    },
+    {
+     "kind": "how",
+     "slot": "how-folder",
+     "text": "Read the badge. Tap the room it came from, on the plan or with a button.",
+     "file": "audio/guide/g3ss-3-11-01-how-folder.mp3",
+     "chars": 72,
+     "action": "record",
+     "credits": 72
+    },
+    {
+     "kind": "how",
+     "slot": "how-wall",
+     "text": "Look at the glowing piece. Keep it, or take it down.",
+     "file": "audio/guide/g3ss-3-11-01-how-wall.mp3",
+     "chars": 52,
+     "action": "record",
+     "credits": 52
+    },
+    {
+     "kind": "how",
+     "slot": "how-plan",
+     "text": "Pick one card at each step. Then write your plan and pin it up.",
+     "file": "audio/guide/g3ss-3-11-01-how-plan.mp3",
+     "chars": 63,
+     "action": "record",
+     "credits": 63
+    }
+   ],
+   "words": [
+    {
+     "word": "badge",
+     "file": "audio/words/g3ss-word-badge.mp3",
+     "action": "record",
+     "credits": 5
+    },
+    {
+     "word": "floor plan",
+     "file": "audio/words/g3ss-word-floor-plan.mp3",
+     "action": "record",
+     "credits": 10
+    },
+    {
+     "word": "panel",
+     "file": "audio/words/g3ss-word-panel.mp3",
+     "action": "record",
+     "credits": 5
+    },
+    {
+     "word": "visitor",
+     "file": "audio/words/g3ss-word-visitor.mp3",
+     "action": "record",
+     "credits": 7
+    },
+    {
+     "word": "blueprint",
+     "file": "audio/words/g3ss-word-blueprint.mp3",
+     "action": "record",
+     "credits": 9
+    },
+    {
+     "word": "cure",
+     "file": "audio/words/g3ss-word-cure.mp3",
+     "action": "record",
+     "credits": 4
+    },
+    {
+     "word": "curious",
+     "file": "audio/words/g3ss-word-curious.mp3",
+     "action": "record",
+     "credits": 7
+    },
+    {
+     "word": "accurate",
+     "file": "audio/words/g3ss-word-accurate.mp3",
+     "action": "record",
+     "credits": 8
+    }
+   ],
+   "credits": 1222,
+   "budget": 1750
+  },
+  "3.11.02": {
+   "clips": [
+    {
+     "kind": "opti",
+     "slot": "lobby-1",
+     "text": "Hoo, Exhibit Designer! Today is building day. Here is the plan you pinned up last time. Let's unroll it, and slide each of your picks into a frame on your panel. Every frame will become one slide.",
+     "file": "audio/guide/g3ss-3-11-02-lobby-1.mp3",
+     "chars": 196,
+     "action": "record",
+     "credits": 196
+    },
+    {
+     "kind": "opti",
+     "slot": "fix-1",
+     "text": "A helper made this slide, and a visitor is looking at it. She has questions. Each question tells us what the slide is missing. Let's fix it together, one question at a time.",
+     "file": "audio/guide/g3ss-3-11-02-fix-1.mp3",
+     "chars": 173,
+     "action": "record",
+     "credits": 173
+    },
+    {
+     "kind": "opti",
+     "slot": "flips-1",
+     "text": "Real curators test their labels on real visitors. When a visitor has to ask a question, the label was missing something. Before you flip each card, guess what the strong label will add.",
+     "file": "audio/guide/g3ss-3-11-02-flips-1.mp3",
+     "chars": 185,
+     "action": "record",
+     "credits": 185
+    },
+    {
+     "kind": "opti",
+     "slot": "plate-1",
+     "text": "The word picture has an old root inside it: pict. It comes from a Latin word that means to paint. Each right word you find polishes the name plate on your gallery.",
+     "file": "audio/guide/g3ss-3-11-02-plate-1.mp3",
+     "chars": 163,
+     "action": "record",
+     "credits": 163
+    },
+    {
+     "kind": "opti",
+     "slot": "studio-1",
+     "text": "Welcome to the Exhibit Studio. Your plan is already inside. Build one slide at a time: pick the picture, write a few clear words, and check it. Remember courtesy: short and clear helps the visitor.",
+     "file": "audio/guide/g3ss-3-11-02-studio-1.mp3",
+     "chars": 197,
+     "action": "record",
+     "credits": 197
+    },
+    {
+     "kind": "how",
+     "slot": "how-frames",
+     "text": "Press the button in the step. Then answer the question.",
+     "file": "audio/guide/g3ss-3-11-02-how-frames.mp3",
+     "chars": 55,
+     "action": "record",
+     "credits": 55
+    },
+    {
+     "kind": "how",
+     "slot": "how-fix",
+     "text": "Read what the visitor asks. Pick the fix that answers her.",
+     "file": "audio/guide/g3ss-3-11-02-how-fix.mp3",
+     "chars": 58,
+     "action": "record",
+     "credits": 58
+    },
+    {
+     "kind": "how",
+     "slot": "how-studio",
+     "text": "Pick the picture. Write your words. Check your slide. Then go on to the next one.",
+     "file": "audio/guide/g3ss-3-11-02-how-studio.mp3",
+     "chars": 81,
+     "action": "record",
+     "credits": 81
+    }
+   ],
+   "words": [
+    {
+     "word": "slide",
+     "file": "audio/words/g3ss-word-slide.mp3",
+     "action": "record",
+     "credits": 5
+    },
+    {
+     "word": "presentation",
+     "file": "audio/words/g3ss-word-presentation.mp3",
+     "action": "record",
+     "credits": 12
+    },
+    {
+     "word": "label",
+     "file": "audio/words/g3ss-word-label.mp3",
+     "action": "record",
+     "credits": 5
+    },
+    {
+     "word": "depict",
+     "file": "audio/words/g3ss-word-depict.mp3",
+     "action": "record",
+     "credits": 6
+    },
+    {
+     "word": "pictograph",
+     "file": "audio/words/g3ss-word-pictograph.mp3",
+     "action": "record",
+     "credits": 10
+    },
+    {
+     "word": "picturesque",
+     "file": "audio/words/g3ss-word-picturesque.mp3",
+     "action": "record",
+     "credits": 11
+    }
+   ],
+   "credits": 1157,
+   "budget": 1750
+  },
+  "3.11.03": {
+   "clips": [
+    {
+     "kind": "opti",
+     "slot": "lobby-1",
+     "text": "Hoo, Museum Guide! The visitors are here. Look at your panel: your five slides are waiting. Tap each slide, and see which step of your walk-through goes with it. You already built your talk.",
+     "file": "audio/guide/g3ss-3-11-03-lobby-1.mp3",
+     "chars": 190,
+     "action": "record",
+     "credits": 190
+    },
+    {
+     "kind": "opti",
+     "slot": "catch-1",
+     "text": "This helper guide is showing the Southwest panel to a visitor. Listen to one line at a time. If a line sounds too fancy, or made up, tap Stop. Then pick the honest line.",
+     "file": "audio/guide/g3ss-3-11-03-catch-1.mp3",
+     "chars": 169,
+     "action": "record",
+     "credits": 169
+    },
+    {
+     "kind": "opti",
+     "slot": "source-1",
+     "text": "This is the source from your own Source slide. A source shows some things, but not everything. An honest guide says what it shows, and never stretches it.",
+     "file": "audio/guide/g3ss-3-11-03-source-1.mp3",
+     "chars": 154,
+     "action": "record",
+     "credits": 154
+    },
+    {
+     "kind": "opti",
+     "slot": "guide-1",
+     "text": "Many museums lend visitors an audio guide, a little player that talks about each stop. The root aud means to hear. Each right word lights up one stop on this guide.",
+     "file": "audio/guide/g3ss-3-11-03-guide-1.mp3",
+     "chars": 164,
+     "action": "record",
+     "credits": 164
+    },
+    {
+     "kind": "opti",
+     "slot": "studio-1",
+     "text": "Here are your slides from last time. Under each slide, write what you will say out loud. Then practice. Record your voice if you can. When every slide has its words, you are ready for the visitors.",
+     "file": "audio/guide/g3ss-3-11-03-studio-1.mp3",
+     "chars": 197,
+     "action": "record",
+     "credits": 197
+    },
+    {
+     "kind": "how",
+     "slot": "how-catch",
+     "text": "Read the guide's line. Keep going, or tap Stop.",
+     "file": "audio/guide/g3ss-3-11-03-how-catch.mp3",
+     "chars": 47,
+     "action": "record",
+     "credits": 47
+    },
+    {
+     "kind": "how",
+     "slot": "how-source",
+     "text": "Look at your source. Answer one question at a time.",
+     "file": "audio/guide/g3ss-3-11-03-how-source.mp3",
+     "chars": 51,
+     "action": "record",
+     "credits": 51
+    },
+    {
+     "kind": "how",
+     "slot": "how-studio",
+     "text": "Write what you will say under each slide. Then practice it out loud.",
+     "file": "audio/guide/g3ss-3-11-03-how-studio.mp3",
+     "chars": 68,
+     "action": "record",
+     "credits": 68
+    }
+   ],
+   "words": [
+    {
+     "word": "audience",
+     "file": "audio/words/g3ss-word-audience.mp3",
+     "action": "record",
+     "credits": 8
+    },
+    {
+     "word": "audible",
+     "file": "audio/words/g3ss-word-audible.mp3",
+     "action": "record",
+     "credits": 7
+    },
+    {
+     "word": "auditorium",
+     "file": "audio/words/g3ss-word-auditorium.mp3",
+     "action": "record",
+     "credits": 10
+    },
+    {
+     "word": "audio",
+     "file": "audio/words/g3ss-word-audio.mp3",
+     "action": "record",
+     "credits": 5
+    },
+    {
+     "word": "walk-through",
+     "file": "audio/words/g3ss-word-walk-through.mp3",
+     "action": "record",
+     "credits": 12
+    },
+    {
+     "word": "polished",
+     "file": "audio/words/g3ss-word-polished.mp3",
+     "action": "record",
+     "credits": 8
+    },
+    {
+     "word": "presenter",
+     "file": "audio/words/g3ss-word-presenter.mp3",
+     "action": "record",
+     "credits": 9
+    }
+   ],
+   "credits": 1099,
+   "budget": 1750
+  },
+  "3.11.04": {
+   "clips": [
+    {
+     "kind": "opti",
+     "slot": "lobby-1",
+     "text": "Hoo, young curator. This is our last day in the museum. The director has gathered everyone in the Grand Exhibition Hall. Tap through her words, one line at a time, and watch where the spotlight goes.",
+     "file": "audio/guide/g3ss-3-11-04-lobby-1.mp3",
+     "chars": 199,
+     "action": "record",
+     "credits": 199
+    },
+    {
+     "kind": "opti",
+     "slot": "wings-1",
+     "text": "Every room you visited trained one habit. Here the museum splits into four wings, one for each habit. Put each badge in the wing it belongs to.",
+     "file": "audio/guide/g3ss-3-11-04-wings-1.mp3",
+     "chars": 143,
+     "action": "record",
+     "credits": 143
+    },
+    {
+     "kind": "opti",
+     "slot": "earth-1",
+     "text": "Here is the Western Hemisphere: a real picture of Earth that NASA made from satellite photos. Can you find our home? Look closely, and be honest about what a picture like this can't show.",
+     "file": "audio/guide/g3ss-3-11-04-earth-1.mp3",
+     "chars": 187,
+     "action": "record",
+     "credits": 187
+    },
+    {
+     "kind": "opti",
+     "slot": "banner-1",
+     "text": "The root fin means end. But the end of this year is not the end of you. Each right word unrolls one more piece of the banner over the doors.",
+     "file": "audio/guide/g3ss-3-11-04-banner-1.mp3",
+     "chars": 140,
+     "action": "record",
+     "credits": 140
+    },
+    {
+     "kind": "opti",
+     "slot": "task-1",
+     "text": "Write your last reflection, one prompt at a time. Then add your sixth slide: who you became. So long for now, curator. But never goodbye.",
+     "file": "audio/guide/g3ss-3-11-04-task-1.mp3",
+     "chars": 137,
+     "action": "record",
+     "credits": 137
+    },
+    {
+     "kind": "how",
+     "slot": "how-wings",
+     "text": "Read the badge. Tap the wing for the habit it trained.",
+     "file": "audio/guide/g3ss-3-11-04-how-wings.mp3",
+     "chars": 54,
+     "action": "record",
+     "credits": 54
+    },
+    {
+     "kind": "how",
+     "slot": "how-earth",
+     "text": "Look at the numbered rings. Tap the right ring, or pick a button.",
+     "file": "audio/guide/g3ss-3-11-04-how-earth.mp3",
+     "chars": 65,
+     "action": "record",
+     "credits": 65
+    },
+    {
+     "kind": "how",
+     "slot": "how-task",
+     "text": "Write one prompt at a time. Then build your sixth slide.",
+     "file": "audio/guide/g3ss-3-11-04-how-task.mp3",
+     "chars": 56,
+     "action": "record",
+     "credits": 56
+    }
+   ],
+   "words": [
+    {
+     "word": "final",
+     "file": "audio/words/g3ss-word-final.mp3",
+     "action": "record",
+     "credits": 5
+    },
+    {
+     "word": "finish",
+     "file": "audio/words/g3ss-word-finish.mp3",
+     "action": "record",
+     "credits": 6
+    },
+    {
+     "word": "finale",
+     "file": "audio/words/g3ss-word-finale.mp3",
+     "action": "record",
+     "credits": 6
+    },
+    {
+     "word": "infinite",
+     "file": "audio/words/g3ss-word-infinite.mp3",
+     "action": "record",
+     "credits": 8
+    },
+    {
+     "word": "hemisphere",
+     "file": "audio/words/g3ss-word-hemisphere.mp3",
+     "action": "record",
+     "credits": 10
+    },
+    {
+     "word": "geographer-citizen",
+     "file": "audio/words/g3ss-word-geographer-citizen.mp3",
+     "action": "record",
+     "credits": 18
+    }
+   ],
+   "credits": 1034,
+   "budget": 1750
+  }
+ },
+ "words": [
+  {
+   "word": "service",
+   "file": "audio/words/g3ss-word-service.mp3",
+   "lesson": "3.09.03",
+   "chars": 7
+  },
+  {
+   "word": "buyer",
+   "file": "audio/words/g3ss-word-buyer.mp3",
+   "lesson": "3.09.03",
+   "chars": 5
+  },
+  {
+   "word": "seller",
+   "file": "audio/words/g3ss-word-seller.mp3",
+   "lesson": "3.09.03",
+   "chars": 6
+  },
+  {
+   "word": "barber",
+   "file": "audio/words/g3ss-word-barber.mp3",
+   "lesson": "3.09.03",
+   "chars": 6
+  },
+  {
+   "word": "shoe repair",
+   "file": "audio/words/g3ss-word-shoe-repair.mp3",
+   "lesson": "3.09.03",
+   "chars": 11
+  },
+  {
+   "word": "shoemaker",
+   "file": "audio/words/g3ss-word-shoemaker.mp3",
+   "lesson": "3.09.03",
+   "chars": 9
+  },
+  {
+   "word": "vendor",
+   "file": "audio/words/g3ss-word-vendor.mp3",
+   "lesson": "3.09.03",
+   "chars": 6
+  },
+  {
+   "word": "money",
+   "file": "audio/words/g3ss-word-money.mp3",
+   "lesson": "3.09.04",
+   "chars": 5
+  },
+  {
+   "word": "durable",
+   "file": "audio/words/g3ss-word-durable.mp3",
+   "lesson": "3.09.04",
+   "chars": 7
+  },
+  {
+   "word": "portable",
+   "file": "audio/words/g3ss-word-portable.mp3",
+   "lesson": "3.09.04",
+   "chars": 8
+  },
+  {
+   "word": "divisible",
+   "file": "audio/words/g3ss-word-divisible.mp3",
+   "lesson": "3.09.04",
+   "chars": 9
+  },
+  {
+   "word": "trusted",
+   "file": "audio/words/g3ss-word-trusted.mp3",
+   "lesson": "3.09.04",
+   "chars": 7
+  },
+  {
+   "word": "cowrie shell",
+   "file": "audio/words/g3ss-word-cowrie-shell.mp3",
+   "lesson": "3.09.04",
+   "chars": 12
+  },
+  {
+   "word": "courage",
+   "file": "audio/words/g3ss-word-courage.mp3",
+   "lesson": "3.09.04",
+   "chars": 7
+  },
+  {
+   "word": "currency",
+   "file": "audio/words/g3ss-word-currency.mp3",
+   "lesson": "3.09.05",
+   "chars": 8
+  },
+  {
+   "word": "Canadian dollar",
+   "file": "audio/words/g3ss-word-canadian-dollar.mp3",
+   "lesson": "3.09.05",
+   "chars": 15
+  },
+  {
+   "word": "Mexican peso",
+   "file": "audio/words/g3ss-word-mexican-peso.mp3",
+   "lesson": "3.09.05",
+   "chars": 12
+  },
+  {
+   "word": "Jamaican dollar",
+   "file": "audio/words/g3ss-word-jamaican-dollar.mp3",
+   "lesson": "3.09.05",
+   "chars": 15
+  },
+  {
+   "word": "Eastern Caribbean dollar",
+   "file": "audio/words/g3ss-word-eastern-caribbean-dollar.mp3",
+   "lesson": "3.09.05",
+   "chars": 24
+  },
+  {
+   "word": "loonie",
+   "file": "audio/words/g3ss-word-loonie.mp3",
+   "lesson": "3.09.05",
+   "chars": 6
+  },
+  {
+   "word": "international",
+   "file": "audio/words/g3ss-word-international.mp3",
+   "lesson": "3.09.05",
+   "chars": 13
+  },
+  {
+   "word": "trade route",
+   "file": "audio/words/g3ss-word-trade-route.mp3",
+   "lesson": "3.09.06",
+   "chars": 11
+  },
+  {
+   "word": "cargo",
+   "file": "audio/words/g3ss-word-cargo.mp3",
+   "lesson": "3.09.06",
+   "chars": 5
+  },
+  {
+   "word": "transport",
+   "file": "audio/words/g3ss-word-transport.mp3",
+   "lesson": "3.09.06",
+   "chars": 9
+  },
+  {
+   "word": "citrus",
+   "file": "audio/words/g3ss-word-citrus.mp3",
+   "lesson": "3.09.06",
+   "chars": 6
+  },
+  {
+   "word": "economist",
+   "file": "audio/words/g3ss-word-economist.mp3",
+   "lesson": "3.09.06",
+   "chars": 9
+  },
+  {
+   "word": "avocado",
+   "file": "audio/words/g3ss-word-avocado.mp3",
+   "lesson": "3.09.06",
+   "chars": 7
+  },
+  {
+   "word": "steamship",
+   "file": "audio/words/g3ss-word-steamship.mp3",
+   "lesson": "3.09.06",
+   "chars": 9
+  },
+  {
+   "word": "cost",
+   "file": "audio/words/g3ss-word-cost.mp3",
+   "lesson": "3.09.07",
+   "chars": 4
+  },
+  {
+   "word": "decision",
+   "file": "audio/words/g3ss-word-decision.mp3",
+   "lesson": "3.09.07",
+   "chars": 8
+  },
+  {
+   "word": "weigh",
+   "file": "audio/words/g3ss-word-weigh.mp3",
+   "lesson": "3.09.07",
+   "chars": 5
+  },
+  {
+   "word": "self-governance",
+   "file": "audio/words/g3ss-word-self-governance.mp3",
+   "lesson": "3.09.07",
+   "chars": 15
+  },
+  {
+   "word": "pier",
+   "file": "audio/words/g3ss-word-pier.mp3",
+   "lesson": "3.09.07",
+   "chars": 4
+  },
+  {
+   "word": "scaffolding",
+   "file": "audio/words/g3ss-word-scaffolding.mp3",
+   "lesson": "3.09.07",
+   "chars": 11
+  },
+  {
+   "word": "effort",
+   "file": "audio/words/g3ss-word-effort.mp3",
+   "lesson": "3.09.07",
+   "chars": 6
+  },
+  {
+   "word": "virtue",
+   "file": "audio/words/g3ss-word-virtue.mp3",
+   "lesson": "3.09.08",
+   "chars": 6
+  },
+  {
+   "word": "trust",
+   "file": "audio/words/g3ss-word-trust.mp3",
+   "lesson": "3.09.08",
+   "chars": 5
+  },
+  {
+   "word": "promise",
+   "file": "audio/words/g3ss-word-promise.mp3",
+   "lesson": "3.09.08",
+   "chars": 7
+  },
+  {
+   "word": "inspector",
+   "file": "audio/words/g3ss-word-inspector.mp3",
+   "lesson": "3.09.08",
+   "chars": 9
+  },
+  {
+   "word": "scale",
+   "file": "audio/words/g3ss-word-scale.mp3",
+   "lesson": "3.09.08",
+   "chars": 5
+  },
+  {
+   "word": "plaque",
+   "file": "audio/words/g3ss-word-plaque.mp3",
+   "lesson": "3.09.08",
+   "chars": 6
+  },
+  {
+   "word": "community",
+   "file": "audio/words/g3ss-word-community.mp3",
+   "lesson": "3.09.08",
+   "chars": 9
+  },
+  {
+   "word": "government",
+   "file": "audio/words/g3ss-word-government.mp3",
+   "lesson": "3.10.01",
+   "chars": 10
+  },
+  {
+   "word": "citizen",
+   "file": "audio/words/g3ss-word-citizen.mp3",
+   "lesson": "3.10.01",
+   "chars": 7
+  },
+  {
+   "word": "common good",
+   "file": "audio/words/g3ss-word-common-good.mp3",
+   "lesson": "3.10.01",
+   "chars": 11
+  },
+  {
+   "word": "order",
+   "file": "audio/words/g3ss-word-order.mp3",
+   "lesson": "3.10.01",
+   "chars": 5
+  },
+  {
+   "word": "safety",
+   "file": "audio/words/g3ss-word-safety.mp3",
+   "lesson": "3.10.01",
+   "chars": 6
+  },
+  {
+   "word": "taxes",
+   "file": "audio/words/g3ss-word-taxes.mp3",
+   "lesson": "3.10.01",
+   "chars": 5
+  },
+  {
+   "word": "Constitution",
+   "file": "audio/words/g3ss-word-constitution.mp3",
+   "lesson": "3.10.01",
+   "chars": 12
+  },
+  {
+   "word": "Preamble",
+   "file": "audio/words/g3ss-word-preamble.mp3",
+   "lesson": "3.10.01",
+   "chars": 8
+  },
+  {
+   "word": "We the People",
+   "file": "audio/words/g3ss-word-we-the-people.mp3",
+   "lesson": "3.10.02",
+   "chars": 13
+  },
+  {
+   "word": "power",
+   "file": "audio/words/g3ss-word-power.mp3",
+   "lesson": "3.10.02",
+   "chars": 5
+  },
+  {
+   "word": "vote",
+   "file": "audio/words/g3ss-word-vote.mp3",
+   "lesson": "3.10.02",
+   "chars": 4
+  },
+  {
+   "word": "king",
+   "file": "audio/words/g3ss-word-king.mp3",
+   "lesson": "3.10.02",
+   "chars": 4
+  },
+  {
+   "word": "President",
+   "file": "audio/words/g3ss-word-president.mp3",
+   "lesson": "3.10.02",
+   "chars": 9
+  },
+  {
+   "word": "Article",
+   "file": "audio/words/g3ss-word-article.mp3",
+   "lesson": "3.10.02",
+   "chars": 7
+  },
+  {
+   "word": "tyrant",
+   "file": "audio/words/g3ss-word-tyrant.mp3",
+   "lesson": "3.10.02",
+   "chars": 6
+  },
+  {
+   "word": "Bill of Rights",
+   "file": "audio/words/g3ss-word-bill-of-rights.mp3",
+   "lesson": "3.10.02",
+   "chars": 14
+  },
+  {
+   "word": "local",
+   "file": "audio/words/g3ss-word-local.mp3",
+   "lesson": "3.10.03",
+   "chars": 5
+  },
+  {
+   "word": "state",
+   "file": "audio/words/g3ss-word-state.mp3",
+   "lesson": "3.10.03",
+   "chars": 5
+  },
+  {
+   "word": "national",
+   "file": "audio/words/g3ss-word-national.mp3",
+   "lesson": "3.10.03",
+   "chars": 8
+  },
+  {
+   "word": "federal",
+   "file": "audio/words/g3ss-word-federal.mp3",
+   "lesson": "3.10.03",
+   "chars": 7
+  },
+  {
+   "word": "mayor",
+   "file": "audio/words/g3ss-word-mayor.mp3",
+   "lesson": "3.10.03",
+   "chars": 5
+  },
+  {
+   "word": "governor",
+   "file": "audio/words/g3ss-word-governor.mp3",
+   "lesson": "3.10.03",
+   "chars": 8
+  },
+  {
+   "word": "city hall",
+   "file": "audio/words/g3ss-word-city-hall.mp3",
+   "lesson": "3.10.03",
+   "chars": 9
+  },
+  {
+   "word": "Capitol",
+   "file": "audio/words/g3ss-word-capitol.mp3",
+   "lesson": "3.10.03",
+   "chars": 7
+  },
+  {
+   "word": "Tallahassee",
+   "file": "audio/words/g3ss-word-tallahassee.mp3",
+   "lesson": "3.10.03",
+   "chars": 11
+  },
+  {
+   "word": "symbol",
+   "file": "audio/words/g3ss-word-symbol.mp3",
+   "lesson": "3.10.04",
+   "chars": 6
+  },
+  {
+   "word": "seal",
+   "file": "audio/words/g3ss-word-seal.mp3",
+   "lesson": "3.10.04",
+   "chars": 4
+  },
+  {
+   "word": "sabal palm",
+   "file": "audio/words/g3ss-word-sabal-palm.mp3",
+   "lesson": "3.10.04",
+   "chars": 10
+  },
+  {
+   "word": "mockingbird",
+   "file": "audio/words/g3ss-word-mockingbird.mp3",
+   "lesson": "3.10.04",
+   "chars": 11
+  },
+  {
+   "word": "orange blossom",
+   "file": "audio/words/g3ss-word-orange-blossom.mp3",
+   "lesson": "3.10.04",
+   "chars": 14
+  },
+  {
+   "word": "explorer",
+   "file": "audio/words/g3ss-word-explorer.mp3",
+   "lesson": "3.10.04",
+   "chars": 8
+  },
+  {
+   "word": "Legislature",
+   "file": "audio/words/g3ss-word-legislature.mp3",
+   "lesson": "3.10.04",
+   "chars": 11
+  },
+  {
+   "word": "patriotism",
+   "file": "audio/words/g3ss-word-patriotism.mp3",
+   "lesson": "3.10.04",
+   "chars": 10
+  },
+  {
+   "word": "election",
+   "file": "audio/words/g3ss-word-election.mp3",
+   "lesson": "3.10.05",
+   "chars": 8
+  },
+  {
+   "word": "ballot",
+   "file": "audio/words/g3ss-word-ballot.mp3",
+   "lesson": "3.10.05",
+   "chars": 6
+  },
+  {
+   "word": "secret ballot",
+   "file": "audio/words/g3ss-word-secret-ballot.mp3",
+   "lesson": "3.10.05",
+   "chars": 13
+  },
+  {
+   "word": "majority",
+   "file": "audio/words/g3ss-word-majority.mp3",
+   "lesson": "3.10.05",
+   "chars": 8
+  },
+  {
+   "word": "register",
+   "file": "audio/words/g3ss-word-register.mp3",
+   "lesson": "3.10.05",
+   "chars": 8
+  },
+  {
+   "word": "polling place",
+   "file": "audio/words/g3ss-word-polling-place.mp3",
+   "lesson": "3.10.05",
+   "chars": 13
+  },
+  {
+   "word": "eligible",
+   "file": "audio/words/g3ss-word-eligible.mp3",
+   "lesson": "3.10.05",
+   "chars": 8
+  },
+  {
+   "word": "patriotic holiday",
+   "file": "audio/words/g3ss-word-patriotic-holiday.mp3",
+   "lesson": "3.10.06",
+   "chars": 17
+  },
+  {
+   "word": "observance",
+   "file": "audio/words/g3ss-word-observance.mp3",
+   "lesson": "3.10.06",
+   "chars": 10
+  },
+  {
+   "word": "veteran",
+   "file": "audio/words/g3ss-word-veteran.mp3",
+   "lesson": "3.10.06",
+   "chars": 7
+  },
+  {
+   "word": "celebrate",
+   "file": "audio/words/g3ss-word-celebrate.mp3",
+   "lesson": "3.10.06",
+   "chars": 9
+  },
+  {
+   "word": "remember",
+   "file": "audio/words/g3ss-word-remember.mp3",
+   "lesson": "3.10.06",
+   "chars": 8
+  },
+  {
+   "word": "Juneteenth",
+   "file": "audio/words/g3ss-word-juneteenth.mp3",
+   "lesson": "3.10.06",
+   "chars": 10
+  },
+  {
+   "word": "Declaration of Independence",
+   "file": "audio/words/g3ss-word-declaration-of-independence.mp3",
+   "lesson": "3.10.06",
+   "chars": 27
+  },
+  {
+   "word": "civic virtue",
+   "file": "audio/words/g3ss-word-civic-virtue.mp3",
+   "lesson": "3.10.07",
+   "chars": 12
+  },
+  {
+   "word": "civility",
+   "file": "audio/words/g3ss-word-civility.mp3",
+   "lesson": "3.10.07",
+   "chars": 8
+  },
+  {
+   "word": "cooperation",
+   "file": "audio/words/g3ss-word-cooperation.mp3",
+   "lesson": "3.10.07",
+   "chars": 11
+  },
+  {
+   "word": "volunteerism",
+   "file": "audio/words/g3ss-word-volunteerism.mp3",
+   "lesson": "3.10.07",
+   "chars": 12
+  },
+  {
+   "word": "volunteer",
+   "file": "audio/words/g3ss-word-volunteer.mp3",
+   "lesson": "3.10.07",
+   "chars": 9
+  },
+  {
+   "word": "voluntary",
+   "file": "audio/words/g3ss-word-voluntary.mp3",
+   "lesson": "3.10.07",
+   "chars": 9
+  },
+  {
+   "word": "involuntary",
+   "file": "audio/words/g3ss-word-involuntary.mp3",
+   "lesson": "3.10.07",
+   "chars": 11
+  },
+  {
+   "word": "habit",
+   "file": "audio/words/g3ss-word-habit.mp3",
+   "lesson": "3.10.07",
+   "chars": 5
+  },
+  {
+   "word": "individual",
+   "file": "audio/words/g3ss-word-individual.mp3",
+   "lesson": "3.10.08",
+   "chars": 10
+  },
+  {
+   "word": "document",
+   "file": "audio/words/g3ss-word-document.mp3",
+   "lesson": "3.10.08",
+   "chars": 8
+  },
+  {
+   "word": "event",
+   "file": "audio/words/g3ss-word-event.mp3",
+   "lesson": "3.10.08",
+   "chars": 5
+  },
+  {
+   "word": "motto",
+   "file": "audio/words/g3ss-word-motto.mp3",
+   "lesson": "3.10.08",
+   "chars": 5
+  },
+  {
+   "word": "heroism",
+   "file": "audio/words/g3ss-word-heroism.mp3",
+   "lesson": "3.10.08",
+   "chars": 7
+  },
+  {
+   "word": "Great Seal",
+   "file": "audio/words/g3ss-word-great-seal.mp3",
+   "lesson": "3.10.08",
+   "chars": 10
+  },
+  {
+   "word": "unite",
+   "file": "audio/words/g3ss-word-unite.mp3",
+   "lesson": "3.10.08",
+   "chars": 5
+  },
+  {
+   "word": "unity",
+   "file": "audio/words/g3ss-word-unity.mp3",
+   "lesson": "3.10.08",
+   "chars": 5
+  },
+  {
+   "word": "badge",
+   "file": "audio/words/g3ss-word-badge.mp3",
+   "lesson": "3.11.01",
+   "chars": 5
+  },
+  {
+   "word": "floor plan",
+   "file": "audio/words/g3ss-word-floor-plan.mp3",
+   "lesson": "3.11.01",
+   "chars": 10
+  },
+  {
+   "word": "panel",
+   "file": "audio/words/g3ss-word-panel.mp3",
+   "lesson": "3.11.01",
+   "chars": 5
+  },
+  {
+   "word": "visitor",
+   "file": "audio/words/g3ss-word-visitor.mp3",
+   "lesson": "3.11.01",
+   "chars": 7
+  },
+  {
+   "word": "blueprint",
+   "file": "audio/words/g3ss-word-blueprint.mp3",
+   "lesson": "3.11.01",
+   "chars": 9
+  },
+  {
+   "word": "cure",
+   "file": "audio/words/g3ss-word-cure.mp3",
+   "lesson": "3.11.01",
+   "chars": 4
+  },
+  {
+   "word": "curious",
+   "file": "audio/words/g3ss-word-curious.mp3",
+   "lesson": "3.11.01",
+   "chars": 7
+  },
+  {
+   "word": "accurate",
+   "file": "audio/words/g3ss-word-accurate.mp3",
+   "lesson": "3.11.01",
+   "chars": 8
+  },
+  {
+   "word": "slide",
+   "file": "audio/words/g3ss-word-slide.mp3",
+   "lesson": "3.11.02",
+   "chars": 5
+  },
+  {
+   "word": "presentation",
+   "file": "audio/words/g3ss-word-presentation.mp3",
+   "lesson": "3.11.02",
+   "chars": 12
+  },
+  {
+   "word": "label",
+   "file": "audio/words/g3ss-word-label.mp3",
+   "lesson": "3.11.02",
+   "chars": 5
+  },
+  {
+   "word": "depict",
+   "file": "audio/words/g3ss-word-depict.mp3",
+   "lesson": "3.11.02",
+   "chars": 6
+  },
+  {
+   "word": "pictograph",
+   "file": "audio/words/g3ss-word-pictograph.mp3",
+   "lesson": "3.11.02",
+   "chars": 10
+  },
+  {
+   "word": "picturesque",
+   "file": "audio/words/g3ss-word-picturesque.mp3",
+   "lesson": "3.11.02",
+   "chars": 11
+  },
+  {
+   "word": "audience",
+   "file": "audio/words/g3ss-word-audience.mp3",
+   "lesson": "3.11.03",
+   "chars": 8
+  },
+  {
+   "word": "audible",
+   "file": "audio/words/g3ss-word-audible.mp3",
+   "lesson": "3.11.03",
+   "chars": 7
+  },
+  {
+   "word": "auditorium",
+   "file": "audio/words/g3ss-word-auditorium.mp3",
+   "lesson": "3.11.03",
+   "chars": 10
+  },
+  {
+   "word": "audio",
+   "file": "audio/words/g3ss-word-audio.mp3",
+   "lesson": "3.11.03",
+   "chars": 5
+  },
+  {
+   "word": "walk-through",
+   "file": "audio/words/g3ss-word-walk-through.mp3",
+   "lesson": "3.11.03",
+   "chars": 12
+  },
+  {
+   "word": "polished",
+   "file": "audio/words/g3ss-word-polished.mp3",
+   "lesson": "3.11.03",
+   "chars": 8
+  },
+  {
+   "word": "presenter",
+   "file": "audio/words/g3ss-word-presenter.mp3",
+   "lesson": "3.11.03",
+   "chars": 9
+  },
+  {
+   "word": "final",
+   "file": "audio/words/g3ss-word-final.mp3",
+   "lesson": "3.11.04",
+   "chars": 5
+  },
+  {
+   "word": "finish",
+   "file": "audio/words/g3ss-word-finish.mp3",
+   "lesson": "3.11.04",
+   "chars": 6
+  },
+  {
+   "word": "finale",
+   "file": "audio/words/g3ss-word-finale.mp3",
+   "lesson": "3.11.04",
+   "chars": 6
+  },
+  {
+   "word": "infinite",
+   "file": "audio/words/g3ss-word-infinite.mp3",
+   "lesson": "3.11.04",
+   "chars": 8
+  },
+  {
+   "word": "hemisphere",
+   "file": "audio/words/g3ss-word-hemisphere.mp3",
+   "lesson": "3.11.04",
+   "chars": 10
+  },
+  {
+   "word": "geographer-citizen",
+   "file": "audio/words/g3ss-word-geographer-citizen.mp3",
+   "lesson": "3.11.04",
+   "chars": 18
+  }
+ ],
+ "vr": {
+  "25": {
+   "clips": [
+    {
+     "key": "brief",
+     "text": "Curators, good money passes four tests. Build a money test table in VR, then record a short video for me.",
+     "chars": 105,
+     "action": "record",
+     "credits": 105
+    },
+    {
+     "key": "step1",
+     "text": "Before your headset, look at the models and their gray search words. Then practice your two sentences.",
+     "chars": 102,
+     "action": "record",
+     "credits": 102
+    },
+    {
+     "key": "step3",
+     "text": "Put two tables side by side. Coins and dollar bills go on the pass table. The shell, snowball and granite go on the fail table.",
+     "chars": 127,
+     "action": "record",
+     "credits": 127
+    },
+    {
+     "key": "extra",
+     "text": "Have more time? Put the granite next to a coin, so I see which one is easier to carry.",
+     "chars": 86,
+     "action": "record",
+     "credits": 86
+    }
+   ],
+   "credits": 420,
+   "budget": 650
+  },
+  "26": {
+   "clips": [
+    {
+     "key": "brief",
+     "text": "Curators, goods travel from places with plenty to places that need them. Load a trade route ship, then send me one photo.",
+     "chars": 121,
+     "action": "record",
+     "credits": 121
+    },
+    {
+     "key": "step3",
+     "text": "Put the compass at the front. Then make three stops: bananas at the back, oranges in the middle, lumber near the front, with crates between.",
+     "chars": 140,
+     "action": "record",
+     "credits": 140
+    },
+    {
+     "key": "extra",
+     "text": "Have more time? Turn the bananas to face the front, like the old banana ship to Boston.",
+     "chars": 87,
+     "action": "record",
+     "credits": 87
+    }
+   ],
+   "credits": 348,
+   "budget": 650
+  },
+  "27": {
+   "clips": [
+    {
+     "key": "brief",
+     "text": "Curators, honesty and responsibility hold a market together. Build an honest market stall, then record a short video for me.",
+     "chars": 124,
+     "action": "record",
+     "credits": 124
+    },
+    {
+     "key": "step1",
+     "text": "Before your headset, look at the models and their gray search words. Then practice your two sentences.",
+     "chars": 102,
+     "action": "reuse-new",
+     "credits": 0,
+     "reuse_from": "week 25 step1"
+    },
+    {
+     "key": "step3",
+     "text": "Put the table near a shop, with the scale on top. Add the flour, basket and apples. Put the coins by the scale.",
+     "chars": 111,
+     "action": "record",
+     "credits": 111
+    },
+    {
+     "key": "extra",
+     "text": "Have more time? Put one flour sack on the scale, as if you are weighing it the right way.",
+     "chars": 89,
+     "action": "record",
+     "credits": 89
+    }
+   ],
+   "credits": 324,
+   "budget": 650
+  },
+  "28": {
+   "clips": [
+    {
+     "key": "brief",
+     "text": "Curators, in our country the power comes from the people. Build a model that shows it, then send me one photo.",
+     "chars": 110,
+     "action": "record",
+     "credits": 110
+    },
+    {
+     "key": "step3",
+     "text": "Make a line. First the four people and the vote jar. Then the book and quill. Last, the White House for the leaders.",
+     "chars": 116,
+     "action": "record",
+     "credits": 116
+    },
+    {
+     "key": "extra",
+     "text": "Have more time? Turn the White House to face the people. Leaders work for the people.",
+     "chars": 85,
+     "action": "record",
+     "credits": 85
+    }
+   ],
+   "credits": 311,
+   "budget": 650
+  },
+  "29": {
+   "clips": [
+    {
+     "key": "brief",
+     "text": "Curators, Florida means land of flowers. Build a Florida symbols garden on an island, then record a short video for me.",
+     "chars": 119,
+     "action": "record",
+     "credits": 119
+    },
+    {
+     "key": "step1",
+     "text": "Before your headset, look at the models and their gray search words. Then practice your two sentences.",
+     "chars": 102,
+     "action": "reuse-new",
+     "credits": 0,
+     "reuse_from": "week 25 step1"
+    },
+    {
+     "key": "step3",
+     "text": "Find a palm tree. Put the mockingbird, oranges and flowers next to it. Then add the book and the two people.",
+     "chars": 108,
+     "action": "record",
+     "credits": 108
+    },
+    {
+     "key": "extra",
+     "text": "Have more time? Put the mockingbird up high, where it can sing.",
+     "chars": 63,
+     "action": "record",
+     "credits": 63
+    }
+   ],
+   "credits": 290,
+   "budget": 650
+  },
+  "30": {
+   "clips": [
+    {
+     "key": "brief",
+     "text": "Curators, some holidays are bright and some are quiet. Build a holiday year with two sides, then send me one photo.",
+     "chars": 115,
+     "action": "record",
+     "credits": 115
+    },
+    {
+     "key": "step3",
+     "text": "Make two sides. Statue, monument, book and quill go on the bright side. Flowers, candles and Lincoln go on the quiet side.",
+     "chars": 122,
+     "action": "record",
+     "credits": 122
+    },
+    {
+     "key": "extra",
+     "text": "Have more time? Put each side in calendar order, from January to December.",
+     "chars": 74,
+     "action": "record",
+     "credits": 74
+    }
+   ],
+   "credits": 311,
+   "budget": 650
+  },
+  "31": {
+   "clips": [
+    {
+     "key": "brief",
+     "text": "Curators, symbols, people, documents and events tell our country's story. Build four pillars on the ship, then record a short video.",
+     "chars": 132,
+     "action": "record",
+     "credits": 132
+    },
+    {
+     "key": "step1",
+     "text": "Before your headset, look at the models and their gray search words. Then practice your two sentences.",
+     "chars": 102,
+     "action": "reuse-new",
+     "credits": 0,
+     "reuse_from": "week 25 step1"
+    },
+    {
+     "key": "step3",
+     "text": "Make four pillars on the deck: symbols, individuals, documents and events. Put each pillar's models together, with space between.",
+     "chars": 129,
+     "action": "record",
+     "credits": 129
+    },
+    {
+     "key": "extra",
+     "text": "Have more time? Put the Statue of Liberty at the rail, facing the water, like the newcomers saw it.",
+     "chars": 99,
+     "action": "record",
+     "credits": 99
+    }
+   ],
+   "credits": 360,
+   "budget": 650
+  },
+  "32": {
+   "clips": [
+    {
+     "key": "brief",
+     "text": "Curators, a strong exhibit has four parts. Build all four in the gallery, then send me one photo.",
+     "chars": 97,
+     "action": "record",
+     "credits": 97
+    },
+    {
+     "key": "step3",
+     "text": "Make four spots in a row: map, source, community, virtue. Put each part’s models in its spot.",
+     "chars": 93,
+     "action": "record",
+     "credits": 93
+    },
+    {
+     "key": "extra",
+     "text": "Have more time? Make each model big enough for a visitor to see from far away.",
+     "chars": 78,
+     "action": "record",
+     "credits": 78
+    }
+   ],
+   "credits": 268,
+   "budget": 650
+  },
+  "33": {
+   "clips": [
+    {
+     "key": "brief",
+     "text": "Curators, this year you learned four habits. Build a corner for each one, then record a short video for me.",
+     "chars": 107,
+     "action": "record",
+     "credits": 107
+    },
+    {
+     "key": "step1",
+     "text": "Before your headset, look at the models and their gray search words. Then practice your two sentences.",
+     "chars": 102,
+     "action": "reuse-new",
+     "credits": 0,
+     "reuse_from": "week 25 step1"
+    },
+    {
+     "key": "step3",
+     "text": "Make four corners: the globe and compass, the newspaper, the scale and coins, then the Community book and the person.",
+     "chars": 117,
+     "action": "record",
+     "credits": 117
+    },
+    {
+     "key": "extra",
+     "text": "Have more time? End your video at the corner that matters most to you.",
+     "chars": 70,
+     "action": "record",
+     "credits": 70
+    }
+   ],
+   "credits": 294,
+   "budget": 650
+  }
+ },
+ "notes": [],
+ "totals": {
+  "lessons": 19718,
+  "vr": 2926,
+  "total": 22644,
+  "records_new_clips": 304,
+  "words": 132
+ }
+}
